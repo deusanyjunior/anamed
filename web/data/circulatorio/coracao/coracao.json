@@ -302,8 +302,8 @@
           "Item": "Veia cava superior",
           "Imagens": [
             {
-              "url": "imagens/bp3d-7ccc87df5536.png",
-              "indicação": "Em vermelho: Veia cava superior (vista anterolateral direita).",
+              "url": "imagens/bp3d-6ca7cd98a347.png",
+              "indicação": "Em verde: Veia cava superior (vista anterolateral direita).",
               "Copyright": {
                 "licenca": "CC BY-SA 2.1 JP",
                 "fonte": "BodyParts3D/Anatomography (DBCLS)",
@@ -320,8 +320,8 @@
           "Item": "Veia cava inferior",
           "Imagens": [
             {
-              "url": "imagens/bp3d-1618244c0738.png",
-              "indicação": "Em vermelho: Veia cava inferior (vista posterolateral direita).",
+              "url": "imagens/bp3d-fa05615a3489.png",
+              "indicação": "Em verde: Veia cava inferior (vista posterolateral direita).",
               "Copyright": {
                 "licenca": "CC BY-SA 2.1 JP",
                 "fonte": "BodyParts3D/Anatomography (DBCLS)",
@@ -338,8 +338,8 @@
           "Item": "Seio coronário",
           "Imagens": [
             {
-              "url": "imagens/bp3d-fcb2246f3f33.png",
-              "indicação": "Em vermelho: Seio coronário (vista inferior).",
+              "url": "imagens/bp3d-b2af255847c4.png",
+              "indicação": "Em verde: Seio coronário (vista inferior).",
               "Copyright": {
                 "licenca": "CC BY-SA 2.1 JP",
                 "fonte": "BodyParts3D/Anatomography (DBCLS)",
@@ -410,8 +410,8 @@
           "Item": "Veias pulmonares direitas",
           "Imagens": [
             {
-              "url": "imagens/bp3d-b0afd260634d.png",
-              "indicação": "Em vermelho: Veias pulmonares direitas (vista posterior).",
+              "url": "imagens/bp3d-3b367f6c3849.png",
+              "indicação": "Em verde: Veias pulmonares direitas (vista posterior).",
               "Copyright": {
                 "licenca": "CC BY-SA 2.1 JP",
                 "fonte": "BodyParts3D/Anatomography (DBCLS)",
@@ -428,8 +428,8 @@
           "Item": "Veias pulmonares esquerdas",
           "Imagens": [
             {
-              "url": "imagens/bp3d-856112d2da98.png",
-              "indicação": "Em vermelho: Veias pulmonares esquerdas (vista posterior).",
+              "url": "imagens/bp3d-7a6d6884aace.png",
+              "indicação": "Em verde: Veias pulmonares esquerdas (vista posterior).",
               "Copyright": {
                 "licenca": "CC BY-SA 2.1 JP",
                 "fonte": "BodyParts3D/Anatomography (DBCLS)",
@@ -1184,8 +1184,8 @@
           "Item": "V. interventricular anterior (=v. cardíaca magna)",
           "Imagens": [
             {
-              "url": "imagens/bp3d-38d3511bf568.png",
-              "indicação": "Em vermelho: V. interventricular anterior (=v. cardíaca magna) (vista anterior).",
+              "url": "imagens/bp3d-652ba964da05.png",
+              "indicação": "Em verde: V. interventricular anterior (=v. cardíaca magna) (vista anterior).",
               "Copyright": {
                 "licenca": "CC BY-SA 2.1 JP",
                 "fonte": "BodyParts3D/Anatomography (DBCLS)",
@@ -1202,8 +1202,8 @@
           "Item": "Veia marginal esquerda",
           "Imagens": [
             {
-              "url": "imagens/bp3d-f9557e6bec0b.png",
-              "indicação": "Estrutura não modelada no BodyParts3D: vaso não modelado; V. cardíaca magna (onde desemboca) em vermelho (vista lateral esquerda). Localize: veia marginal esquerda.",
+              "url": "imagens/bp3d-df395290271c.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: vaso não modelado; V. cardíaca magna (onde desemboca) em verde (vista lateral esquerda). Localize: veia marginal esquerda.",
               "Copyright": {
                 "licenca": "CC BY-SA 2.1 JP",
                 "fonte": "BodyParts3D/Anatomography (DBCLS)",
@@ -1220,8 +1220,8 @@
           "Item": "Seio coronário",
           "Imagens": [
             {
-              "url": "imagens/bp3d-d5596e4db3bc.png",
-              "indicação": "Em vermelho: Seio coronário (vista inferior).",
+              "url": "imagens/bp3d-be23dc18aca5.png",
+              "indicação": "Em verde: Seio coronário (vista inferior).",
               "Copyright": {
                 "licenca": "CC BY-SA 2.1 JP",
                 "fonte": "BodyParts3D/Anatomography (DBCLS)",
@@ -1238,8 +1238,8 @@
           "Item": "V. posterior do ventrículo esquerdo",
           "Imagens": [
             {
-              "url": "imagens/bp3d-cea307d2b173.png",
-              "indicação": "Em vermelho: V. posterior do ventrículo esquerdo (vista inferior).",
+              "url": "imagens/bp3d-6eaf2302419f.png",
+              "indicação": "Em verde: V. posterior do ventrículo esquerdo (vista inferior).",
               "Copyright": {
                 "licenca": "CC BY-SA 2.1 JP",
                 "fonte": "BodyParts3D/Anatomography (DBCLS)",
@@ -1256,8 +1256,8 @@
           "Item": "V. interventricular posterior (v. cardíaca média)",
           "Imagens": [
             {
-              "url": "imagens/bp3d-880498a92e9e.png",
-              "indicação": "Em vermelho: V. interventricular posterior (v. cardíaca média) (vista inferior).",
+              "url": "imagens/bp3d-6b60b172741c.png",
+              "indicação": "Em verde: V. interventricular posterior (v. cardíaca média) (vista inferior).",
               "Copyright": {
                 "licenca": "CC BY-SA 2.1 JP",
                 "fonte": "BodyParts3D/Anatomography (DBCLS)",
