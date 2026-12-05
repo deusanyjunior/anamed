@@ -8,22 +8,21 @@ export default function HomePage() {
   return (
     <main>
       <p className="subtitle">Escolha um tema para ver os estudos disponíveis.</p>
-      <div className="grid-auto">
+      <div className="theme-list">
         {catalog.itens.map(tema => (
           <section className="card" key={tema.Tema}>
-            <div className="card-body">
-              <div className="pill">Tema</div>
-              <h2 style={{ margin: '10px 0 8px', fontSize: 21 }}>{tema.Tema}</h2>
+            <div className="theme-header">
+              <h2>{tema.Tema}</h2>
               <div className="small">{tema.Estudos.length} estudo(s)</div>
             </div>
-            <div className="grid-auto" style={{ padding: '0 14px 14px' }}>
+            <div className="study-grid">
               {tema.Estudos.map(estudo => {
                 const href = `/${routeFromStudy(estudo, tema)}`;
                 const capa = coverUrl(estudo, routeFromStudy(estudo, tema));
                 return (
                   <Link className="card card-clickable" href={href} key={href}>
                     <div className="card-media">
-                      {capa ? <Image className="card-cover" src={capa} alt={estudo.Titulo} fill sizes="(max-width: 760px) 100vw, (max-width: 1100px) 50vw, 360px" /> : <div className="small" style={{ padding: 12 }}>Sem imagem</div>}
+                      {capa ? <Image className="card-cover" src={capa} alt={estudo.Titulo} fill sizes="(max-width: 520px) 100vw, (max-width: 1100px) 33vw, 260px" /> : <div className="small" style={{ padding: 12 }}>Sem imagem</div>}
                     </div>
                     <div className="card-body">
                       <div className="pill">Estudo</div>
