@@ -1,0 +1,1484 @@
+{
+  "schema": "bp3d_roteiro_v1",
+  "grupos": [
+    {
+      "ID": "osso-do-quadril-acetabulo-e-forame-obturado",
+      "Grupo": "Osso do quadril — acetábulo e forame obturado",
+      "itens": [
+        {
+          "id": "rot-osso-do-quadril-acetabulo-e-forame-obturado-1",
+          "Descricao": "Cavidade lateral do osso do quadril que recebe a cabeça do fêmur",
+          "Item": "Acetábulo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-9a9dcc900f21.png",
+              "indicação": "Osso do quadril direito em vermelho (vista lateral direita). Localize: acetábulo.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-0d915c56928a.gif",
+              "indicação": "Osso do quadril direito em vermelho (animação giratória). Localize: acetábulo.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-osso-do-quadril-acetabulo-e-forame-obturado-2",
+          "Descricao": "Parte central e não articular do acetábulo",
+          "Item": "Fossa do acetábulo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-9a9dcc900f21.png",
+              "indicação": "Osso do quadril direito em vermelho (vista lateral direita). Localize: fossa do acetábulo.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-osso-do-quadril-acetabulo-e-forame-obturado-3",
+          "Descricao": "Interrupção inferior da margem do acetábulo",
+          "Item": "Incisura do acetábulo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-9a9dcc900f21.png",
+              "indicação": "Osso do quadril direito em vermelho (vista lateral direita). Localize: incisura do acetábulo.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-osso-do-quadril-acetabulo-e-forame-obturado-4",
+          "Descricao": "Face articular em forma de crescente do acetábulo",
+          "Item": "Face semilunar",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-9a9dcc900f21.png",
+              "indicação": "Osso do quadril direito em vermelho (vista lateral direita). Localize: face semilunar.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-osso-do-quadril-acetabulo-e-forame-obturado-5",
+          "Descricao": "Grande forame limitado pelo púbis e pelo ísquio",
+          "Item": "Forame obturado",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-e3192fadc33d.png",
+              "indicação": "Osso do quadril direito em vermelho (vista lateral direita). Localize: forame obturado.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-7addc5072fba.png",
+              "indicação": "Osso do quadril direito em vermelho (vista anterior). Localize: forame obturado.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-osso-do-quadril-acetabulo-e-forame-obturado-6",
+          "Descricao": "União do ramo inferior do púbis com o ramo do ísquio",
+          "Item": "Ramo isquiopúbico",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-34f0a35c7acd.png",
+              "indicação": "Osso do quadril direito em vermelho (vista anteroinferior). Localize: ramo isquiopúbico.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "ilio",
+      "Grupo": "Ílio",
+      "itens": [
+        {
+          "id": "rot-ilio-1",
+          "Descricao": "Parte larga e superior do ílio",
+          "Item": "Asa do ílio",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-e3192fadc33d.png",
+              "indicação": "Osso do quadril direito em vermelho (vista lateral direita). Localize: asa do ílio.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-ilio-2",
+          "Descricao": "Margem superior da asa do ílio",
+          "Item": "Crista ilíaca",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-e3192fadc33d.png",
+              "indicação": "Osso do quadril direito em vermelho (vista lateral direita). Localize: crista ilíaca.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-7addc5072fba.png",
+              "indicação": "Osso do quadril direito em vermelho (vista anterior). Localize: crista ilíaca.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-ilio-3",
+          "Descricao": "Extremidade anterior da crista ilíaca",
+          "Item": "Espinha ilíaca ântero-superior",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-d34d75464913.png",
+              "indicação": "Osso do quadril direito em vermelho (vista anterolateral direita). Localize: espinha ilíaca ântero-superior.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-ilio-4",
+          "Descricao": "Saliência da margem anterior do ílio, acima do acetábulo",
+          "Item": "Espinha ilíaca ântero-inferior",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-d34d75464913.png",
+              "indicação": "Osso do quadril direito em vermelho (vista anterolateral direita). Localize: espinha ilíaca ântero-inferior.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-ilio-5",
+          "Descricao": "Extremidade posterior da crista ilíaca",
+          "Item": "Espinha ilíaca póstero-superior",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-da813d3daf4e.png",
+              "indicação": "Osso do quadril direito em vermelho (vista posterior). Localize: espinha ilíaca póstero-superior.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-ilio-6",
+          "Descricao": "Saliência da margem posterior do ílio, abaixo da póstero-superior",
+          "Item": "Espinha ilíaca póstero-inferior",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-c1e22cc79adf.png",
+              "indicação": "Osso do quadril direito em vermelho (vista posterolateral direita). Localize: espinha ilíaca póstero-inferior.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-ilio-7",
+          "Descricao": "Face interna côncava da asa do ílio",
+          "Item": "Fossa ilíaca",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-886b45e81487.png",
+              "indicação": "Osso do quadril direito em vermelho (vista anterolateral esquerda). Localize: fossa ilíaca.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-ilio-8",
+          "Descricao": "Linha da face interna do ílio que limita a pelve menor",
+          "Item": "Linha arqueada",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-c5a1d70fdbad.png",
+              "indicação": "Osso do quadril direito em vermelho (vista anterolateral esquerda). Localize: linha arqueada.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-ilio-9",
+          "Descricao": "Face articular da face interna do ílio para o sacro",
+          "Item": "Face auricular do ílio",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-c0d12806ed68.png",
+              "indicação": "Osso do quadril direito em vermelho (vista lateral esquerda). Localize: face auricular do ílio.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-ilio-10",
+          "Descricao": "Área rugosa acima da face auricular, para ligamentos sacroilíacos",
+          "Item": "Tuberosidade ilíaca",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-c0d12806ed68.png",
+              "indicação": "Osso do quadril direito em vermelho (vista lateral esquerda). Localize: tuberosidade ilíaca.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "isquio",
+      "Grupo": "Ísquio",
+      "itens": [
+        {
+          "id": "rot-isquio-1",
+          "Descricao": "Saliência rugosa da parte inferior do ísquio",
+          "Item": "Túber isquiático",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-c1e22cc79adf.png",
+              "indicação": "Osso do quadril direito em vermelho (vista posterolateral direita). Localize: túber isquiático.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-43fc4ccb406e.png",
+              "indicação": "Osso do quadril direito em vermelho (vista inferior). Localize: túber isquiático.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-isquio-2",
+          "Descricao": "Projeção posterior do ísquio entre as incisuras isquiáticas",
+          "Item": "Espinha isquiática",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-c1e22cc79adf.png",
+              "indicação": "Osso do quadril direito em vermelho (vista posterolateral direita). Localize: espinha isquiática.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "pubis",
+      "Grupo": "Púbis",
+      "itens": [
+        {
+          "id": "rot-pubis-1",
+          "Descricao": "Ramo do púbis que se dirige ao acetábulo",
+          "Item": "Ramo superior do púbis",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-7addc5072fba.png",
+              "indicação": "Osso do quadril direito em vermelho (vista anterior). Localize: ramo superior do púbis.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-pubis-2",
+          "Descricao": "Saliência na junção do ílio com o púbis",
+          "Item": "Eminência iliopúbica",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-d34d75464913.png",
+              "indicação": "Osso do quadril direito em vermelho (vista anterolateral direita). Localize: eminência iliopúbica.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-pubis-3",
+          "Descricao": "Crista da face superior do ramo superior do púbis",
+          "Item": "Linha pectínea do púbis",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-cd90c3bd458c.png",
+              "indicação": "Osso do quadril direito em vermelho (vista anterossuperior). Localize: linha pectínea do púbis.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-pubis-4",
+          "Descricao": "Pequena saliência anterior do ramo superior do púbis",
+          "Item": "Tubérculo púbico",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-7addc5072fba.png",
+              "indicação": "Osso do quadril direito em vermelho (vista anterior). Localize: tubérculo púbico.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-pubis-5",
+          "Descricao": "Face medial do púbis que participa da sínfise púbica",
+          "Item": "Face sinfisial",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-7fc1293a93d8.png",
+              "indicação": "Osso do quadril direito em vermelho (vista lateral esquerda). Localize: face sinfisial.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "femur",
+      "Grupo": "Fêmur",
+      "itens": [
+        {
+          "id": "rot-femur-1",
+          "Descricao": "Epífise proximal: parte esférica que se articula com o acetábulo",
+          "Item": "Cabeça do fêmur",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-66f30c2117ea.png",
+              "indicação": "Fêmur direito em vermelho (vista anterior). Localize: cabeça do fêmur.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-femur-2",
+          "Descricao": "Epífise proximal: pequena depressão da cabeça do fêmur",
+          "Item": "Fóvea da cabeça do fêmur",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-c60102834bc0.png",
+              "indicação": "Fêmur direito em vermelho (vista lateral esquerda). Localize: fóvea da cabeça do fêmur.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-femur-3",
+          "Descricao": "Epífise proximal: parte entre a cabeça e os trocanteres",
+          "Item": "Colo do fêmur",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-3306517a8a9d.png",
+              "indicação": "Fêmur direito em vermelho (vista anterior). Localize: colo do fêmur.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-femur-4",
+          "Descricao": "Epífise proximal: saliência lateral do fêmur",
+          "Item": "Trocanter maior",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-3306517a8a9d.png",
+              "indicação": "Fêmur direito em vermelho (vista anterior). Localize: trocanter maior.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-81817aebb11f.png",
+              "indicação": "Fêmur direito em vermelho (vista posterior). Localize: trocanter maior.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-femur-5",
+          "Descricao": "Epífise proximal: saliência posteromedial do fêmur",
+          "Item": "Trocanter menor",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-81817aebb11f.png",
+              "indicação": "Fêmur direito em vermelho (vista posterior). Localize: trocanter menor.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-femur-6",
+          "Descricao": "Epífise proximal: crista posterior entre os trocanteres",
+          "Item": "Crista intertrocantérica",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-81817aebb11f.png",
+              "indicação": "Fêmur direito em vermelho (vista posterior). Localize: crista intertrocantérica.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-femur-7",
+          "Descricao": "Diáfise do fêmur",
+          "Item": "Corpo do fêmur",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-3306517a8a9d.png",
+              "indicação": "Fêmur direito em vermelho (vista anterior). Localize: corpo do fêmur.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-femur-8",
+          "Descricao": "Corpo: crista longitudinal da face posterior do fêmur",
+          "Item": "Linha áspera",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-81817aebb11f.png",
+              "indicação": "Fêmur direito em vermelho (vista posterior). Localize: linha áspera.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-femur-9",
+          "Descricao": "Corpo: área triangular posterior acima dos côndilos",
+          "Item": "Face poplítea",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-81817aebb11f.png",
+              "indicação": "Fêmur direito em vermelho (vista posterior). Localize: face poplítea.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-femur-10",
+          "Descricao": "Epífise distal: saliência articular medial",
+          "Item": "Côndilo medial do fêmur",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-3306517a8a9d.png",
+              "indicação": "Fêmur direito em vermelho (vista anterior). Localize: côndilo medial do fêmur.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-81817aebb11f.png",
+              "indicação": "Fêmur direito em vermelho (vista posterior). Localize: côndilo medial do fêmur.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-femur-11",
+          "Descricao": "Epífise distal: saliência acima do côndilo medial",
+          "Item": "Epicôndilo medial do fêmur",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-0ab9a0f51a37.png",
+              "indicação": "Fêmur direito em vermelho (vista lateral esquerda). Localize: epicôndilo medial do fêmur.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-femur-12",
+          "Descricao": "Epífise distal: saliência articular lateral",
+          "Item": "Côndilo lateral do fêmur",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-3306517a8a9d.png",
+              "indicação": "Fêmur direito em vermelho (vista anterior). Localize: côndilo lateral do fêmur.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-81817aebb11f.png",
+              "indicação": "Fêmur direito em vermelho (vista posterior). Localize: côndilo lateral do fêmur.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-femur-13",
+          "Descricao": "Epífise distal: saliência acima do côndilo lateral",
+          "Item": "Epicôndilo lateral do fêmur",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-82a1f47a7dec.png",
+              "indicação": "Fêmur direito em vermelho (vista lateral direita). Localize: epicôndilo lateral do fêmur.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-femur-14",
+          "Descricao": "Epífise distal: face articular anterior para a patela",
+          "Item": "Face patelar",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-daec9e267d59.png",
+              "indicação": "Fêmur direito em vermelho (vista anterior). Localize: face patelar.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-femur-15",
+          "Descricao": "Epífise distal: depressão posterior entre os côndilos",
+          "Item": "Fossa intercondilar",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-81817aebb11f.png",
+              "indicação": "Fêmur direito em vermelho (vista posterior). Localize: fossa intercondilar.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-0c8decbb6fa5.png",
+              "indicação": "Fêmur direito em vermelho (vista inferior). Localize: fossa intercondilar.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "patela",
+      "Grupo": "Patela",
+      "itens": [
+        {
+          "id": "rot-patela-1",
+          "Descricao": "Margem superior da patela",
+          "Item": "Base da patela",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-5b5efb5503e2.png",
+              "indicação": "Patela direita em vermelho (vista anterior). Localize: base da patela.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-patela-2",
+          "Descricao": "Extremidade inferior da patela",
+          "Item": "Ápice da patela",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-5b5efb5503e2.png",
+              "indicação": "Patela direita em vermelho (vista anterior). Localize: ápice da patela.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-patela-3",
+          "Descricao": "Face posterior que se articula com o fêmur",
+          "Item": "Face articular da patela",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-4ed5df2dd66c.png",
+              "indicação": "Patela direita em vermelho (vista posterior). Localize: face articular da patela.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "tibia",
+      "Grupo": "Tíbia",
+      "itens": [
+        {
+          "id": "rot-tibia-1",
+          "Descricao": "Epífise proximal: massa articular medial",
+          "Item": "Côndilo medial da tíbia",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-6520513c92a0.png",
+              "indicação": "Tíbia direita em vermelho (vista anterior). Localize: côndilo medial da tíbia.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-tibia-2",
+          "Descricao": "Epífise proximal: massa articular lateral",
+          "Item": "Côndilo lateral da tíbia",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-6520513c92a0.png",
+              "indicação": "Tíbia direita em vermelho (vista anterior). Localize: côndilo lateral da tíbia.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-tibia-3",
+          "Descricao": "Epífise proximal: faces que se articulam com os côndilos do fêmur",
+          "Item": "Face articular superior da tíbia",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-7588522d7381.png",
+              "indicação": "Tíbia direita em vermelho (vista superior). Localize: face articular superior da tíbia.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-tibia-4",
+          "Descricao": "Epífise proximal: elevação entre as faces articulares superiores",
+          "Item": "Eminência intercondilar",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-7588522d7381.png",
+              "indicação": "Tíbia direita em vermelho (vista superior). Localize: eminência intercondilar.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-tibia-5",
+          "Descricao": "Diáfise da tíbia",
+          "Item": "Corpo da tíbia",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-6520513c92a0.png",
+              "indicação": "Tíbia direita em vermelho (vista anterior). Localize: corpo da tíbia.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-tibia-6",
+          "Descricao": "Corpo: saliência anterior onde se insere o ligamento da patela",
+          "Item": "Tuberosidade da tíbia",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-94c386635466.png",
+              "indicação": "Tíbia direita em vermelho (vista lateral direita). Localize: tuberosidade da tíbia.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-tibia-7",
+          "Descricao": "Corpo: crista anterior palpável da tíbia",
+          "Item": "Margem anterior da tíbia",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-d85eea75e18b.png",
+              "indicação": "Tíbia direita em vermelho (vista anterolateral direita). Localize: margem anterior da tíbia.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-tibia-8",
+          "Descricao": "Epífise distal: saliência medial do tornozelo",
+          "Item": "Maléolo medial",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-6520513c92a0.png",
+              "indicação": "Tíbia direita em vermelho (vista anterior). Localize: maléolo medial.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-eeae1bd3c139.png",
+              "indicação": "Tíbia direita em vermelho (vista lateral esquerda). Localize: maléolo medial.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-tibia-9",
+          "Descricao": "Epífise distal: depressão lateral para a fíbula",
+          "Item": "Incisura fibular",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-77efb1d34ca8.png",
+              "indicação": "Tíbia direita em vermelho (vista posterolateral direita). Localize: incisura fibular.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "fibula",
+      "Grupo": "Fíbula",
+      "itens": [
+        {
+          "id": "rot-fibula-1",
+          "Descricao": "Epífise proximal da fíbula",
+          "Item": "Cabeça da fíbula",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-b8e302ab0a39.png",
+              "indicação": "Fíbula direita em vermelho (vista lateral direita). Localize: cabeça da fíbula.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-fibula-2",
+          "Descricao": "Epífise proximal: ponta superior da cabeça da fíbula",
+          "Item": "Ápice da cabeça da fíbula",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-b8e302ab0a39.png",
+              "indicação": "Fíbula direita em vermelho (vista lateral direita). Localize: ápice da cabeça da fíbula.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-fibula-3",
+          "Descricao": "Epífise proximal: estreitamento abaixo da cabeça",
+          "Item": "Colo da fíbula",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-b8e302ab0a39.png",
+              "indicação": "Fíbula direita em vermelho (vista lateral direita). Localize: colo da fíbula.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-fibula-4",
+          "Descricao": "Diáfise da fíbula",
+          "Item": "Corpo da fíbula",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-b8e302ab0a39.png",
+              "indicação": "Fíbula direita em vermelho (vista lateral direita). Localize: corpo da fíbula.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-fibula-5",
+          "Descricao": "Epífise distal: saliência lateral do tornozelo",
+          "Item": "Maléolo lateral",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-b8e302ab0a39.png",
+              "indicação": "Fíbula direita em vermelho (vista lateral direita). Localize: maléolo lateral.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-e345574f2e3d.png",
+              "indicação": "Fíbula direita em vermelho (vista anterior). Localize: maléolo lateral.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-fibula-6",
+          "Descricao": "Epífise distal: depressão da face medial do maléolo lateral",
+          "Item": "Fossa do maléolo lateral",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-9d864a695748.png",
+              "indicação": "Fíbula direita em vermelho (vista posterior). Localize: fossa do maléolo lateral.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "ossos-tarsais",
+      "Grupo": "Ossos tarsais",
+      "itens": [
+        {
+          "id": "rot-ossos-tarsais-1",
+          "Descricao": "Osso tarsal que se articula com a tíbia e a fíbula",
+          "Item": "Tálus",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-0f4131064c9c.png",
+              "indicação": "Em vermelho: Tálus (vista superior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-a43114a22430.gif",
+              "indicação": "Em vermelho: Tálus (animação giratória).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-ossos-tarsais-2",
+          "Descricao": "Parte anterior do tálus que se articula com o navicular",
+          "Item": "Cabeça do tálus",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-0f4131064c9c.png",
+              "indicação": "Tálus direito em vermelho (vista superior). Localize: cabeça do tálus.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-ossos-tarsais-3",
+          "Descricao": "Parte estreita entre a cabeça e o corpo do tálus",
+          "Item": "Colo do tálus",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-0f4131064c9c.png",
+              "indicação": "Tálus direito em vermelho (vista superior). Localize: colo do tálus.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-ossos-tarsais-4",
+          "Descricao": "Face superior do tálus que se articula com a tíbia",
+          "Item": "Tróclea do tálus",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-60bd085407c7.png",
+              "indicação": "Tálus direito em vermelho (vista superior). Localize: tróclea do tálus.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-ossos-tarsais-5",
+          "Descricao": "Maior osso do tarso, que forma o calcanhar",
+          "Item": "Calcâneo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-a3f14a61fd34.png",
+              "indicação": "Em vermelho: Calcâneo (vista lateral direita).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-ossos-tarsais-6",
+          "Descricao": "Parte posterior saliente do calcâneo",
+          "Item": "Tuberosidade do calcâneo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-b9f26607ee09.png",
+              "indicação": "Calcâneo direito em vermelho (vista posterolateral direita). Localize: tuberosidade do calcâneo.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-ossos-tarsais-7",
+          "Descricao": "Projeção medial do calcâneo que sustenta o tálus",
+          "Item": "Sustentáculo do tálus",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-02d4feabd787.png",
+              "indicação": "Calcâneo direito em vermelho (vista lateral esquerda). Localize: sustentáculo do tálus.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-ossos-tarsais-8",
+          "Descricao": "Osso tarsal medial entre o tálus e os cuneiformes",
+          "Item": "Navicular",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-3e4b974555bc.png",
+              "indicação": "Em vermelho: Navicular (vista superior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-ossos-tarsais-9",
+          "Descricao": "Três ossos tarsais anteriores ao navicular",
+          "Item": "Cuneiformes (medial, intermédio e lateral)",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-2f765f816658.png",
+              "indicação": "Em vermelho: Cuneiformes (vista superior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-ossos-tarsais-10",
+          "Descricao": "Osso tarsal lateral anterior ao calcâneo",
+          "Item": "Cuboide",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-fed374df9aaa.png",
+              "indicação": "Em vermelho: Cuboide (vista superior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "ossos-metatarsais",
+      "Grupo": "Ossos metatarsais",
+      "itens": [
+        {
+          "id": "rot-ossos-metatarsais-1",
+          "Descricao": "Cinco ossos longos entre o tarso e as falanges",
+          "Item": "Ossos metatarsais (I-V)",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-deaf4298d8e3.png",
+              "indicação": "Em vermelho: Metatarsais (I–V) (vista superior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-ossos-metatarsais-2",
+          "Descricao": "Partes proximal, média e distal de cada metatarsal",
+          "Item": "Base, corpo e cabeça dos metatarsais",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-3c0bd3ea0a63.png",
+              "indicação": "Segundo metatarsal direito em vermelho (vista superior). Localize: base, corpo e cabeça dos metatarsais.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-ossos-metatarsais-3",
+          "Descricao": "Saliência plantar da base do primeiro metatarsal",
+          "Item": "Tuberosidade do I metatarsal",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-28f7b7cd106b.png",
+              "indicação": "Primeiro metatarsal direito em vermelho (vista lateral esquerda). Localize: tuberosidade do I metatarsal.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-ossos-metatarsais-4",
+          "Descricao": "Saliência lateral da base do quinto metatarsal",
+          "Item": "Tuberosidade do V metatarsal",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-47607c7b3643.png",
+              "indicação": "Quinto metatarsal direito em vermelho (vista lateral direita). Localize: tuberosidade do V metatarsal.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "ossos-dos-dedos-do-pe",
+      "Grupo": "Ossos dos dedos do pé",
+      "itens": [
+        {
+          "id": "rot-ossos-dos-dedos-do-pe-1",
+          "Descricao": "Falanges que se articulam com os metatarsais",
+          "Item": "Falange proximal do pé",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-febb7664537f.png",
+              "indicação": "Em vermelho: Falanges proximais (vista superior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-ossos-dos-dedos-do-pe-2",
+          "Descricao": "Falanges entre a proximal e a distal (ausente no hálux)",
+          "Item": "Falange média do pé",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-3d0045a777a1.png",
+              "indicação": "Em vermelho: Falanges médias (vista superior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-ossos-dos-dedos-do-pe-3",
+          "Descricao": "Falanges das extremidades dos dedos",
+          "Item": "Falange distal do pé",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-e57c7a6b390a.png",
+              "indicação": "Em vermelho: Falanges distais (vista superior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    }
+  ]
+}

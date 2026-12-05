@@ -1,0 +1,872 @@
+{
+  "schema": "bp3d_roteiro_v1",
+  "grupos": [
+    {
+      "ID": "traqueia",
+      "Grupo": "Traqueia",
+      "itens": [
+        {
+          "id": "rot-traqueia-1",
+          "Descricao": "A traqueia passa do pescoço ao tórax na altura da abertura superior do tórax",
+          "Item": "Partes cervical e torácica da traqueia",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-4d6626312bd5.png",
+              "indicação": "Traqueia em vermelho (vista anterior). Localize: partes cervical e torácica da traqueia.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-traqueia-2",
+          "Descricao": "Anéis cartilagíneos em C da traqueia",
+          "Item": "Cartilagens traqueais",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-4d6626312bd5.png",
+              "indicação": "Traqueia em vermelho (vista anterior). Localize: cartilagens traqueais.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-traqueia-3",
+          "Descricao": "Tecido fibroso entre as cartilagens traqueais",
+          "Item": "Ligamentos anulares",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-4d6626312bd5.png",
+              "indicação": "Traqueia em vermelho (vista anterior). Localize: ligamentos anulares.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-traqueia-4",
+          "Descricao": "Parede posterior da traqueia, sem cartilagem",
+          "Item": "Parede membranácea",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-1f0cce6c8717.png",
+              "indicação": "Traqueia em vermelho (vista posterior). Localize: parede membranácea.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-traqueia-5",
+          "Descricao": "Crista interna na bifurcação da traqueia",
+          "Item": "Carina da traqueia",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-cc99c05081be.png",
+              "indicação": "Em vermelho: Traqueia e brônquios principais (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "arvore-bronquial",
+      "Grupo": "Árvore bronquial",
+      "itens": [
+        {
+          "id": "rot-arvore-bronquial-1",
+          "Descricao": "Mais curto, largo e vertical que o esquerdo",
+          "Item": "Brônquio principal direito",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-b2dd55fb2882.png",
+              "indicação": "Em vermelho: Brônquio principal direito (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-arvore-bronquial-2",
+          "Descricao": "Brônquio",
+          "Item": "Brônquio lobar superior direito",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-5d8c97e454a3.png",
+              "indicação": "Em vermelho: Brônquio lobar superior direito (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-arvore-bronquial-3",
+          "Descricao": "Brônquio",
+          "Item": "Brônquio lobar médio",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-af735df039cf.png",
+              "indicação": "Em vermelho: Brônquio lobar médio (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-arvore-bronquial-4",
+          "Descricao": "Brônquio",
+          "Item": "Brônquio lobar inferior direito",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-382b77c2a8ce.png",
+              "indicação": "Em vermelho: Brônquio lobar inferior direito (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-arvore-bronquial-5",
+          "Descricao": "Ramos dos brônquios lobares para os segmentos broncopulmonares",
+          "Item": "Brônquios segmentares direitos",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-d590548d381a.png",
+              "indicação": "Em vermelho: Árvores bronquiais segmentares (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-arvore-bronquial-6",
+          "Descricao": "Mais longo e horizontal que o direito",
+          "Item": "Brônquio principal esquerdo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-5d38d1567e13.png",
+              "indicação": "Em vermelho: Brônquio principal esquerdo (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-arvore-bronquial-7",
+          "Descricao": "Brônquio",
+          "Item": "Brônquio lobar superior esquerdo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-ce66adfb9e7a.png",
+              "indicação": "Em vermelho: Brônquio lobar superior esquerdo (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-arvore-bronquial-8",
+          "Descricao": "Brônquio",
+          "Item": "Brônquio lobar inferior esquerdo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-61c91c5092e8.png",
+              "indicação": "Em vermelho: Brônquio lobar inferior esquerdo (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-arvore-bronquial-9",
+          "Descricao": "Ramos dos brônquios lobares esquerdos",
+          "Item": "Brônquios segmentares esquerdos",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-6a151e0c3d4a.png",
+              "indicação": "Em vermelho: Árvores bronquiais segmentares (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "pulmao",
+      "Grupo": "Pulmão",
+      "itens": [
+        {
+          "id": "rot-pulmao-1",
+          "Descricao": "Face inferior côncava apoiada no diafragma",
+          "Item": "Base do pulmão",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-0438c1b77f43.png",
+              "indicação": "Pulmão direito em vermelho (vista inferior). Localize: base do pulmão.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-pulmao-2",
+          "Descricao": "Extremidade superior que se projeta acima da clavícula",
+          "Item": "Ápice do pulmão",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-de572af13e42.png",
+              "indicação": "Pulmão direito em vermelho (vista anterior). Localize: ápice do pulmão.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-pulmao-3",
+          "Descricao": "Face voltada para as costelas",
+          "Item": "Face costal",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-f7290dac48d0.png",
+              "indicação": "Pulmão direito em vermelho (vista lateral direita). Localize: face costal.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-pulmao-4",
+          "Descricao": "Face medial voltada para o mediastino",
+          "Item": "Face mediastinal",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-fb406d4c8e03.png",
+              "indicação": "Pulmão direito em vermelho (vista lateral esquerda). Localize: face mediastinal.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-pulmao-5",
+          "Descricao": "Depressão da face mediastinal do pulmão esquerdo",
+          "Item": "Impressão cardíaca (pulmão esquerdo)",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-6bb7c033c741.png",
+              "indicação": "Pulmão esquerdo em vermelho (vista lateral direita). Localize: impressão cardíaca (pulmão esquerdo).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-pulmao-6",
+          "Descricao": "Sulco da face mediastinal do pulmão esquerdo",
+          "Item": "Impressão da aorta (pulmão esquerdo)",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-6bb7c033c741.png",
+              "indicação": "Pulmão esquerdo em vermelho (vista lateral direita). Localize: impressão da aorta (pulmão esquerdo).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-pulmao-7",
+          "Descricao": "Sulco da face mediastinal do pulmão direito",
+          "Item": "Impressão da veia ázigo (pulmão direito)",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-fb406d4c8e03.png",
+              "indicação": "Pulmão direito em vermelho (vista lateral esquerda). Localize: impressão da veia ázigo (pulmão direito).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-pulmao-8",
+          "Descricao": "Face inferior apoiada no diafragma",
+          "Item": "Face diafragmática do pulmão",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-0438c1b77f43.png",
+              "indicação": "Pulmão direito em vermelho (vista inferior). Localize: face diafragmática do pulmão.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-pulmao-9",
+          "Descricao": "Faces dos lobos voltadas para as fissuras",
+          "Item": "Face interlobar",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-a726c9c2ffc2.png",
+              "indicação": "Lobo superior direito em vermelho (vista lateral direita). Localize: face interlobar.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-pulmao-10",
+          "Descricao": "Região da face mediastinal por onde entram e saem as estruturas da raiz",
+          "Item": "Hilo do pulmão",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-fb1f01bd28df.png",
+              "indicação": "Pulmão direito em vermelho (vista lateral esquerda). Localize: hilo do pulmão.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-pulmao-11",
+          "Descricao": "Conjunto de brônquio, vasos e nervos que entram pelo hilo",
+          "Item": "Raiz do pulmão",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-3e8edf54f29a.png",
+              "indicação": "Em vermelho: Brônquio principal e vasos pulmonares direitos (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-pulmao-12",
+          "Descricao": "Lobo acima da fissura oblíqua (e da horizontal, à direita)",
+          "Item": "Lobo superior",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-d7db7a8954b7.png",
+              "indicação": "Em vermelho: Lobos superiores (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-a28013b08e20.gif",
+              "indicação": "Em vermelho: Lobos superiores (animação giratória).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-pulmao-13",
+          "Descricao": "Projeção inferior do lobo superior esquerdo",
+          "Item": "Língula do pulmão esquerdo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-ecc94c797cbb.png",
+              "indicação": "Em vermelho: Segmentos lingulares (vista anterolateral esquerda).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-pulmao-14",
+          "Descricao": "Elemento do pulmão",
+          "Item": "Lobo médio do pulmão direito",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-1623ac790b3a.png",
+              "indicação": "Em vermelho: Lobo médio do pulmão direito (vista anterolateral direita).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-pulmao-15",
+          "Descricao": "Lobo abaixo da fissura oblíqua",
+          "Item": "Lobo inferior",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-65c6de7b8826.png",
+              "indicação": "Em vermelho: Lobos inferiores (vista posterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-pulmao-16",
+          "Descricao": "Fissura que separa o lobo inferior dos demais",
+          "Item": "Fissura oblíqua",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-bf9b86556078.png",
+              "indicação": "Lobo inferior direito em vermelho (vista lateral direita). Localize: fissura oblíqua.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-pulmao-17",
+          "Descricao": "Fissura entre os lobos superior e médio",
+          "Item": "Fissura horizontal do pulmão direito",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-28c66f5e0302.png",
+              "indicação": "Lobo médio em vermelho (vista lateral direita). Localize: fissura horizontal do pulmão direito.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-pulmao-18",
+          "Descricao": "Unidades anatômicas de cada lobo, ventiladas por um brônquio segmentar",
+          "Item": "Segmentos broncopulmonares",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-a5c029532517.png",
+              "indicação": "Em vermelho: Exemplos de segmentos broncopulmonares (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "pleura",
+      "Grupo": "Pleura",
+      "itens": [
+        {
+          "id": "rot-pleura-1",
+          "Descricao": "Reveste a superfície do pulmão",
+          "Item": "Pleura visceral",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-98b1b8cfbac9.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: a pleura não é modelada no BodyParts3D; ela reveste o pulmão e a parede torácica. Pulmões em vermelho (vista anterior). Localize: pleura visceral.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-pleura-2",
+          "Descricao": "Reveste a parede da cavidade torácica",
+          "Item": "Pleura parietal",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-98b1b8cfbac9.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: a pleura não é modelada no BodyParts3D; ela reveste o pulmão e a parede torácica. Pulmões em vermelho (vista anterior). Localize: pleura parietal.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-pleura-3",
+          "Descricao": "Parte da pleura parietal acima da abertura superior do tórax",
+          "Item": "Cúpula da pleura",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-98b1b8cfbac9.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: a pleura não é modelada no BodyParts3D; ela reveste o pulmão e a parede torácica. Pulmões em vermelho (vista anterior). Localize: cúpula da pleura.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-pleura-4",
+          "Descricao": "Reveste as costelas",
+          "Item": "Parte costal da pleura parietal",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-d2036f0ed4c4.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: a pleura não é modelada no BodyParts3D; ela reveste o pulmão e a parede torácica. Pulmões em vermelho (vista lateral direita). Localize: parte costal da pleura parietal.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-pleura-5",
+          "Descricao": "Reveste o mediastino",
+          "Item": "Parte mediastinal da pleura parietal",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-98b1b8cfbac9.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: a pleura não é modelada no BodyParts3D; ela reveste o pulmão e a parede torácica. Pulmões em vermelho (vista anterior). Localize: parte mediastinal da pleura parietal.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-pleura-6",
+          "Descricao": "Reveste o diafragma",
+          "Item": "Parte diafragmática da pleura parietal",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-b1445d3da9f9.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: a pleura não é modelada no BodyParts3D; ela reveste o pulmão e a parede torácica. Pulmões em vermelho (vista inferior). Localize: parte diafragmática da pleura parietal.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-pleura-7",
+          "Descricao": "Espaço virtual entre as pleuras visceral e parietal",
+          "Item": "Cavidade pleural",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-98b1b8cfbac9.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: a pleura não é modelada no BodyParts3D; ela reveste o pulmão e a parede torácica. Pulmões em vermelho (vista anterior). Localize: cavidade pleural.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-pleura-8",
+          "Descricao": "Recesso entre as partes costal e diafragmática",
+          "Item": "Recesso costodiafragmático",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-d2036f0ed4c4.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: a pleura não é modelada no BodyParts3D; ela reveste o pulmão e a parede torácica. Pulmões em vermelho (vista lateral direita). Localize: recesso costodiafragmático.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-pleura-9",
+          "Descricao": "Recesso entre as partes costal e mediastinal",
+          "Item": "Recesso costomediastinal",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-98b1b8cfbac9.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: a pleura não é modelada no BodyParts3D; ela reveste o pulmão e a parede torácica. Pulmões em vermelho (vista anterior). Localize: recesso costomediastinal.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "mediastino",
+      "Grupo": "Mediastino",
+      "itens": [
+        {
+          "id": "rot-mediastino-1",
+          "Descricao": "Acima do plano do ângulo do esterno",
+          "Item": "Mediastino superior",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-78a430338094.png",
+              "indicação": "Em vermelho: Mediastino superior (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-mediastino-2",
+          "Descricao": "Abaixo do plano do ângulo do esterno",
+          "Item": "Mediastino inferior",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-98f69703c05f.png",
+              "indicação": "Em vermelho: Mediastino inferior (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-mediastino-3",
+          "Descricao": "Entre o esterno e o pericárdio",
+          "Item": "Mediastino inferior anterior",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-9879bab28f7b.png",
+              "indicação": "Em vermelho: Mediastino inferior anterior (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-mediastino-4",
+          "Descricao": "Contém o coração e o pericárdio",
+          "Item": "Mediastino inferior médio",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-6384cef2400b.png",
+              "indicação": "Em vermelho: Mediastino inferior médio (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-mediastino-5",
+          "Descricao": "Entre o pericárdio e a coluna vertebral",
+          "Item": "Mediastino inferior posterior",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-b7c1ace94a1f.png",
+              "indicação": "Em vermelho: Mediastino inferior posterior (vista lateral direita).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    }
+  ]
+}

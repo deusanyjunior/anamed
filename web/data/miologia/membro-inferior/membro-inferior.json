@@ -1,0 +1,1289 @@
+{
+  "schema": "bp3d_roteiro_v1",
+  "grupos": [
+    {
+      "ID": "regiao-glutea",
+      "Grupo": "Região glútea",
+      "itens": [
+        {
+          "id": "rot-regiao-glutea-1",
+          "Descricao": "Músculo mais superficial da região glútea; estende a coxa",
+          "Item": "M. glúteo máximo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-ab20228889e2.png",
+              "indicação": "Em vermelho: M. glúteo máximo (vista posterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-67fb0198fd10.gif",
+              "indicação": "Em vermelho: M. glúteo máximo (animação giratória).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-regiao-glutea-2",
+          "Descricao": "Abduz a coxa e estabiliza a pelve",
+          "Item": "M. glúteo médio",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-5df708f01c45.png",
+              "indicação": "Em vermelho: M. glúteo médio (vista posterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-regiao-glutea-3",
+          "Descricao": "Profundo ao glúteo médio; abduz a coxa",
+          "Item": "M. glúteo mínimo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-92c9f064cd53.png",
+              "indicação": "Em vermelho: M. glúteo mínimo (vista posterolateral direita).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-regiao-glutea-4",
+          "Descricao": "Tensiona a fáscia lata e o trato iliotibial",
+          "Item": "M. tensor da fáscia lata",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-09d0c0337d39.png",
+              "indicação": "Em vermelho: M. tensor da fáscia lata (vista lateral direita).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-regiao-glutea-5",
+          "Descricao": "Do sacro ao trocanter maior; rotador lateral",
+          "Item": "M. piriforme",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-d9899166a7b8.png",
+              "indicação": "Em vermelho: M. piriforme (vista posterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-regiao-glutea-6",
+          "Descricao": "Rotador lateral da coxa",
+          "Item": "M. gêmeo superior",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-adc999bda8a6.png",
+              "indicação": "Em vermelho: M. gêmeo superior (vista posterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-regiao-glutea-7",
+          "Descricao": "Rotador lateral da coxa",
+          "Item": "M. gêmeo inferior",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-ed697ddeedfc.png",
+              "indicação": "Em vermelho: M. gêmeo inferior (vista posterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-regiao-glutea-8",
+          "Descricao": "Rotador lateral; origina-se na face interna da membrana obturadora",
+          "Item": "M. obturador interno",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-5dc6b86784c6.png",
+              "indicação": "Em vermelho: M. obturador interno (vista posterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-regiao-glutea-9",
+          "Descricao": "Rotador lateral da coxa",
+          "Item": "M. quadrado femoral",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-da93dac17fbc.png",
+              "indicação": "Em vermelho: M. quadrado femoral (vista posterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-regiao-glutea-10",
+          "Descricao": "Rotador lateral; alguns autores o incluem no compartimento medial da coxa",
+          "Item": "M. obturador externo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-0bf89352d283.png",
+              "indicação": "Em vermelho: M. obturador externo (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "coxa-compartimento-anterior",
+      "Grupo": "Coxa — compartimento anterior",
+      "itens": [
+        {
+          "id": "rot-coxa-compartimento-anterior-1",
+          "Descricao": "Músculo mais longo do corpo; participa da pata de ganso",
+          "Item": "M. sartório",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-7f00a789975b.png",
+              "indicação": "Em vermelho: M. sartório (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-coxa-compartimento-anterior-2",
+          "Descricao": "Principal flexor da coxa, formado pelos Mm. psoas maior e ilíaco",
+          "Item": "M. iliopsoas",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-a2ef55c42c9c.png",
+              "indicação": "Em vermelho: M. iliopsoas (psoas maior e ilíaco) (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-coxa-compartimento-anterior-3",
+          "Descricao": "Origina-se nas vértebras lombares",
+          "Item": "M. psoas maior",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-6646fb1c7d00.png",
+              "indicação": "Em vermelho: M. psoas maior (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-coxa-compartimento-anterior-4",
+          "Descricao": "Origina-se na fossa ilíaca",
+          "Item": "M. ilíaco",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-4b409097ce79.png",
+              "indicação": "Em vermelho: M. ilíaco (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-coxa-compartimento-anterior-5",
+          "Descricao": "Extensor do joelho com quatro cabeças",
+          "Item": "M. quadríceps femoral",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-4321bb583e54.png",
+              "indicação": "Em vermelho: M. quadríceps femoral (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-coxa-compartimento-anterior-6",
+          "Descricao": "Cabeça do quadríceps que cruza o quadril e o joelho",
+          "Item": "M. reto da coxa",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-df4efea6e97b.png",
+              "indicação": "Em vermelho: M. reto da coxa (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-coxa-compartimento-anterior-7",
+          "Descricao": "Cabeça medial do quadríceps",
+          "Item": "M. vasto medial",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-39cca2586ab8.png",
+              "indicação": "Em vermelho: M. vasto medial (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-coxa-compartimento-anterior-8",
+          "Descricao": "Cabeça lateral do quadríceps",
+          "Item": "M. vasto lateral",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-b0160c6260a0.png",
+              "indicação": "Em vermelho: M. vasto lateral (vista lateral direita).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-coxa-compartimento-anterior-9",
+          "Descricao": "Cabeça profunda do quadríceps, sob o reto da coxa",
+          "Item": "M. vasto intermédio",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-fa30953078ff.png",
+              "indicação": "Em vermelho: M. vasto intermédio (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "coxa-compartimento-medial",
+      "Grupo": "Coxa — compartimento medial",
+      "itens": [
+        {
+          "id": "rot-coxa-compartimento-medial-1",
+          "Descricao": "Adutor e flexor da coxa; alguns autores o incluem no compartimento anterior",
+          "Item": "M. pectíneo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-9c36c29a758d.png",
+              "indicação": "Em vermelho: M. pectíneo (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-coxa-compartimento-medial-2",
+          "Descricao": "Adutor; participa da pata de ganso",
+          "Item": "M. grácil",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-75cfcf147ee9.png",
+              "indicação": "Em vermelho: M. grácil (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-coxa-compartimento-medial-3",
+          "Descricao": "Adutor da coxa",
+          "Item": "M. adutor longo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-1a69adaa87d5.png",
+              "indicação": "Em vermelho: M. adutor longo (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-coxa-compartimento-medial-4",
+          "Descricao": "Adutor da coxa, profundo ao adutor longo",
+          "Item": "M. adutor curto",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-f355c6238457.png",
+              "indicação": "Em vermelho: M. adutor curto (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-coxa-compartimento-medial-5",
+          "Descricao": "Maior dos adutores da coxa",
+          "Item": "M. adutor magno",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-a90b30ebafd4.png",
+              "indicação": "Em vermelho: M. adutor magno (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-4040deb2fc12.png",
+              "indicação": "Em vermelho: M. adutor magno (vista posterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "coxa-compartimento-posterior",
+      "Grupo": "Coxa — compartimento posterior",
+      "itens": [
+        {
+          "id": "rot-coxa-compartimento-posterior-1",
+          "Descricao": "Flexor do joelho e extensor da coxa, com duas cabeças",
+          "Item": "M. bíceps femoral",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-0363d333b5fa.png",
+              "indicação": "Em vermelho: M. bíceps femoral (vista posterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-coxa-compartimento-posterior-2",
+          "Descricao": "Origina-se no túber isquiático",
+          "Item": "Cabeça longa do bíceps femoral",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-485f769bb66c.png",
+              "indicação": "Em vermelho: Cabeça longa do bíceps femoral (vista posterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-coxa-compartimento-posterior-3",
+          "Descricao": "Origina-se na linha áspera do fêmur",
+          "Item": "Cabeça curta do bíceps femoral",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-0817cb9f77c3.png",
+              "indicação": "Em vermelho: Cabeça curta do bíceps femoral (vista posterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-coxa-compartimento-posterior-4",
+          "Descricao": "Flexor do joelho; participa da pata de ganso",
+          "Item": "M. semitendíneo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-feb082c5b7d9.png",
+              "indicação": "Em vermelho: M. semitendíneo (vista posterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-coxa-compartimento-posterior-5",
+          "Descricao": "Flexor do joelho, profundo ao semitendíneo",
+          "Item": "M. semimembranáceo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-3252f7d1ed32.png",
+              "indicação": "Em vermelho: M. semimembranáceo (vista posterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "perna-compartimentos-anterior-e-lateral",
+      "Grupo": "Perna — compartimentos anterior e lateral",
+      "itens": [
+        {
+          "id": "rot-perna-compartimentos-anterior-e-lateral-1",
+          "Descricao": "Compartimento anterior: dorsiflexor e inversor do pé",
+          "Item": "M. tibial anterior",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-1dacc68cd1fd.png",
+              "indicação": "Em vermelho: M. tibial anterior (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-perna-compartimentos-anterior-e-lateral-2",
+          "Descricao": "Compartimento anterior: estende os dedos II a V",
+          "Item": "M. extensor longo dos dedos",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-484ba1604867.png",
+              "indicação": "Em vermelho: M. extensor longo dos dedos (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-perna-compartimentos-anterior-e-lateral-3",
+          "Descricao": "Compartimento anterior: estende o hálux",
+          "Item": "M. extensor longo do hálux",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-8bffe8e66f71.png",
+              "indicação": "Em vermelho: M. extensor longo do hálux (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-perna-compartimentos-anterior-e-lateral-4",
+          "Descricao": "Compartimento lateral: everte e flete plantarmente o pé",
+          "Item": "M. fibular longo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-f7f476c2b985.png",
+              "indicação": "Em vermelho: M. fibular longo (vista lateral direita).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-perna-compartimentos-anterior-e-lateral-5",
+          "Descricao": "Compartimento lateral: everte o pé",
+          "Item": "M. fibular curto",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-4cb005be52fb.png",
+              "indicação": "Em vermelho: M. fibular curto (vista lateral direita).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "perna-posterior-musculos-superficiais",
+      "Grupo": "Perna posterior — músculos superficiais",
+      "itens": [
+        {
+          "id": "rot-perna-posterior-musculos-superficiais-1",
+          "Descricao": "Conjunto do gastrocnêmio e do sóleo; flexor plantar",
+          "Item": "M. tríceps sural",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-a439c35560d0.png",
+              "indicação": "Em vermelho: M. tríceps sural (vista posterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-perna-posterior-musculos-superficiais-2",
+          "Descricao": "Músculo superficial da panturrilha com duas cabeças",
+          "Item": "M. gastrocnêmio",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-a2dca4c3f9d3.png",
+              "indicação": "Em vermelho: M. gastrocnêmio (vista posterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-perna-posterior-musculos-superficiais-3",
+          "Descricao": "Origina-se acima do côndilo medial do fêmur",
+          "Item": "Cabeça medial do gastrocnêmio",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-93ddf622c521.png",
+              "indicação": "Em vermelho: Cabeça medial do gastrocnêmio (vista posterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-perna-posterior-musculos-superficiais-4",
+          "Descricao": "Origina-se acima do côndilo lateral do fêmur",
+          "Item": "Cabeça lateral do gastrocnêmio",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-10f4dba56af6.png",
+              "indicação": "Em vermelho: Cabeça lateral do gastrocnêmio (vista posterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-perna-posterior-musculos-superficiais-5",
+          "Descricao": "Profundo ao gastrocnêmio",
+          "Item": "M. sóleo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-dae15ff7f52c.png",
+              "indicação": "Em vermelho: M. sóleo (vista posterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-perna-posterior-musculos-superficiais-6",
+          "Descricao": "Tendão comum do tríceps sural que se insere no calcâneo",
+          "Item": "Tendão calcâneo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-23e09ae3ac11.png",
+              "indicação": "Em vermelho: Tendão calcâneo (vista posterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "perna-posterior-musculos-profundos",
+      "Grupo": "Perna posterior — músculos profundos",
+      "itens": [
+        {
+          "id": "rot-perna-posterior-musculos-profundos-1",
+          "Descricao": "Músculo de ventre curto e tendão longo",
+          "Item": "M. plantar",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-286a57581c5b.png",
+              "indicação": "Em vermelho: M. plantar (vista posterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-perna-posterior-musculos-profundos-2",
+          "Descricao": "Forma o assoalho da fossa poplítea; destrava o joelho",
+          "Item": "M. poplíteo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-537cd7150511.png",
+              "indicação": "Em vermelho: M. poplíteo (vista posterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-perna-posterior-musculos-profundos-3",
+          "Descricao": "Flexor plantar e inversor do pé",
+          "Item": "M. tibial posterior",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-560dd831d91d.png",
+              "indicação": "Em vermelho: M. tibial posterior (vista posterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-perna-posterior-musculos-profundos-4",
+          "Descricao": "Flexiona os dedos II a V",
+          "Item": "M. flexor longo dos dedos",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-3f39351d0b0b.png",
+              "indicação": "Em vermelho: M. flexor longo dos dedos (vista posterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-perna-posterior-musculos-profundos-5",
+          "Descricao": "Flexiona o hálux",
+          "Item": "M. flexor longo do hálux",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-87d1c7f2d241.png",
+              "indicação": "Em vermelho: M. flexor longo do hálux (vista posterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "fascias-e-regioes-do-membro-inferior",
+      "Grupo": "Fáscias e regiões do membro inferior",
+      "itens": [
+        {
+          "id": "rot-fascias-e-regioes-do-membro-inferior-1",
+          "Descricao": "Fáscia profunda que envolve a coxa",
+          "Item": "Fáscia lata",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-b0220bc4597d.png",
+              "indicação": "Em vermelho: Fáscia lata (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-fascias-e-regioes-do-membro-inferior-2",
+          "Descricao": "Espessamento lateral da fáscia lata",
+          "Item": "Trato iliotibial",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-54faf3198934.png",
+              "indicação": "Em vermelho: Trato iliotibial (vista lateral direita).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-fascias-e-regioes-do-membro-inferior-3",
+          "Descricao": "Região limitada pelo ligamento inguinal, M. sartório e M. adutor longo",
+          "Item": "Trígono femoral",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-b0302525a65c.png",
+              "indicação": "Em vermelho: Mm. sartório e adutor longo (limites) (vista anterior). O ligamento inguinal (limite superior) não é modelado.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-fascias-e-regioes-do-membro-inferior-4",
+          "Descricao": "Canal entre o M. vasto medial, os adutores e o M. sartório",
+          "Item": "Canal dos adutores",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-dad810f906aa.png",
+              "indicação": "Em vermelho: Mm. sartório, vasto medial e adutores (limites) (vista anterolateral esquerda).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-fascias-e-regioes-do-membro-inferior-5",
+          "Descricao": "Região posterior do joelho limitada pelos isquiotibiais e pelo gastrocnêmio",
+          "Item": "Fossa poplítea",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-360732f0c1fb.png",
+              "indicação": "Em vermelho: Músculos que limitam a fossa poplítea (vista posterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-fascias-e-regioes-do-membro-inferior-6",
+          "Descricao": "Faixas fibrosas anteriores do tornozelo sobre os tendões extensores",
+          "Item": "Retináculo dos músculos extensores",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-e4877830293b.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: retináculo não modelado; Em vermelho: Tíbia e fíbula direitas (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-fascias-e-regioes-do-membro-inferior-7",
+          "Descricao": "Faixas fibrosas laterais que prendem os tendões fibulares",
+          "Item": "Retináculo dos músculos fibulares",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-c783e7dd31bc.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: retináculo não modelado; Em vermelho: Mm. fibulares longo e curto (vista lateral direita).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-fascias-e-regioes-do-membro-inferior-8",
+          "Descricao": "Faixa fibrosa medial do tornozelo sobre os tendões flexores",
+          "Item": "Retináculo dos músculos flexores",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-c2ddfe795f43.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: retináculo não modelado; Em vermelho: Tíbia e calcâneo direitos (vista lateral esquerda).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "musculos-do-dorso-do-pe",
+      "Grupo": "Músculos do dorso do pé",
+      "itens": [
+        {
+          "id": "rot-musculos-do-dorso-do-pe-1",
+          "Descricao": "Estende os dedos II a IV",
+          "Item": "M. extensor curto dos dedos",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-33c5e78b2d2d.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: músculo não modelado; M. extensor curto do hálux (vizinho) em vermelho (vista superior). Localize: M. extensor curto dos dedos. O extensor curto dos dedos fica lateral ao extensor curto do hálux.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-musculos-do-dorso-do-pe-2",
+          "Descricao": "Estende o hálux",
+          "Item": "M. extensor curto do hálux",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-33c5e78b2d2d.png",
+              "indicação": "Em vermelho: M. extensor curto do hálux (vista superior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-musculos-do-dorso-do-pe-3",
+          "Descricao": "Abduzem os dedos do pé",
+          "Item": "Mm. interósseos dorsais do pé",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-0a8d17e0c0b7.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: músculo não modelado; Metatarsais II–IV em vermelho (vista superior). Localize: Mm. interósseos dorsais do pé. Os interósseos dorsais ocupam os espaços entre os metatarsais.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "musculos-da-planta-do-pe",
+      "Grupo": "Músculos da planta do pé",
+      "itens": [
+        {
+          "id": "rot-musculos-da-planta-do-pe-1",
+          "Descricao": "Lâmina fibrosa da planta do pé",
+          "Item": "Aponeurose plantar",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-5ec7f88dc99c.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: aponeurose não modelada; Calcâneo direito (origem) em vermelho (vista inferior). Localize: aponeurose plantar.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-musculos-da-planta-do-pe-2",
+          "Descricao": "Grupo medial: abduz o hálux",
+          "Item": "M. abdutor do hálux",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-27f3e72ff0c8.png",
+              "indicação": "Em vermelho: M. abdutor do hálux (vista inferior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-musculos-da-planta-do-pe-3",
+          "Descricao": "Grupo medial: flexiona o hálux",
+          "Item": "M. flexor curto do hálux",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-f0abf1522e94.png",
+              "indicação": "Em vermelho: M. flexor curto do hálux (vista inferior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-musculos-da-planta-do-pe-4",
+          "Descricao": "Grupo medial: aduz o hálux",
+          "Item": "M. adutor do hálux",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-f8255cdcf118.png",
+              "indicação": "Em vermelho: M. adutor do hálux (vista inferior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-musculos-da-planta-do-pe-5",
+          "Descricao": "Grupo lateral: abduz o dedo mínimo",
+          "Item": "M. abdutor do dedo mínimo do pé",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-86e4ec3f0255.png",
+              "indicação": "Em vermelho: M. abdutor do dedo mínimo do pé (vista inferior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-musculos-da-planta-do-pe-6",
+          "Descricao": "Grupo lateral: flexiona o dedo mínimo",
+          "Item": "M. flexor curto do dedo mínimo do pé",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-49a9b1dc05df.png",
+              "indicação": "Em vermelho: M. flexor curto do dedo mínimo do pé (vista inferior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-musculos-da-planta-do-pe-7",
+          "Descricao": "Grupo lateral",
+          "Item": "M. oponente do dedo mínimo do pé",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-044edd30ccfd.png",
+              "indicação": "Em vermelho: M. oponente do dedo mínimo do pé (vista inferior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-musculos-da-planta-do-pe-8",
+          "Descricao": "Grupo intermédio: flexiona os dedos II a V",
+          "Item": "M. flexor curto dos dedos",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-ef38865e49c0.png",
+              "indicação": "Em vermelho: M. flexor curto dos dedos (vista inferior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-musculos-da-planta-do-pe-9",
+          "Descricao": "Grupo intermédio: insere-se no tendão do flexor longo dos dedos",
+          "Item": "M. quadrado plantar",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-3bda5e661903.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: músculo não modelado; M. flexor longo dos dedos (onde se insere) em vermelho (vista inferior). Localize: M. quadrado plantar.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-musculos-da-planta-do-pe-10",
+          "Descricao": "Grupo intermédio",
+          "Item": "Mm. lumbricais do pé",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-2b46ed963936.png",
+              "indicação": "Em vermelho: Mm. lumbricais do pé (vista inferior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-musculos-da-planta-do-pe-11",
+          "Descricao": "Grupo intermédio: aduzem os dedos",
+          "Item": "Mm. interósseos plantares",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-30c03645e175.png",
+              "indicação": "Em vermelho: Mm. interósseos plantares (vista inferior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    }
+  ]
+}

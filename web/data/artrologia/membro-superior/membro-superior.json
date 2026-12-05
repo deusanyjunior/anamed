@@ -1,0 +1,470 @@
+{
+  "schema": "bp3d_roteiro_v1",
+  "grupos": [
+    {
+      "ID": "caracteristicas-comuns-as-articulacoes-sinoviais",
+      "Grupo": "Características comuns às articulações sinoviais",
+      "itens": [
+        {
+          "id": "rot-caracteristicas-comuns-as-articulacoes-sinoviais-1",
+          "Descricao": "Camada externa fibrosa da cápsula articular",
+          "Item": "Cápsula articular – membrana fibrosa",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-b59c04dacca8.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: cápsula, membrana sinovial e cartilagem articular não são modeladas; Úmero e escápula direitos (articulação do ombro como exemplo) em vermelho (vista anterior). Localize: cápsula articular – membrana fibrosa.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-caracteristicas-comuns-as-articulacoes-sinoviais-2",
+          "Descricao": "Camada interna da cápsula que produz o líquido sinovial",
+          "Item": "Cápsula articular – membrana sinovial",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-b59c04dacca8.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: cápsula, membrana sinovial e cartilagem articular não são modeladas; Úmero e escápula direitos (articulação do ombro como exemplo) em vermelho (vista anterior). Localize: cápsula articular – membrana sinovial.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-caracteristicas-comuns-as-articulacoes-sinoviais-3",
+          "Descricao": "Cartilagem hialina que reveste as faces articulares",
+          "Item": "Cartilagem articular",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-b59c04dacca8.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: cápsula, membrana sinovial e cartilagem articular não são modeladas; Úmero e escápula direitos (articulação do ombro como exemplo) em vermelho (vista anterior). Localize: cartilagem articular.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "complexo-articular-do-ombro",
+      "Grupo": "Complexo articular do ombro",
+      "itens": [
+        {
+          "id": "rot-complexo-articular-do-ombro-1",
+          "Descricao": "Une o processo coracoide ao acrômio",
+          "Item": "Ligamento coracoacromial",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-807838dde6f4.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: ligamento não modelado; Em vermelho: Escápula direita (vista anterossuperior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-complexo-articular-do-ombro-2",
+          "Descricao": "Art. sinovial plana entre o acrômio e a clavícula",
+          "Item": "Articulação acromioclavicular",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-57cda0547cc2.png",
+              "indicação": "Em vermelho: Clavícula e escápula direitas (vista anterossuperior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-complexo-articular-do-ombro-3",
+          "Descricao": "Reforço da cápsula articular acromioclavicular",
+          "Item": "Ligamento acromioclavicular",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-57cda0547cc2.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: ligamento não modelado; Em vermelho: Clavícula e escápula direitas (vista anterossuperior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-complexo-articular-do-ombro-4",
+          "Descricao": "Une o processo coracoide à clavícula",
+          "Item": "Ligamento coracoclavicular",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-e8221c878267.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: ligamento não modelado; Em vermelho: Clavícula e escápula direitas (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-complexo-articular-do-ombro-5",
+          "Descricao": "Art. sinovial selar entre a clavícula e o manúbrio",
+          "Item": "Articulação esternoclavicular",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-b353fcd47640.png",
+              "indicação": "Em vermelho: Clavícula direita e manúbrio (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-complexo-articular-do-ombro-6",
+          "Descricao": "Art. sinovial esferoidea entre a cabeça do úmero e a cavidade glenoidal",
+          "Item": "Articulação do ombro",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-1a4452d2a84d.png",
+              "indicação": "Em vermelho: Úmero e escápula direitos (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-7da43b665fb9.gif",
+              "indicação": "Em vermelho: Úmero e escápula direitos (animação giratória).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-complexo-articular-do-ombro-7",
+          "Descricao": "Anel fibrocartilagíneo da margem da cavidade glenoidal",
+          "Item": "Lábio glenoidal",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-06cfaa830254.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: lábio não modelado; Em vermelho: Escápula direita (vista lateral direita).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "articulacao-do-cotovelo-e-radiulnares",
+      "Grupo": "Articulação do cotovelo e radiulnares",
+      "itens": [
+        {
+          "id": "rot-articulacao-do-cotovelo-e-radiulnares-1",
+          "Descricao": "Art. sinovial gínglimo entre úmero, ulna e rádio",
+          "Item": "Articulação do cotovelo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-0ef6fd11d3b6.png",
+              "indicação": "Em vermelho: Úmero, rádio e ulna direitos (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-articulacao-do-cotovelo-e-radiulnares-2",
+          "Descricao": "Entre a tróclea do úmero e a incisura troclear da ulna",
+          "Item": "Articulação umeroulnar",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-874e9b1628a6.png",
+              "indicação": "Em vermelho: Úmero e ulna direitos (vista lateral esquerda).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-articulacao-do-cotovelo-e-radiulnares-3",
+          "Descricao": "Entre o capítulo do úmero e a cabeça do rádio",
+          "Item": "Articulação umerorradial",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-cd375597fcad.png",
+              "indicação": "Em vermelho: Úmero e rádio direitos (vista lateral direita).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-articulacao-do-cotovelo-e-radiulnares-4",
+          "Descricao": "Ligamento medial do cotovelo",
+          "Item": "Ligamento colateral ulnar",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-874e9b1628a6.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: ligamento não modelado; Em vermelho: Úmero e ulna direitos (vista lateral esquerda).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-articulacao-do-cotovelo-e-radiulnares-5",
+          "Descricao": "Ligamento lateral do cotovelo",
+          "Item": "Ligamento colateral radial",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-cd375597fcad.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: ligamento não modelado; Em vermelho: Úmero e rádio direitos (vista lateral direita).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-articulacao-do-cotovelo-e-radiulnares-6",
+          "Descricao": "Art. sinoviais trocoideas entre rádio e ulna",
+          "Item": "Articulações radiulnares proximal e distal",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-60f5a8d606a7.png",
+              "indicação": "Em vermelho: Rádio e ulna direitos (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-articulacao-do-cotovelo-e-radiulnares-7",
+          "Descricao": "Anel que envolve a cabeça do rádio",
+          "Item": "Ligamento anular do rádio",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-d9a4e79b5baa.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: ligamento não modelado; Em vermelho: Rádio direito (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-articulacao-do-cotovelo-e-radiulnares-8",
+          "Descricao": "Art. fibrosa (sindesmose) entre rádio e ulna",
+          "Item": "Membrana interóssea do antebraço",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-cd677838dd91.png",
+              "indicação": "Em vermelho: Membrana interóssea do antebraço (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "articulacoes-do-punho-e-da-mao",
+      "Grupo": "Articulações do punho e da mão",
+      "itens": [
+        {
+          "id": "rot-articulacoes-do-punho-e-da-mao-1",
+          "Descricao": "Art. sinovial elipsoidea entre o rádio e a fileira proximal do carpo",
+          "Item": "Articulação radiocarpal",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-3e0f363e0caa.png",
+              "indicação": "Em vermelho: Rádio e fileira proximal do carpo (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-articulacoes-do-punho-e-da-mao-2",
+          "Descricao": "Ligamento medial do punho",
+          "Item": "Ligamento colateral ulnar do carpo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-23b6d64f509e.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: ligamento não modelado; Em vermelho: Ulna, piramidal e pisiforme (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-articulacoes-do-punho-e-da-mao-3",
+          "Descricao": "Ligamento lateral do punho",
+          "Item": "Ligamento colateral radial do carpo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-262fb2e848df.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: ligamento não modelado; Em vermelho: Rádio e escafoide (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-articulacoes-do-punho-e-da-mao-4",
+          "Descricao": "Art. sinovial selar entre o trapézio e o I metacarpal",
+          "Item": "Articulação carpometacarpal do polegar",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-0d27dca64fb6.png",
+              "indicação": "Em vermelho: Trapézio e I metacarpal (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-articulacoes-do-punho-e-da-mao-5",
+          "Descricao": "Art. sinoviais elipsoideas entre metacarpais e falanges proximais",
+          "Item": "Articulações metacarpofalângicas",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-d1acfe69e83d.png",
+              "indicação": "Em vermelho: Metacarpais e falanges proximais (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-articulacoes-do-punho-e-da-mao-6",
+          "Descricao": "Art. sinoviais gínglimos entre falanges",
+          "Item": "Articulações interfalângicas da mão",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-efdd190352fa.png",
+              "indicação": "Em vermelho: Falanges (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    }
+  ]
+}

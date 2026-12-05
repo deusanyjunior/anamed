@@ -1,0 +1,626 @@
+{
+  "schema": "bp3d_roteiro_v1",
+  "grupos": [
+    {
+      "ID": "orgaos-genitais-internos-masculinos",
+      "Grupo": "Órgãos genitais internos masculinos",
+      "itens": [
+        {
+          "id": "rot-orgaos-genitais-internos-masculinos-1",
+          "Descricao": "Gônadas masculinas, no escroto",
+          "Item": "Testículos",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-d0b077c860b5.png",
+              "indicação": "Em vermelho: Testículos (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-06737d1395ef.gif",
+              "indicação": "Em vermelho: Testículos (animação giratória).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-orgaos-genitais-internos-masculinos-2",
+          "Descricao": "Cápsula fibrosa do testículo",
+          "Item": "Túnica albugínea do testículo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-c7ebf5e6ecea.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: túnica não modelada; Testículo direito em vermelho (vista lateral direita). Localize: túnica albugínea do testículo.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-orgaos-genitais-internos-masculinos-3",
+          "Descricao": "Lâmina serosa externa",
+          "Item": "Túnica vaginal do testículo – lâmina parietal",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-c7ebf5e6ecea.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: túnica não modelada; Testículo direito em vermelho (vista lateral direita). Localize: túnica vaginal do testículo – lâmina parietal.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-orgaos-genitais-internos-masculinos-4",
+          "Descricao": "Lâmina serosa que reveste o testículo",
+          "Item": "Túnica vaginal do testículo – lâmina visceral",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-c7ebf5e6ecea.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: túnica não modelada; Testículo direito em vermelho (vista lateral direita). Localize: túnica vaginal do testículo – lâmina visceral.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-orgaos-genitais-internos-masculinos-5",
+          "Descricao": "Recesso entre o testículo e o epidídimo",
+          "Item": "Seio do epidídimo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-a40ef9a84e23.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: estrutura não modelada; Testículo e epidídimo direitos em vermelho (vista lateral direita). Localize: seio do epidídimo.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-orgaos-genitais-internos-masculinos-6",
+          "Descricao": "Ducto enovelado na margem posterior do testículo",
+          "Item": "Epidídimo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-c75162c8ca97.png",
+              "indicação": "Em vermelho: Epidídimo (vista lateral direita).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-orgaos-genitais-internos-masculinos-7",
+          "Descricao": "Parte do ducto no escroto",
+          "Item": "Ducto deferente – parte escrotal",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-7b3d2971f037.png",
+              "indicação": "Ducto deferente em vermelho (vista lateral direita). Localize: ducto deferente – parte escrotal.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-orgaos-genitais-internos-masculinos-8",
+          "Descricao": "Parte do ducto no funículo espermático",
+          "Item": "Ducto deferente – parte funicular",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-7b3d2971f037.png",
+              "indicação": "Ducto deferente em vermelho (vista lateral direita). Localize: ducto deferente – parte funicular.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-orgaos-genitais-internos-masculinos-9",
+          "Descricao": "Parte do ducto no canal inguinal",
+          "Item": "Ducto deferente – parte inguinal",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-7b3d2971f037.png",
+              "indicação": "Ducto deferente em vermelho (vista lateral direita). Localize: ducto deferente – parte inguinal.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-orgaos-genitais-internos-masculinos-10",
+          "Descricao": "Parte do ducto na pelve, até a próstata",
+          "Item": "Ducto deferente – parte pélvica",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-7b3d2971f037.png",
+              "indicação": "Ducto deferente em vermelho (vista lateral direita). Localize: ducto deferente – parte pélvica.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-orgaos-genitais-internos-masculinos-11",
+          "Descricao": "Dilatação terminal do ducto deferente",
+          "Item": "Ampola do ducto deferente",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-3a8866a18993.png",
+              "indicação": "Ducto deferente em vermelho (vista posterior). Localize: ampola do ducto deferente.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-orgaos-genitais-internos-masculinos-12",
+          "Descricao": "Conjunto de ducto deferente, vasos e nervos do testículo",
+          "Item": "Funículo espermático",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-bc76aa91072a.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: as túnicas do funículo não são modeladas; Ducto deferente e vasos testiculares em vermelho (vista lateral direita). Localize: funículo espermático.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-orgaos-genitais-internos-masculinos-13",
+          "Descricao": "Glândula posterior à bexiga",
+          "Item": "Glândula seminal",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-c4ffd4eca84f.png",
+              "indicação": "Em vermelho: Glândula seminal (vista posterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-orgaos-genitais-internos-masculinos-14",
+          "Descricao": "União do ducto deferente com o ducto da glândula seminal, atravessa a próstata",
+          "Item": "Ducto ejaculatório",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-e9513918033d.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: ducto não modelado; Glândula seminal e próstata em vermelho (vista posterior). Localize: ducto ejaculatório.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-orgaos-genitais-internos-masculinos-15",
+          "Descricao": "Glândula que envolve a parte prostática da uretra",
+          "Item": "Próstata",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-d1edd51d9e39.png",
+              "indicação": "Em vermelho: Próstata (vista lateral direita).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "penis",
+      "Grupo": "Pênis",
+      "itens": [
+        {
+          "id": "rot-penis-1",
+          "Descricao": "Parte proximal do corpo esponjoso, no períneo",
+          "Item": "Raiz do pênis: bulbo do pênis",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-b85a1be1ae6a.png",
+              "indicação": "Em vermelho: Corpo esponjoso (vista lateral direita).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-penis-2",
+          "Descricao": "Parte livre do pênis",
+          "Item": "Corpo do pênis",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-768e45db01b6.png",
+              "indicação": "Em vermelho: Corpos cavernosos e esponjoso (vista lateral direita).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-penis-3",
+          "Descricao": "Dois corpos eréteis dorsais",
+          "Item": "Corpos cavernosos do pênis",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-6b6396edd1a4.png",
+              "indicação": "Em vermelho: Corpos cavernosos do pênis (vista lateral direita).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-penis-4",
+          "Descricao": "Envoltório fibroso dos corpos cavernosos",
+          "Item": "Túnica albugínea dos corpos cavernosos",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-6b6396edd1a4.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: túnica não modelada; Em vermelho: Corpos cavernosos (vista lateral direita).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-penis-5",
+          "Descricao": "Septo entre os corpos cavernosos",
+          "Item": "Septo do pênis",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-68996d6e1018.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: septo não modelado; Em vermelho: Corpos cavernosos (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-penis-6",
+          "Descricao": "Corpo erétil ventral que contém a uretra",
+          "Item": "Corpo esponjoso do pênis",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-b85a1be1ae6a.png",
+              "indicação": "Em vermelho: Corpo esponjoso do pênis (vista lateral direita).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-penis-7",
+          "Descricao": "Envoltório fibroso do corpo esponjoso",
+          "Item": "Túnica albugínea do corpo esponjoso",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-b85a1be1ae6a.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: túnica não modelada; Em vermelho: Corpo esponjoso (vista lateral direita).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-penis-8",
+          "Descricao": "Parte da uretra dentro do corpo esponjoso",
+          "Item": "Parte esponjosa da uretra",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-1d1c42773c6e.png",
+              "indicação": "Em vermelho: Uretra (vista lateral direita).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-penis-9",
+          "Descricao": "Expansão distal do corpo esponjoso",
+          "Item": "Glande do pênis",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-bfef07eb9542.png",
+              "indicação": "Em vermelho: Glande do pênis (vista lateral direita).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-penis-10",
+          "Descricao": "Abertura da uretra na glande",
+          "Item": "Óstio externo da uretra",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-1d3cab74f336.png",
+              "indicação": "Em vermelho: Glande (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-penis-11",
+          "Descricao": "Margem saliente da base da glande",
+          "Item": "Coroa da glande",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-bfef07eb9542.png",
+              "indicação": "Em vermelho: Glande (vista lateral direita).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-penis-12",
+          "Descricao": "Sulco atrás da coroa da glande",
+          "Item": "Colo da glande",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-bfef07eb9542.png",
+              "indicação": "Em vermelho: Glande (vista lateral direita).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-penis-13",
+          "Descricao": "Prega de pele que recobre a glande",
+          "Item": "Prepúcio do pênis",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-bfef07eb9542.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: pele não modelada; Em vermelho: Glande (vista lateral direita).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-penis-14",
+          "Descricao": "Prega mediana ventral do prepúcio",
+          "Item": "Frênulo do prepúcio",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-bfef07eb9542.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: pele não modelada; Em vermelho: Glande (vista lateral direita).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "escroto",
+      "Grupo": "Escroto",
+      "itens": [
+        {
+          "id": "rot-escroto-1",
+          "Descricao": "Pele fina e pigmentada",
+          "Item": "Pele do escroto",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-d0b077c860b5.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o escroto não é modelado; Testículos (contidos no escroto) em vermelho (vista anterior). Localize: pele do escroto.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-escroto-2",
+          "Descricao": "Camada de músculo liso sob a pele",
+          "Item": "Túnica dartos",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-d0b077c860b5.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o escroto não é modelado; Testículos (contidos no escroto) em vermelho (vista anterior). Localize: túnica dartos.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-escroto-3",
+          "Descricao": "Linha mediana da pele do escroto",
+          "Item": "Rafe do escroto",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-d0b077c860b5.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o escroto não é modelado; Testículos (contidos no escroto) em vermelho (vista anterior). Localize: rafe do escroto.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-escroto-4",
+          "Descricao": "Septo que separa os testículos",
+          "Item": "Septo do escroto",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-d0b077c860b5.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o escroto não é modelado; Testículos (contidos no escroto) em vermelho (vista anterior). Localize: septo do escroto.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    }
+  ]
+}

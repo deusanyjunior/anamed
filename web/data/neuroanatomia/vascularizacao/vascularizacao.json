@@ -1,0 +1,515 @@
+{
+  "schema": "bp3d_roteiro_v1",
+  "grupos": [
+    {
+      "ID": "arterias-do-encefalo",
+      "Grupo": "Artérias do encéfalo",
+      "itens": [
+        {
+          "id": "rot-arterias-do-encefalo-1",
+          "Descricao": "Ramo da carótida comum; entra no crânio pelo canal carótico",
+          "Item": "A. carótida interna",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-abd3f3ab213a.png",
+              "indicação": "Em vermelho: A. carótida interna (vista inferior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-34f38c8a9195.png",
+              "indicação": "Em vermelho: A. carótida interna (vista lateral direita).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-arterias-do-encefalo-2",
+          "Descricao": "Ramo da carótida interna; irriga a face medial do hemisfério",
+          "Item": "A. cerebral anterior",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-bf3753f77cc2.png",
+              "indicação": "Em vermelho: A. cerebral anterior (vista inferior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-6b94ba1073dc.png",
+              "indicação": "Em vermelho: A. cerebral anterior (vista lateral esquerda).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-arterias-do-encefalo-3",
+          "Descricao": "Une as duas artérias cerebrais anteriores",
+          "Item": "A. comunicante anterior",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-f50324dbffd4.png",
+              "indicação": "Em vermelho: A. comunicante anterior (vista inferior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-5298020d9dad.png",
+              "indicação": "Em vermelho: A. comunicante anterior (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-arterias-do-encefalo-4",
+          "Descricao": "Ramo da carótida interna; percorre o sulco lateral",
+          "Item": "A. cerebral média",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-1de0f49680fa.png",
+              "indicação": "Em vermelho: A. cerebral média (vista inferior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-f6746ad4e8eb.png",
+              "indicação": "Em vermelho: A. cerebral média (vista lateral direita).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-arterias-do-encefalo-5",
+          "Descricao": "Une a carótida interna à cerebral posterior",
+          "Item": "A. comunicante posterior",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-5838592f4b6e.png",
+              "indicação": "Em vermelho: A. comunicante posterior (vista inferior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-arterias-do-encefalo-6",
+          "Descricao": "Ramo terminal da basilar",
+          "Item": "A. cerebral posterior",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-6eb4c52ab1e6.png",
+              "indicação": "Em vermelho: A. cerebral posterior direita (vista inferior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-arterias-do-encefalo-7",
+          "Descricao": "Formada pela união das vertebrais, no sulco basilar da ponte",
+          "Item": "A. basilar",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-f24bd3e8484f.png",
+              "indicação": "Em vermelho: A. basilar (vista inferior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-412fca2f5593.png",
+              "indicação": "Em vermelho: A. basilar (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-arterias-do-encefalo-8",
+          "Descricao": "Ramo da basilar junto ao mesencéfalo",
+          "Item": "A. cerebelar superior",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-a62afd53aab7.png",
+              "indicação": "Em vermelho: A. cerebelar superior (vista inferior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-arterias-do-encefalo-9",
+          "Descricao": "Ramo da basilar para a face anterior do cerebelo",
+          "Item": "A. cerebelar inferior anterior",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-556c438442ab.png",
+              "indicação": "Em vermelho: A. cerebelar inferior anterior (vista inferior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-arterias-do-encefalo-10",
+          "Descricao": "Ramo da vertebral para a face inferior do cerebelo",
+          "Item": "A. cerebelar inferior posterior",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-b8b3e99ab8e3.png",
+              "indicação": "Em vermelho: A. cerebelar inferior posterior (vista inferior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-arterias-do-encefalo-11",
+          "Descricao": "Ramo da subclávia; sobe pelos forames transversários",
+          "Item": "A. vertebral",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-9eaedc72fa73.png",
+              "indicação": "Em vermelho: A. vertebral (vista inferior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-c2e197a0c76d.png",
+              "indicação": "Em vermelho: A. vertebral (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "arteria-da-medula-espinal",
+      "Grupo": "Artéria da medula espinal",
+      "itens": [
+        {
+          "id": "rot-arteria-da-medula-espinal-1",
+          "Descricao": "Formada por ramos das vertebrais; desce na fissura mediana anterior",
+          "Item": "A. espinal anterior",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-7c157543a9be.png",
+              "indicação": "Em vermelho: A. espinal anterior (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-6a5bcef8ec73.png",
+              "indicação": "Em vermelho: A. espinal anterior (vista inferior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "seios-da-dura-mater",
+      "Grupo": "Seios da dura-máter",
+      "itens": [
+        {
+          "id": "rot-seios-da-dura-mater-1",
+          "Descricao": "Na margem superior da foice do cérebro, ao longo da sutura sagital",
+          "Item": "Seio sagital superior",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-adc38e3bab20.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os seios da dura-máter não são modelados; a imagem mostra onde o seio fica; Em vermelho: Parietais (sulco do seio sagital superior) (vista superior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-a057f65119e6.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os seios da dura-máter não são modelados; a imagem mostra onde o seio fica; Em vermelho: Parietais (sulco do seio sagital superior) (vista posterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-seios-da-dura-mater-2",
+          "Descricao": "Na margem livre da foice do cérebro, acima do corpo caloso",
+          "Item": "Seio sagital inferior",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-7154e1a69198.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os seios da dura-máter não são modelados; a imagem mostra onde o seio fica; Em vermelho: Corpo caloso (vista lateral esquerda).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-seios-da-dura-mater-3",
+          "Descricao": "Na junção da foice do cérebro com o tentório",
+          "Item": "Seio reto",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-13a768ef6c8f.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os seios da dura-máter não são modelados; a imagem mostra onde o seio fica; Em vermelho: Tentório do cerebelo (vista lateral esquerda).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-716aac865a84.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os seios da dura-máter não são modelados; a imagem mostra onde o seio fica; Em vermelho: Tentório do cerebelo (vista posterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-seios-da-dura-mater-4",
+          "Descricao": "Na margem da foice do cerebelo, ao longo da crista occipital interna",
+          "Item": "Seio occipital",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-dc84e58ba9cd.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os seios da dura-máter não são modelados; a imagem mostra onde o seio fica; Em vermelho: Occipital (vista posterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-seios-da-dura-mater-5",
+          "Descricao": "Junção dos seios sagital superior, reto e transversos, na protuberância occipital interna",
+          "Item": "Confluência dos seios",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-dc84e58ba9cd.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os seios da dura-máter não são modelados; a imagem mostra onde o seio fica; Em vermelho: Occipital (vista posterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-seios-da-dura-mater-6",
+          "Descricao": "Na margem fixa do tentório, no sulco do seio transverso do occipital",
+          "Item": "Seio transverso",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-ed58ee78dab5.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os seios da dura-máter não são modelados; a imagem mostra onde o seio fica; Em vermelho: Occipital e tentório do cerebelo (vista posterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-seios-da-dura-mater-7",
+          "Descricao": "Continua o transverso em S até o forame jugular",
+          "Item": "Seio sigmóideo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-9f361bb7bff8.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os seios da dura-máter não são modelados; a imagem mostra onde o seio fica; Em vermelho: Temporal direito e occipital (vista posterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-1f42efcf01b2.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os seios da dura-máter não são modelados; a imagem mostra onde o seio fica; Em vermelho: Temporal direito e occipital (vista inferior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-seios-da-dura-mater-8",
+          "Descricao": "De cada lado da sela turca; atravessado pela carótida interna",
+          "Item": "Seio cavernoso",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-2e47ca15bd62.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os seios da dura-máter não são modelados; a imagem mostra onde o seio fica; Em vermelho: Esfenoide e a. carótida interna (vista superior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-18839f580831.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os seios da dura-máter não são modelados; a imagem mostra onde o seio fica; Em vermelho: Esfenoide e a. carótida interna (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "veias-do-encefalo",
+      "Grupo": "Veias do encéfalo",
+      "itens": [
+        {
+          "id": "rot-veias-do-encefalo-1",
+          "Descricao": "Veia ímpar sob o esplênio do corpo caloso; drena no seio reto",
+          "Item": "Veia cerebral magna",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-db348ebf551f.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: a veia cerebral magna não é modelada; Corpo caloso e glândula pineal em vermelho (vista lateral esquerda). Localize: veia cerebral magna.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-9f9d3b8226b5.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: a veia cerebral magna não é modelada; Corpo caloso e glândula pineal em vermelho (vista posterior). Localize: veia cerebral magna.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    }
+  ]
+}

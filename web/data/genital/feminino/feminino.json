@@ -1,0 +1,1187 @@
+{
+  "schema": "bp3d_roteiro_v1",
+  "grupos": [
+    {
+      "ID": "ovario-e-tuba-uterina",
+      "Grupo": "Ovário e tuba uterina",
+      "itens": [
+        {
+          "id": "rot-ovario-e-tuba-uterina-1",
+          "Descricao": "Gônada feminina, na parede lateral da pelve",
+          "Item": "Ovário",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-67ffc43be0fa.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o modelo do BodyParts3D é masculino e não inclui os órgãos genitais femininos; Bexiga e reto (o útero e anexos ficam entre eles) em vermelho (vista anterossuperior). Localize: ovário.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-ovario-e-tuba-uterina-2",
+          "Descricao": "Margem posterior livre do ovário",
+          "Item": "Margem livre do ovário",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-67ffc43be0fa.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o modelo do BodyParts3D é masculino e não inclui os órgãos genitais femininos; Bexiga e reto (o útero e anexos ficam entre eles) em vermelho (vista anterossuperior). Localize: margem livre do ovário.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-ovario-e-tuba-uterina-3",
+          "Descricao": "Margem anterior, presa ao mesovário",
+          "Item": "Margem mesovárica",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-67ffc43be0fa.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o modelo do BodyParts3D é masculino e não inclui os órgãos genitais femininos; Bexiga e reto (o útero e anexos ficam entre eles) em vermelho (vista anterossuperior). Localize: margem mesovárica.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-ovario-e-tuba-uterina-4",
+          "Descricao": "Polo superior, voltado para a tuba uterina",
+          "Item": "Extremidade tubária do ovário",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-67ffc43be0fa.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o modelo do BodyParts3D é masculino e não inclui os órgãos genitais femininos; Bexiga e reto (o útero e anexos ficam entre eles) em vermelho (vista anterossuperior). Localize: extremidade tubária do ovário.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-ovario-e-tuba-uterina-5",
+          "Descricao": "Polo inferior, ligado ao útero pelo ligamento útero-ovárico",
+          "Item": "Extremidade uterina do ovário",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-67ffc43be0fa.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o modelo do BodyParts3D é masculino e não inclui os órgãos genitais femininos; Bexiga e reto (o útero e anexos ficam entre eles) em vermelho (vista anterossuperior). Localize: extremidade uterina do ovário.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-ovario-e-tuba-uterina-6",
+          "Descricao": "Une a extremidade uterina do ovário ao útero",
+          "Item": "Ligamento útero-ovárico",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-67ffc43be0fa.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o modelo do BodyParts3D é masculino e não inclui os órgãos genitais femininos; Bexiga e reto (o útero e anexos ficam entre eles) em vermelho (vista anterossuperior). Localize: ligamento útero-ovárico.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-ovario-e-tuba-uterina-7",
+          "Descricao": "Prega peritoneal com os vasos ováricos",
+          "Item": "Ligamento suspensor do ovário",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-67ffc43be0fa.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o modelo do BodyParts3D é masculino e não inclui os órgãos genitais femininos; Bexiga e reto (o útero e anexos ficam entre eles) em vermelho (vista anterossuperior). Localize: ligamento suspensor do ovário.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-ovario-e-tuba-uterina-8",
+          "Descricao": "Ducto que conduz o oócito do ovário ao útero",
+          "Item": "Tuba uterina",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-67ffc43be0fa.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o modelo do BodyParts3D é masculino e não inclui os órgãos genitais femininos; Bexiga e reto (o útero e anexos ficam entre eles) em vermelho (vista anterossuperior). Localize: tuba uterina.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-ovario-e-tuba-uterina-9",
+          "Descricao": "Parte estreita junto ao útero",
+          "Item": "Istmo da tuba uterina",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-67ffc43be0fa.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o modelo do BodyParts3D é masculino e não inclui os órgãos genitais femininos; Bexiga e reto (o útero e anexos ficam entre eles) em vermelho (vista anterossuperior). Localize: istmo da tuba uterina.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-ovario-e-tuba-uterina-10",
+          "Descricao": "Parte mais larga e longa da tuba",
+          "Item": "Ampola da tuba uterina",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-67ffc43be0fa.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o modelo do BodyParts3D é masculino e não inclui os órgãos genitais femininos; Bexiga e reto (o útero e anexos ficam entre eles) em vermelho (vista anterossuperior). Localize: ampola da tuba uterina.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-ovario-e-tuba-uterina-11",
+          "Descricao": "Extremidade em funil junto ao ovário",
+          "Item": "Infundíbulo da tuba uterina",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-67ffc43be0fa.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o modelo do BodyParts3D é masculino e não inclui os órgãos genitais femininos; Bexiga e reto (o útero e anexos ficam entre eles) em vermelho (vista anterossuperior). Localize: infundíbulo da tuba uterina.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-ovario-e-tuba-uterina-12",
+          "Descricao": "Projeções digitiformes do infundíbulo",
+          "Item": "Fímbrias da tuba uterina",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-67ffc43be0fa.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o modelo do BodyParts3D é masculino e não inclui os órgãos genitais femininos; Bexiga e reto (o útero e anexos ficam entre eles) em vermelho (vista anterossuperior). Localize: fímbrias da tuba uterina.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "utero",
+      "Grupo": "Útero",
+      "itens": [
+        {
+          "id": "rot-utero-1",
+          "Descricao": "Órgão muscular oco da pelve feminina",
+          "Item": "Útero",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-146d87258fd3.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o modelo do BodyParts3D é masculino e não inclui os órgãos genitais femininos; Bexiga e reto (o útero fica entre eles) em vermelho (vista lateral direita). Localize: útero.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-utero-2",
+          "Descricao": "Parte acima da entrada das tubas",
+          "Item": "Fundo do útero",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-146d87258fd3.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o modelo do BodyParts3D é masculino e não inclui os órgãos genitais femininos; Bexiga e reto (o útero fica entre eles) em vermelho (vista lateral direita). Localize: fundo do útero.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-utero-3",
+          "Descricao": "Parte principal, entre o fundo e o istmo",
+          "Item": "Corpo do útero",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-146d87258fd3.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o modelo do BodyParts3D é masculino e não inclui os órgãos genitais femininos; Bexiga e reto (o útero fica entre eles) em vermelho (vista lateral direita). Localize: corpo do útero.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-utero-4",
+          "Descricao": "Parte estreita entre o corpo e o colo",
+          "Item": "Istmo do útero",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-146d87258fd3.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o modelo do BodyParts3D é masculino e não inclui os órgãos genitais femininos; Bexiga e reto (o útero fica entre eles) em vermelho (vista lateral direita). Localize: istmo do útero.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-utero-5",
+          "Descricao": "Parte inferior cilíndrica do útero",
+          "Item": "Colo do útero",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-146d87258fd3.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o modelo do BodyParts3D é masculino e não inclui os órgãos genitais femininos; Bexiga e reto (o útero fica entre eles) em vermelho (vista lateral direita). Localize: colo do útero.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-utero-6",
+          "Descricao": "Parte do colo acima da vagina",
+          "Item": "Porção supravaginal do colo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-146d87258fd3.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o modelo do BodyParts3D é masculino e não inclui os órgãos genitais femininos; Bexiga e reto (o útero fica entre eles) em vermelho (vista lateral direita). Localize: porção supravaginal do colo.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-utero-7",
+          "Descricao": "Parte do colo que se projeta na vagina",
+          "Item": "Porção vaginal do colo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-146d87258fd3.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o modelo do BodyParts3D é masculino e não inclui os órgãos genitais femininos; Bexiga e reto (o útero fica entre eles) em vermelho (vista lateral direita). Localize: porção vaginal do colo.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-utero-8",
+          "Descricao": "Abertura do colo na vagina",
+          "Item": "Óstio do útero",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-146d87258fd3.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o modelo do BodyParts3D é masculino e não inclui os órgãos genitais femininos; Bexiga e reto (o útero fica entre eles) em vermelho (vista lateral direita). Localize: óstio do útero.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-utero-9",
+          "Descricao": "Camada serosa externa do útero",
+          "Item": "Perimétrio",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-146d87258fd3.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o modelo do BodyParts3D é masculino e não inclui os órgãos genitais femininos; Bexiga e reto (o útero fica entre eles) em vermelho (vista lateral direita). Localize: perimétrio.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-utero-10",
+          "Descricao": "Camada muscular do útero",
+          "Item": "Miométrio",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-146d87258fd3.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o modelo do BodyParts3D é masculino e não inclui os órgãos genitais femininos; Bexiga e reto (o útero fica entre eles) em vermelho (vista lateral direita). Localize: miométrio.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-utero-11",
+          "Descricao": "Camada mucosa interna do útero",
+          "Item": "Endométrio",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-146d87258fd3.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o modelo do BodyParts3D é masculino e não inclui os órgãos genitais femininos; Bexiga e reto (o útero fica entre eles) em vermelho (vista lateral direita). Localize: endométrio.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-utero-12",
+          "Descricao": "Do útero ao lábio maior, pelo canal inguinal",
+          "Item": "Ligamento redondo do útero",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-146d87258fd3.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o modelo do BodyParts3D é masculino e não inclui os órgãos genitais femininos; Bexiga e reto (o útero fica entre eles) em vermelho (vista lateral direita). Localize: ligamento redondo do útero.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-utero-13",
+          "Descricao": "Prega peritoneal dupla lateral ao útero",
+          "Item": "Ligamento largo do útero",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-146d87258fd3.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o modelo do BodyParts3D é masculino e não inclui os órgãos genitais femininos; Bexiga e reto (o útero fica entre eles) em vermelho (vista lateral direita). Localize: ligamento largo do útero.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-utero-14",
+          "Descricao": "Parte do ligamento largo junto à tuba",
+          "Item": "Mesossalpinge",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-146d87258fd3.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o modelo do BodyParts3D é masculino e não inclui os órgãos genitais femininos; Bexiga e reto (o útero fica entre eles) em vermelho (vista lateral direita). Localize: mesossalpinge.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-utero-15",
+          "Descricao": "Parte do ligamento largo junto ao útero",
+          "Item": "Mesométrio",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-146d87258fd3.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o modelo do BodyParts3D é masculino e não inclui os órgãos genitais femininos; Bexiga e reto (o útero fica entre eles) em vermelho (vista lateral direita). Localize: mesométrio.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-utero-16",
+          "Descricao": "Parte do ligamento largo que prende o ovário",
+          "Item": "Mesovário",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-146d87258fd3.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o modelo do BodyParts3D é masculino e não inclui os órgãos genitais femininos; Bexiga e reto (o útero fica entre eles) em vermelho (vista lateral direita). Localize: mesovário.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-utero-17",
+          "Descricao": "Recesso peritoneal entre a bexiga e o útero",
+          "Item": "Escavação vesicouterina",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-146d87258fd3.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o modelo do BodyParts3D é masculino e não inclui os órgãos genitais femininos; Bexiga e reto (o útero fica entre eles) em vermelho (vista lateral direita). Localize: escavação vesicouterina.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-utero-18",
+          "Descricao": "Recesso peritoneal entre o útero e o reto",
+          "Item": "Escavação retouterina",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-146d87258fd3.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o modelo do BodyParts3D é masculino e não inclui os órgãos genitais femininos; Bexiga e reto (o útero fica entre eles) em vermelho (vista lateral direita). Localize: escavação retouterina.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-utero-19",
+          "Descricao": "Prega peritoneal que limita a escavação retouterina",
+          "Item": "Prega retouterina",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-146d87258fd3.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o modelo do BodyParts3D é masculino e não inclui os órgãos genitais femininos; Bexiga e reto (o útero fica entre eles) em vermelho (vista lateral direita). Localize: prega retouterina.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "vagina",
+      "Grupo": "Vagina",
+      "itens": [
+        {
+          "id": "rot-vagina-1",
+          "Descricao": "Recesso anterior ao colo do útero",
+          "Item": "Fórnice da vagina – parte anterior",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-146d87258fd3.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o modelo do BodyParts3D é masculino e não inclui os órgãos genitais femininos; Bexiga e reto (a vagina fica entre eles) em vermelho (vista lateral direita). Localize: fórnice da vagina – parte anterior.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-vagina-2",
+          "Descricao": "Recesso lateral ao colo do útero",
+          "Item": "Fórnice da vagina – parte lateral",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-146d87258fd3.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o modelo do BodyParts3D é masculino e não inclui os órgãos genitais femininos; Bexiga e reto (a vagina fica entre eles) em vermelho (vista lateral direita). Localize: fórnice da vagina – parte lateral.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-vagina-3",
+          "Descricao": "Recesso posterior ao colo, o mais profundo",
+          "Item": "Fórnice da vagina – parte posterior",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-146d87258fd3.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o modelo do BodyParts3D é masculino e não inclui os órgãos genitais femininos; Bexiga e reto (a vagina fica entre eles) em vermelho (vista lateral direita). Localize: fórnice da vagina – parte posterior.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-vagina-4",
+          "Descricao": "Parede voltada para a bexiga e a uretra",
+          "Item": "Parede anterior da vagina",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-146d87258fd3.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o modelo do BodyParts3D é masculino e não inclui os órgãos genitais femininos; Bexiga e reto (a vagina fica entre eles) em vermelho (vista lateral direita). Localize: parede anterior da vagina.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-vagina-5",
+          "Descricao": "Parede voltada para o reto",
+          "Item": "Parede posterior da vagina",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-146d87258fd3.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o modelo do BodyParts3D é masculino e não inclui os órgãos genitais femininos; Bexiga e reto (a vagina fica entre eles) em vermelho (vista lateral direita). Localize: parede posterior da vagina.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-vagina-6",
+          "Descricao": "Abertura da vagina no vestíbulo",
+          "Item": "Óstio da vagina",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-146d87258fd3.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o modelo do BodyParts3D é masculino e não inclui os órgãos genitais femininos; Bexiga e reto (a vagina fica entre eles) em vermelho (vista lateral direita). Localize: óstio da vagina.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "orgaos-genitais-externos-femininos",
+      "Grupo": "Órgãos genitais externos femininos",
+      "itens": [
+        {
+          "id": "rot-orgaos-genitais-externos-femininos-1",
+          "Descricao": "Elevação adiposa sobre a sínfise púbica",
+          "Item": "Monte do púbis",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-eeba415815fc.png",
+              "indicação": "Em vermelho: Monte do púbis (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-orgaos-genitais-externos-femininos-2",
+          "Descricao": "Pregas cutâneas laterais da vulva",
+          "Item": "Lábios maiores do pudendo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-c896dc00f42b.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o modelo do BodyParts3D é masculino e não inclui os órgãos genitais femininos; Ossos do quadril (região púbica) em vermelho (vista anterior). Localize: lábios maiores do pudendo.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-orgaos-genitais-externos-femininos-3",
+          "Descricao": "União anterior dos lábios maiores",
+          "Item": "Comissura anterior dos lábios",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-c896dc00f42b.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o modelo do BodyParts3D é masculino e não inclui os órgãos genitais femininos; Ossos do quadril (região púbica) em vermelho (vista anterior). Localize: comissura anterior dos lábios.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-orgaos-genitais-externos-femininos-4",
+          "Descricao": "União posterior dos lábios maiores",
+          "Item": "Comissura posterior dos lábios",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-c896dc00f42b.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o modelo do BodyParts3D é masculino e não inclui os órgãos genitais femininos; Ossos do quadril (região púbica) em vermelho (vista anterior). Localize: comissura posterior dos lábios.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-orgaos-genitais-externos-femininos-5",
+          "Descricao": "Pregas finas mediais aos lábios maiores",
+          "Item": "Lábios menores do pudendo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-c896dc00f42b.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o modelo do BodyParts3D é masculino e não inclui os órgãos genitais femininos; Ossos do quadril (região púbica) em vermelho (vista anterior). Localize: lábios menores do pudendo.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-orgaos-genitais-externos-femininos-6",
+          "Descricao": "Órgão erétil na união anterior dos lábios menores",
+          "Item": "Clitóris",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-c896dc00f42b.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o modelo do BodyParts3D é masculino e não inclui os órgãos genitais femininos; Ossos do quadril (região púbica) em vermelho (vista anterior). Localize: clitóris.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-orgaos-genitais-externos-femininos-7",
+          "Descricao": "Prega dos lábios menores que recobre o clitóris",
+          "Item": "Prepúcio do clitóris",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-c896dc00f42b.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o modelo do BodyParts3D é masculino e não inclui os órgãos genitais femininos; Ossos do quadril (região púbica) em vermelho (vista anterior). Localize: prepúcio do clitóris.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-orgaos-genitais-externos-femininos-8",
+          "Descricao": "Espaço entre os lábios menores",
+          "Item": "Vestíbulo da vagina",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-c896dc00f42b.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o modelo do BodyParts3D é masculino e não inclui os órgãos genitais femininos; Ossos do quadril (região púbica) em vermelho (vista anterior). Localize: vestíbulo da vagina.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-orgaos-genitais-externos-femininos-9",
+          "Descricao": "Abertura da uretra no vestíbulo, anterior ao óstio da vagina",
+          "Item": "Óstio externo da uretra",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-c896dc00f42b.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o modelo do BodyParts3D é masculino e não inclui os órgãos genitais femininos; Ossos do quadril (região púbica) em vermelho (vista anterior). Localize: óstio externo da uretra.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-orgaos-genitais-externos-femininos-10",
+          "Descricao": "Abertura da vagina no vestíbulo",
+          "Item": "Óstio da vagina",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-c896dc00f42b.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o modelo do BodyParts3D é masculino e não inclui os órgãos genitais femininos; Ossos do quadril (região púbica) em vermelho (vista anterior). Localize: óstio da vagina.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "perineo",
+      "Grupo": "Períneo",
+      "itens": [
+        {
+          "id": "rot-perineo-1",
+          "Descricao": "Massa fibromuscular central do períneo",
+          "Item": "Corpo do períneo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-97ff5d7192d6.png",
+              "indicação": "Em vermelho: Períneo (vista inferior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-perineo-2",
+          "Descricao": "Espaço abaixo da membrana do períneo",
+          "Item": "Espaço superficial do períneo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-72f621b9b1b0.png",
+              "indicação": "Em vermelho: Músculos superficiais do períneo (vista inferior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-perineo-3",
+          "Descricao": "Músculo do espaço superficial",
+          "Item": "M. transverso superficial do períneo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-72f621b9b1b0.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os músculos superficiais do períneo estão modelados em conjunto; Músculos superficiais do períneo em vermelho (vista inferior). Localize: M. transverso superficial do períneo.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-perineo-4",
+          "Descricao": "Recobre o ramo do clitóris (ou do pênis)",
+          "Item": "M. isquiocavernoso",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-72f621b9b1b0.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os músculos superficiais do períneo estão modelados em conjunto; Músculos superficiais do períneo em vermelho (vista inferior). Localize: M. isquiocavernoso.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-perineo-5",
+          "Descricao": "Recobre o bulbo do vestíbulo (ou do pênis)",
+          "Item": "M. bulboesponjoso",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-72f621b9b1b0.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os músculos superficiais do períneo estão modelados em conjunto; Músculos superficiais do períneo em vermelho (vista inferior). Localize: M. bulboesponjoso.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-perineo-6",
+          "Descricao": "Espaço acima da membrana do períneo",
+          "Item": "Espaço profundo do períneo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-97ff5d7192d6.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o espaço não é modelado; Músculos do períneo em vermelho (vista inferior). Localize: espaço profundo do períneo.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-perineo-7",
+          "Descricao": "Esfíncter voluntário da uretra no espaço profundo",
+          "Item": "M. esfíncter externo da uretra",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-8ae3a7baea48.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: músculo não modelado; Uretra em vermelho (vista inferior). Localize: M. esfíncter externo da uretra.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-perineo-8",
+          "Descricao": "Músculo do espaço profundo do períneo",
+          "Item": "M. transverso profundo do períneo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-97ff5d7192d6.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: músculo não modelado separadamente; Músculos do períneo em vermelho (vista inferior). Localize: M. transverso profundo do períneo.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-perineo-9",
+          "Descricao": "Assoalho muscular da pelve: levantador do ânus e coccígeo",
+          "Item": "Diafragma pélvico",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-17814ce587ce.png",
+              "indicação": "Em vermelho: Diafragma pélvico (vista superior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-perineo-10",
+          "Descricao": "Formado pelos Mm. puborretal, pubococcígeo e iliococcígeo",
+          "Item": "M. levantador do ânus",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-e8c497385810.png",
+              "indicação": "Em vermelho: M. levantador do ânus (vista superior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-perineo-11",
+          "Descricao": "Parte do levantador do ânus que contorna o reto",
+          "Item": "M. puborretal",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-937d34a203ad.png",
+              "indicação": "Em vermelho: M. puborretal (vista superior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-perineo-12",
+          "Descricao": "Parte do levantador do ânus",
+          "Item": "M. pubococcígeo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-e651111cb58a.png",
+              "indicação": "Em vermelho: M. pubococcígeo (vista superior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-perineo-13",
+          "Descricao": "Parte posterolateral do levantador do ânus",
+          "Item": "M. iliococcígeo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-ce12f4f9b7c2.png",
+              "indicação": "Em vermelho: M. iliococcígeo (vista superior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-perineo-14",
+          "Descricao": "Músculo posterior do diafragma pélvico",
+          "Item": "M. coccígeo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-08d24f3bc800.png",
+              "indicação": "Em vermelho: M. coccígeo (vista superior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-perineo-15",
+          "Descricao": "Espaço com gordura lateral ao canal anal",
+          "Item": "Fossa isquioanal",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-428e4f3435b3.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: a fossa não é modelada; Levantador do ânus e osso do quadril (limites) em vermelho (vista inferior). Localize: fossa isquioanal.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-perineo-16",
+          "Descricao": "Gordura que preenche a fossa isquioanal",
+          "Item": "Corpo adiposo da fossa isquioanal",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-f339aca29b7b.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: estrutura não modelada; Levantador do ânus e osso do quadril (limites) em vermelho (vista inferior). Localize: corpo adiposo da fossa isquioanal.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-perineo-17",
+          "Descricao": "Canal na fáscia do obturador interno com vasos e nervo pudendos",
+          "Item": "Canal do pudendo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-e8dd6ac652d5.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: estrutura não modelada; M. obturador interno direito em vermelho (vista inferior). Localize: canal do pudendo.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1304 @@
+{
+  "schema": "bp3d_roteiro_v1",
+  "grupos": [
+    {
+      "ID": "bulbo-vista-anterior",
+      "Grupo": "Bulbo – vista anterior",
+      "itens": [
+        {
+          "id": "rot-bulbo-vista-anterior-1",
+          "Descricao": "Eminência longitudinal de cada lado da fissura mediana anterior",
+          "Item": "Pirâmide",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-a1f550a55ae9.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: pirâmide, oliva, fascículos e tubérculos não são modelados separadamente; Bulbo em vermelho (vista anterior). Localize: pirâmide.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-bulbo-vista-anterior-2",
+          "Descricao": "Sulco mediano da face anterior do bulbo",
+          "Item": "Fissura mediana anterior",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-a1f550a55ae9.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: a fissura não é modelada; Bulbo em vermelho (vista anterior). Localize: fissura mediana anterior.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-bulbo-vista-anterior-3",
+          "Descricao": "Cruzamento das fibras piramidais na parte inferior do bulbo",
+          "Item": "Decussação das pirâmides",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-a1f550a55ae9.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: a decussação não é modelada; Bulbo em vermelho (vista anterior). Localize: decussação das pirâmides.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-bulbo-vista-anterior-4",
+          "Descricao": "Eminência oval lateral à pirâmide",
+          "Item": "Oliva",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-a1f550a55ae9.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: pirâmide, oliva, fascículos e tubérculos não são modelados separadamente; Bulbo em vermelho (vista anterior). Localize: oliva.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-399d83f22464.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: pirâmide, oliva, fascículos e tubérculos não são modelados separadamente; Bulbo em vermelho (vista anterolateral direita). Localize: oliva.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-bulbo-vista-anterior-5",
+          "Descricao": "IX par: emerge do sulco posterior da oliva",
+          "Item": "Nervo glossofaríngeo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-399d83f22464.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: este nervo craniano não é modelado no BodyParts3D; a imagem mostra o local de emergência; Bulbo em vermelho (vista anterolateral direita). Localize: nervo glossofaríngeo.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-bulbo-vista-anterior-6",
+          "Descricao": "X par: emerge do sulco posterior da oliva, abaixo do IX",
+          "Item": "Nervo vago",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-399d83f22464.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: este nervo craniano não é modelado no BodyParts3D; a imagem mostra o local de emergência; Bulbo em vermelho (vista anterolateral direita). Localize: nervo vago.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-bulbo-vista-anterior-7",
+          "Descricao": "XI par: raízes do sulco posterior da oliva e da medula cervical",
+          "Item": "Nervo acessório",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-399d83f22464.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: este nervo craniano não é modelado no BodyParts3D; a imagem mostra o local de emergência; Bulbo em vermelho (vista anterolateral direita). Localize: nervo acessório.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-bulbo-vista-anterior-8",
+          "Descricao": "XII par: emerge do sulco anterolateral, entre pirâmide e oliva",
+          "Item": "Nervo hipoglosso",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-a1f550a55ae9.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: este nervo craniano não é modelado no BodyParts3D; a imagem mostra o local de emergência; Bulbo em vermelho (vista anterior). Localize: nervo hipoglosso.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "bulbo-vista-posterior",
+      "Grupo": "Bulbo – vista posterior",
+      "itens": [
+        {
+          "id": "rot-bulbo-vista-posterior-1",
+          "Descricao": "Feixe medial da face posterior do bulbo",
+          "Item": "Fascículo grácil",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-c7b8bf8b7cac.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: pirâmide, oliva, fascículos e tubérculos não são modelados separadamente; Bulbo em vermelho (vista posterior). Localize: fascículo grácil.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-bulbo-vista-posterior-2",
+          "Descricao": "Saliência superior do fascículo grácil",
+          "Item": "Tubérculo grácil",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-c7b8bf8b7cac.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: pirâmide, oliva, fascículos e tubérculos não são modelados separadamente; Bulbo em vermelho (vista posterior). Localize: tubérculo grácil.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-bulbo-vista-posterior-3",
+          "Descricao": "Feixe lateral ao fascículo grácil",
+          "Item": "Fascículo cuneiforme",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-c7b8bf8b7cac.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: pirâmide, oliva, fascículos e tubérculos não são modelados separadamente; Bulbo em vermelho (vista posterior). Localize: fascículo cuneiforme.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-bulbo-vista-posterior-4",
+          "Descricao": "Saliência superior do fascículo cuneiforme",
+          "Item": "Tubérculo cuneiforme",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-c7b8bf8b7cac.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: pirâmide, oliva, fascículos e tubérculos não são modelados separadamente; Bulbo em vermelho (vista posterior). Localize: tubérculo cuneiforme.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-bulbo-vista-posterior-5",
+          "Descricao": "Une o bulbo ao cerebelo",
+          "Item": "Pedúnculo cerebelar inferior",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-70716806e9c7.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os pedúnculos cerebelares não são modelados; Bulbo e cerebelo em vermelho (vista posterior). Localize: pedúnculo cerebelar inferior.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-bec509844b91.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os pedúnculos cerebelares não são modelados; Bulbo e cerebelo em vermelho (vista lateral direita). Localize: pedúnculo cerebelar inferior.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "ponte",
+      "Grupo": "Ponte",
+      "itens": [
+        {
+          "id": "rot-ponte-1",
+          "Descricao": "Separa a ponte do bulbo; dele emergem os nervos VI, VII e VIII",
+          "Item": "Sulco bulbopontino",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-2fab843de3b0.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os sulcos não são modelados separadamente; o sulco fica entre os giros destacados; Ponte e bulbo em vermelho (vista anterior). Localize: sulco bulbopontino.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-ab80cb1aa627.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os sulcos não são modelados separadamente; o sulco fica entre os giros destacados; Ponte e bulbo em vermelho (vista lateral direita). Localize: sulco bulbopontino.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-ponte-2",
+          "Descricao": "Une a ponte ao cerebelo",
+          "Item": "Pedúnculo cerebelar médio",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-2dfa2018d84b.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os pedúnculos cerebelares não são modelados; Ponte e cerebelo em vermelho (vista lateral direita). Localize: pedúnculo cerebelar médio.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-f42575151346.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os pedúnculos cerebelares não são modelados; Ponte e cerebelo em vermelho (vista anterolateral direita). Localize: pedúnculo cerebelar médio.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-ponte-3",
+          "Descricao": "Sulco mediano da face anterior da ponte, onde fica a a. basilar",
+          "Item": "Sulco basilar",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-8440ac382afb.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o sulco não é modelado; Ponte em vermelho (vista anterior). Localize: sulco basilar.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-ponte-4",
+          "Descricao": "V par: emerge da face lateral da ponte",
+          "Item": "Nervo trigêmeo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-5d8380c6df0f.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: este nervo craniano não é modelado no BodyParts3D; a imagem mostra o local de emergência; Ponte em vermelho (vista anterolateral direita). Localize: nervo trigêmeo.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-ponte-5",
+          "Descricao": "VI par: emerge do sulco bulbopontino, junto à linha mediana",
+          "Item": "Nervo abducente",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-8250d9240dad.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: este nervo craniano não é modelado no BodyParts3D; a imagem mostra o local de emergência; Ponte em vermelho (vista anterior). Localize: nervo abducente.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-ponte-6",
+          "Descricao": "VII par: emerge do sulco bulbopontino, lateral ao VI",
+          "Item": "Nervo facial",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-5d8380c6df0f.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: este nervo craniano não é modelado no BodyParts3D; a imagem mostra o local de emergência; Ponte em vermelho (vista anterolateral direita). Localize: nervo facial.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-ponte-7",
+          "Descricao": "VIII par: emerge do sulco bulbopontino, lateral ao VII",
+          "Item": "Nervo vestibulococlear",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-5d8380c6df0f.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: este nervo craniano não é modelado no BodyParts3D; a imagem mostra o local de emergência; Ponte em vermelho (vista anterolateral direita). Localize: nervo vestibulococlear.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "quarto-ventriculo",
+      "Grupo": "Quarto ventrículo",
+      "itens": [
+        {
+          "id": "rot-quarto-ventriculo-1",
+          "Descricao": "Elevação de cada lado do sulco mediano",
+          "Item": "Eminência medial",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-0015e9b97a0c.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os acidentes do assoalho do IV ventrículo não são modelados; IV ventrículo em vermelho (vista posterior). Localize: eminência medial.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-quarto-ventriculo-2",
+          "Descricao": "Divide o assoalho em metades",
+          "Item": "Sulco mediano",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-0015e9b97a0c.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os acidentes do assoalho do IV ventrículo não são modelados; IV ventrículo em vermelho (vista posterior). Localize: sulco mediano.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-quarto-ventriculo-3",
+          "Descricao": "Separa a eminência medial da área vestibular",
+          "Item": "Sulco limitante",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-0015e9b97a0c.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os acidentes do assoalho do IV ventrículo não são modelados; IV ventrículo em vermelho (vista posterior). Localize: sulco limitante.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-quarto-ventriculo-4",
+          "Descricao": "Elevação da eminência medial na ponte",
+          "Item": "Colículo facial",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-0015e9b97a0c.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os acidentes do assoalho do IV ventrículo não são modelados; IV ventrículo em vermelho (vista posterior). Localize: colículo facial.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-quarto-ventriculo-5",
+          "Descricao": "Área lateral ao sulco limitante",
+          "Item": "Área vestibular",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-0015e9b97a0c.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os acidentes do assoalho do IV ventrículo não são modelados; IV ventrículo em vermelho (vista posterior). Localize: área vestibular.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-quarto-ventriculo-6",
+          "Descricao": "Área da eminência medial no bulbo",
+          "Item": "Trígono do nervo hipoglosso",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-0015e9b97a0c.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os acidentes do assoalho do IV ventrículo não são modelados; IV ventrículo em vermelho (vista posterior). Localize: trígono do nervo hipoglosso.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-quarto-ventriculo-7",
+          "Descricao": "Área lateral ao trígono do hipoglosso",
+          "Item": "Trígono do nervo vago",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-0015e9b97a0c.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os acidentes do assoalho do IV ventrículo não são modelados; IV ventrículo em vermelho (vista posterior). Localize: trígono do nervo vago.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "mesencefalo",
+      "Grupo": "Mesencéfalo",
+      "itens": [
+        {
+          "id": "rot-mesencefalo-1",
+          "Descricao": "Parte anterior do mesencéfalo",
+          "Item": "Pedúnculo cerebral",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-d14f97db3d5a.png",
+              "indicação": "Em vermelho: Pedúnculo cerebral (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-mesencefalo-2",
+          "Descricao": "Entre os pedúnculos cerebrais (fossa interpeduncular)",
+          "Item": "Sulco interpeduncular",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-5ab2a1b8b6fa.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os sulcos não são modelados separadamente; o sulco fica entre os giros destacados; Fossa interpeduncular e pedúnculos em vermelho (vista anterior). Localize: sulco interpeduncular.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-0fe68a9b8b7a.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os sulcos não são modelados separadamente; o sulco fica entre os giros destacados; Fossa interpeduncular e pedúnculos em vermelho (vista anteroinferior). Localize: sulco interpeduncular.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-mesencefalo-3",
+          "Descricao": "III par: emerge da fossa interpeduncular",
+          "Item": "Nervo oculomotor",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-5ab2a1b8b6fa.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: este nervo craniano não é modelado no BodyParts3D; a imagem mostra o local de emergência; Fossa interpeduncular e pedúnculos cerebrais em vermelho (vista anterior). Localize: nervo oculomotor.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-0fe68a9b8b7a.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: este nervo craniano não é modelado no BodyParts3D; a imagem mostra o local de emergência; Fossa interpeduncular e pedúnculos cerebrais em vermelho (vista anteroinferior). Localize: nervo oculomotor.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-mesencefalo-4",
+          "Descricao": "Canal que une o III e o IV ventrículos",
+          "Item": "Aqueduto do mesencéfalo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-6972b2cb2ae0.png",
+              "indicação": "Em vermelho: Aqueduto do mesencéfalo (vista lateral esquerda).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-mesencefalo-5",
+          "Descricao": "Eminências inferiores do teto (via auditiva)",
+          "Item": "Colículos inferiores",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-73101864b451.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os colículos não são modelados separadamente; Mesencéfalo em vermelho (vista posterior). Localize: colículos inferiores.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-mesencefalo-6",
+          "Descricao": "Une o colículo inferior ao corpo geniculado medial",
+          "Item": "Braço dos colículos inferiores",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-73101864b451.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o braço do colículo inferior não é modelado separadamente; Mesencéfalo em vermelho (vista posterior). Localize: braço dos colículos inferiores.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-5978c1fa5320.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o braço do colículo inferior não é modelado separadamente; Mesencéfalo em vermelho (vista lateral direita). Localize: braço dos colículos inferiores.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-mesencefalo-7",
+          "Descricao": "IV par: único que emerge da face posterior do tronco",
+          "Item": "Nervo troclear",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-48a68db6b5e2.png",
+              "indicação": "Em vermelho: Nervo troclear (vista lateral direita).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-bc88cc2d7e92.png",
+              "indicação": "Em vermelho: Nervo troclear (vista posterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-mesencefalo-8",
+          "Descricao": "Eminências superiores do teto (reflexos visuais)",
+          "Item": "Colículos superiores",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-73101864b451.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os colículos não são modelados separadamente; Mesencéfalo em vermelho (vista posterior). Localize: colículos superiores.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-mesencefalo-9",
+          "Descricao": "Une o colículo superior ao corpo geniculado lateral",
+          "Item": "Braço dos colículos superiores",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-8112b2a00086.png",
+              "indicação": "Em vermelho: Braço dos colículos superiores (vista posterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-5e2067a03312.png",
+              "indicação": "Em vermelho: Braço dos colículos superiores (vista lateral direita).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-mesencefalo-10",
+          "Descricao": "Parte entre o teto e a base do pedúnculo",
+          "Item": "Tegmento do mesencéfalo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-1b476dfee0a7.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o tegmento não é separado; Mesencéfalo em vermelho (vista lateral esquerda). Localize: tegmento do mesencéfalo.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-mesencefalo-11",
+          "Descricao": "Núcleo no tegmento do mesencéfalo",
+          "Item": "Núcleo rubro",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-1b476dfee0a7.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o núcleo rubro não é modelado; Mesencéfalo em vermelho (vista lateral esquerda). Localize: núcleo rubro.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-mesencefalo-12",
+          "Descricao": "Lâmina entre o tegmento e a base do pedúnculo",
+          "Item": "Substância negra",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-1b476dfee0a7.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: a substância negra não é modelada; Mesencéfalo em vermelho (vista lateral esquerda). Localize: substância negra.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-mesencefalo-13",
+          "Descricao": "Une o cerebelo ao mesencéfalo",
+          "Item": "Pedúnculo cerebelar superior",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-27608f51f99e.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os pedúnculos cerebelares não são modelados; Mesencéfalo e cerebelo em vermelho (vista posterior). Localize: pedúnculo cerebelar superior.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-05d7a6ed4954.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os pedúnculos cerebelares não são modelados; Mesencéfalo e cerebelo em vermelho (vista lateral direita). Localize: pedúnculo cerebelar superior.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "cerebelo",
+      "Grupo": "Cerebelo",
+      "itens": [
+        {
+          "id": "rot-cerebelo-1",
+          "Descricao": "Partes laterais do cerebelo",
+          "Item": "Hemisférios do cerebelo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-ba3234ad0a41.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o cerebelo é um modelo único (lobos, lóbulos, fissuras e núcleos não são separados); Cerebelo em vermelho (vista posterior). Localize: hemisférios do cerebelo.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-5b7e64730032.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o cerebelo é um modelo único (lobos, lóbulos, fissuras e núcleos não são separados); Cerebelo em vermelho (vista inferior). Localize: hemisférios do cerebelo.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-cerebelo-2",
+          "Descricao": "Parte mediana do cerebelo, entre os hemisférios",
+          "Item": "Verme do cerebelo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-ba3234ad0a41.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o cerebelo é um modelo único (lobos, lóbulos, fissuras e núcleos não são separados); Cerebelo em vermelho (vista posterior). Localize: verme do cerebelo.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-d60b2a91ac38.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o cerebelo é um modelo único (lobos, lóbulos, fissuras e núcleos não são separados); Cerebelo em vermelho (vista superior). Localize: verme do cerebelo.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-cerebelo-3",
+          "Descricao": "Une o cerebelo ao mesencéfalo",
+          "Item": "Pedúnculo cerebelar superior",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-734febcdfa45.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o cerebelo é um modelo único (lobos, lóbulos, fissuras e núcleos não são separados); Cerebelo e mesencéfalo em vermelho (vista lateral direita). Localize: pedúnculo cerebelar superior.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-cerebelo-4",
+          "Descricao": "Une o cerebelo à ponte",
+          "Item": "Pedúnculo cerebelar médio",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-834a6aea51dd.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o cerebelo é um modelo único (lobos, lóbulos, fissuras e núcleos não são separados); Cerebelo e ponte em vermelho (vista lateral direita). Localize: pedúnculo cerebelar médio.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-cerebelo-5",
+          "Descricao": "Une o cerebelo ao bulbo",
+          "Item": "Pedúnculo cerebelar inferior",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-dbdbba64f65f.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o cerebelo é um modelo único (lobos, lóbulos, fissuras e núcleos não são separados); Cerebelo e bulbo em vermelho (vista lateral direita). Localize: pedúnculo cerebelar inferior.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-cerebelo-6",
+          "Descricao": "O cerebelo e os véus medulares formam o teto do IV ventrículo",
+          "Item": "Quarto ventrículo (teto)",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-7026f985a210.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o cerebelo é um modelo único (lobos, lóbulos, fissuras e núcleos não são separados); IV ventrículo em vermelho (vista lateral direita). Localize: quarto ventrículo (teto).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-512f46a71147.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o cerebelo é um modelo único (lobos, lóbulos, fissuras e núcleos não são separados); IV ventrículo em vermelho (vista posterior). Localize: quarto ventrículo (teto).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "cerebelo-morfologia-externa",
+      "Grupo": "Cerebelo – morfologia externa",
+      "itens": [
+        {
+          "id": "rot-cerebelo-morfologia-externa-1",
+          "Descricao": "Parte do cerebelo à frente da fissura primária",
+          "Item": "Lobo anterior do cerebelo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-46a8d20d7ed1.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o cerebelo é um modelo único (lobos, lóbulos, fissuras e núcleos não são separados); Cerebelo em vermelho (vista superior). Localize: lobo anterior do cerebelo.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-cerebelo-morfologia-externa-2",
+          "Descricao": "Parte do hemisfério no lobo anterior",
+          "Item": "Lóbulo quadrangular anterior",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-46a8d20d7ed1.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o cerebelo é um modelo único (lobos, lóbulos, fissuras e núcleos não são separados); Cerebelo em vermelho (vista superior). Localize: lóbulo quadrangular anterior.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-cerebelo-morfologia-externa-3",
+          "Descricao": "Separa os lobos anterior e posterior",
+          "Item": "Fissura primária",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-46a8d20d7ed1.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o cerebelo é um modelo único (lobos, lóbulos, fissuras e núcleos não são separados); Cerebelo em vermelho (vista superior). Localize: fissura primária.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-cerebelo-morfologia-externa-4",
+          "Descricao": "Entre a fissura primária e a fissura posterolateral",
+          "Item": "Lobo posterior do cerebelo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-ba3234ad0a41.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o cerebelo é um modelo único (lobos, lóbulos, fissuras e núcleos não são separados); Cerebelo em vermelho (vista posterior). Localize: lobo posterior do cerebelo.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-cerebelo-morfologia-externa-5",
+          "Descricao": "Parte do hemisfério atrás da fissura primária",
+          "Item": "Lóbulo quadrangular posterior",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-46a8d20d7ed1.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o cerebelo é um modelo único (lobos, lóbulos, fissuras e núcleos não são separados); Cerebelo em vermelho (vista superior). Localize: lóbulo quadrangular posterior.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-cerebelo-morfologia-externa-6",
+          "Descricao": "Acima da fissura horizontal",
+          "Item": "Lóbulo semilunar superior",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-ba3234ad0a41.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o cerebelo é um modelo único (lobos, lóbulos, fissuras e núcleos não são separados); Cerebelo em vermelho (vista posterior). Localize: lóbulo semilunar superior.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-cerebelo-morfologia-externa-7",
+          "Descricao": "Contorna a margem do cerebelo",
+          "Item": "Fissura horizontal",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-ba3234ad0a41.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o cerebelo é um modelo único (lobos, lóbulos, fissuras e núcleos não são separados); Cerebelo em vermelho (vista posterior). Localize: fissura horizontal.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-cerebelo-morfologia-externa-8",
+          "Descricao": "Abaixo da fissura horizontal",
+          "Item": "Lóbulo semilunar inferior",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-ba3234ad0a41.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o cerebelo é um modelo único (lobos, lóbulos, fissuras e núcleos não são separados); Cerebelo em vermelho (vista posterior). Localize: lóbulo semilunar inferior.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-cerebelo-morfologia-externa-9",
+          "Descricao": "Parte do verme, na face inferior",
+          "Item": "Pirâmide",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-eb0bd0b31e2c.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o cerebelo é um modelo único (lobos, lóbulos, fissuras e núcleos não são separados); Cerebelo em vermelho (vista inferior). Localize: pirâmide.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-cerebelo-morfologia-externa-10",
+          "Descricao": "Parte do hemisfério na face inferior, lateral à tonsila",
+          "Item": "Lóbulo biventre",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-eb0bd0b31e2c.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o cerebelo é um modelo único (lobos, lóbulos, fissuras e núcleos não são separados); Cerebelo em vermelho (vista inferior). Localize: lóbulo biventre.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-cerebelo-morfologia-externa-11",
+          "Descricao": "Parte do verme entre a pirâmide e o nódulo",
+          "Item": "Úvula",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-eb0bd0b31e2c.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o cerebelo é um modelo único (lobos, lóbulos, fissuras e núcleos não são separados); Cerebelo em vermelho (vista inferior). Localize: úvula.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-cerebelo-morfologia-externa-12",
+          "Descricao": "Eminência da face inferior junto ao bulbo",
+          "Item": "Tonsila do cerebelo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-eb0bd0b31e2c.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o cerebelo é um modelo único (lobos, lóbulos, fissuras e núcleos não são separados); Cerebelo em vermelho (vista inferior). Localize: tonsila do cerebelo.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-cerebelo-morfologia-externa-13",
+          "Descricao": "Separa o lobo floculonodular do lobo posterior",
+          "Item": "Fissura posterolateral",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-f411cf1c49a0.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o cerebelo é um modelo único (lobos, lóbulos, fissuras e núcleos não são separados); Cerebelo em vermelho (vista anterior). Localize: fissura posterolateral.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-cerebelo-morfologia-externa-14",
+          "Descricao": "Formado pelo nódulo e pelos flóculos",
+          "Item": "Lobo floculonodular",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-f411cf1c49a0.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o cerebelo é um modelo único (lobos, lóbulos, fissuras e núcleos não são separados); Cerebelo em vermelho (vista anterior). Localize: lobo floculonodular.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-cerebelo-morfologia-externa-15",
+          "Descricao": "Parte lateral do lobo floculonodular, junto ao pedúnculo cerebelar médio",
+          "Item": "Flóculo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-f411cf1c49a0.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o cerebelo é um modelo único (lobos, lóbulos, fissuras e núcleos não são separados); Cerebelo em vermelho (vista anterior). Localize: flóculo.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-cerebelo-morfologia-externa-16",
+          "Descricao": "Parte do verme no lobo floculonodular",
+          "Item": "Nódulo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-f411cf1c49a0.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o cerebelo é um modelo único (lobos, lóbulos, fissuras e núcleos não são separados); Cerebelo em vermelho (vista anterior). Localize: nódulo.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "cerebelo-morfologia-interna",
+      "Grupo": "Cerebelo – morfologia interna",
+      "itens": [
+        {
+          "id": "rot-cerebelo-morfologia-interna-1",
+          "Descricao": "Maior núcleo central do cerebelo, no centro de cada hemisfério",
+          "Item": "Núcleo denteado",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-9db0cef10a1c.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os núcleos do cerebelo não são modelados; Cerebelo em vermelho (vista posterior). Localize: núcleo denteado.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    }
+  ]
+}

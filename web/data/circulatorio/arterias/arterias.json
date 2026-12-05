@@ -1,0 +1,1202 @@
+{
+  "schema": "bp3d_roteiro_v1",
+  "grupos": [
+    {
+      "ID": "aorta-e-ramos-do-arco",
+      "Grupo": "Aorta e ramos do arco",
+      "itens": [
+        {
+          "id": "rot-aorta-e-ramos-do-arco-1",
+          "Descricao": "Primeira parte da aorta, saindo do ventrículo esquerdo",
+          "Item": "Parte ascendente da aorta",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-8578b3c3a73d.png",
+              "indicação": "Em vermelho: Parte ascendente da aorta (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-aorta-e-ramos-do-arco-2",
+          "Descricao": "Ramo da aorta ascendente",
+          "Item": "A. coronária direita",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-67e590a36cff.png",
+              "indicação": "Em vermelho: A. coronária direita (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-aorta-e-ramos-do-arco-3",
+          "Descricao": "Ramo da aorta ascendente",
+          "Item": "A. coronária esquerda",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-b66b85932b68.png",
+              "indicação": "Em vermelho: A. coronária esquerda (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-aorta-e-ramos-do-arco-4",
+          "Descricao": "Continuação da aorta ascendente, de onde saem os grandes ramos",
+          "Item": "Arco da aorta",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-42469fe0ed46.png",
+              "indicação": "Em vermelho: Arco da aorta (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-286606d52052.gif",
+              "indicação": "Em vermelho: Arco da aorta (animação giratória).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-aorta-e-ramos-do-arco-5",
+          "Descricao": "Primeiro ramo do arco da aorta",
+          "Item": "Tronco braquiocefálico",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-a0f700fa056a.png",
+              "indicação": "Em vermelho: Tronco braquiocefálico (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-aorta-e-ramos-do-arco-6",
+          "Descricao": "Ramo do tronco braquiocefálico",
+          "Item": "A. carótida comum direita",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-8a40662ce3b8.png",
+              "indicação": "Em vermelho: A. carótida comum direita (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-aorta-e-ramos-do-arco-7",
+          "Descricao": "Ramo do tronco braquiocefálico",
+          "Item": "A. subclávia direita",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-f2b021f9e342.png",
+              "indicação": "Em vermelho: A. subclávia direita (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-aorta-e-ramos-do-arco-8",
+          "Descricao": "Segundo ramo do arco da aorta",
+          "Item": "A. carótida comum esquerda",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-5392433e62b7.png",
+              "indicação": "Em vermelho: A. carótida comum esquerda (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-aorta-e-ramos-do-arco-9",
+          "Descricao": "Terceiro ramo do arco da aorta",
+          "Item": "A. subclávia esquerda",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-414d35e644e6.png",
+              "indicação": "Em vermelho: A. subclávia esquerda (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "arterias-carotidas",
+      "Grupo": "Artérias carótidas",
+      "itens": [
+        {
+          "id": "rot-arterias-carotidas-1",
+          "Descricao": "Ascendem no pescoço e se dividem em carótidas externa e interna",
+          "Item": "Aa. carótidas comuns direita e esquerda",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-1a713e08da55.png",
+              "indicação": "Em vermelho: Aa. carótidas comuns direita e esquerda (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-arterias-carotidas-2",
+          "Descricao": "Ramo terminal da carótida comum para face e pescoço",
+          "Item": "A. carótida externa",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-49c63f9f91ed.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: vaso não modelado; A. carótida comum direita (bifurca-se na carótida externa) em vermelho (vista anterior). Localize: A. carótida externa.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-arterias-carotidas-3",
+          "Descricao": "Ramo terminal da carótida comum para o encéfalo",
+          "Item": "A. carótida interna",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-9cabd596ba08.png",
+              "indicação": "Em vermelho: A. carótida interna (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-arterias-carotidas-4",
+          "Descricao": "Primeiro ramo da carótida externa",
+          "Item": "A. tireóidea superior",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-32871d7157b0.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: vaso não modelado; A. carótida comum direita em vermelho (vista anterior). Localize: A. tireóidea superior.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-arterias-carotidas-5",
+          "Descricao": "Ramo da carótida externa para a face",
+          "Item": "A. facial",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-d124494e18bc.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: vaso não modelado; A. carótida comum direita e mandíbula em vermelho (vista lateral direita). Localize: A. facial.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-arterias-carotidas-6",
+          "Descricao": "Porção terminal da A. facial junto ao ângulo medial do olho",
+          "Item": "A. angular",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-991fa9e6f607.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: vaso não modelado; Maxila e nasal direitos (trajeto) em vermelho (vista anterior). Localize: A. angular.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-arterias-carotidas-7",
+          "Descricao": "Ramo terminal da carótida externa, anterior à orelha",
+          "Item": "A. temporal superficial",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-d9ab77e2fc19.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: vaso não modelado; Temporal direito (trajeto) em vermelho (vista lateral direita). Localize: A. temporal superficial.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-arterias-carotidas-8",
+          "Descricao": "Ramo terminal da carótida externa, profundo ao ramo da mandíbula",
+          "Item": "A. maxilar",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-161efd3116cb.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: vaso não modelado; Mandíbula e maxila direita (trajeto) em vermelho (vista lateral direita). Localize: A. maxilar.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "arterias-subclavias-e-do-membro-superior",
+      "Grupo": "Artérias subclávias e do membro superior",
+      "itens": [
+        {
+          "id": "rot-arterias-subclavias-e-do-membro-superior-1",
+          "Descricao": "Artérias que irrigam membros superiores, pescoço e parede torácica",
+          "Item": "Aa. subclávias direita e esquerda",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-6bdb67f961d4.png",
+              "indicação": "Em vermelho: Aa. subclávias direita e esquerda (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-arterias-subclavias-e-do-membro-superior-2",
+          "Descricao": "Ramo da subclávia que sobe pelos forames transversários",
+          "Item": "A. vertebral",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-7166530f3f95.png",
+              "indicação": "Em vermelho: A. vertebral (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-arterias-subclavias-e-do-membro-superior-3",
+          "Descricao": "Ramo da subclávia que desce atrás das cartilagens costais",
+          "Item": "A. torácica interna",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-71f196156654.png",
+              "indicação": "Em vermelho: A. torácica interna (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-arterias-subclavias-e-do-membro-superior-4",
+          "Descricao": "Ramo do tronco tireocervical da subclávia",
+          "Item": "A. tireóidea inferior",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-6ca75f7e254f.png",
+              "indicação": "Em vermelho: A. tireóidea inferior (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-arterias-subclavias-e-do-membro-superior-5",
+          "Descricao": "Continuação da subclávia após a primeira costela",
+          "Item": "A. axilar",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-443bc66cd138.png",
+              "indicação": "Em vermelho: A. axilar (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-arterias-subclavias-e-do-membro-superior-6",
+          "Descricao": "Maior ramo da A. axilar",
+          "Item": "A. subescapular",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-a100decd15da.png",
+              "indicação": "Em vermelho: A. subescapular (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-arterias-subclavias-e-do-membro-superior-7",
+          "Descricao": "Ramo da A. subescapular para o latíssimo do dorso",
+          "Item": "A. toracodorsal",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-a35db769ac02.png",
+              "indicação": "Em vermelho: A. toracodorsal (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-arterias-subclavias-e-do-membro-superior-8",
+          "Descricao": "Ramo da A. subescapular para a região escapular",
+          "Item": "A. circunflexa da escápula",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-d9de22cc8503.png",
+              "indicação": "Em vermelho: A. circunflexa da escápula (vista posterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-arterias-subclavias-e-do-membro-superior-9",
+          "Descricao": "Ramo da A. axilar ao redor do colo cirúrgico",
+          "Item": "A. circunflexa posterior do úmero",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-572281612127.png",
+              "indicação": "Em vermelho: A. circunflexa posterior do úmero (vista posterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-arterias-subclavias-e-do-membro-superior-10",
+          "Descricao": "Continuação da A. axilar no braço",
+          "Item": "A. braquial",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-2155e783cd52.png",
+              "indicação": "Em vermelho: A. braquial (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-arterias-subclavias-e-do-membro-superior-11",
+          "Descricao": "Ramo da A. braquial que acompanha o nervo radial",
+          "Item": "A. profunda do braço",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-cf9e67fbe384.png",
+              "indicação": "Em vermelho: A. profunda do braço (vista posterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-arterias-subclavias-e-do-membro-superior-12",
+          "Descricao": "Ramo terminal lateral da A. braquial",
+          "Item": "A. radial",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-400f65eded3b.png",
+              "indicação": "Em vermelho: A. radial (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-arterias-subclavias-e-do-membro-superior-13",
+          "Descricao": "Ramo terminal medial da A. braquial",
+          "Item": "A. ulnar",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-ad94dbe85a31.png",
+              "indicação": "Em vermelho: A. ulnar (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-arterias-subclavias-e-do-membro-superior-14",
+          "Descricao": "Arco formado principalmente pela A. ulnar na palma",
+          "Item": "Arco palmar superficial",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-47517bf79571.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: arco superficial não modelado (o modelo tem o arco profundo); Aa. ulnar e radial (formam os arcos palmares) em vermelho (vista anterior). Localize: arco palmar superficial.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-arterias-subclavias-e-do-membro-superior-15",
+          "Descricao": "Ramos do arco palmar superficial para os espaços entre os dedos",
+          "Item": "Aa. digitais comuns",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-73e12e37184b.png",
+              "indicação": "Em vermelho: Aa. digitais comuns (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-arterias-subclavias-e-do-membro-superior-16",
+          "Descricao": "Ramos das digitais comuns ao longo das margens dos dedos",
+          "Item": "Aa. digitais próprias",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-2d025931e8d1.png",
+              "indicação": "Em vermelho: Aa. digitais próprias (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "aorta-descendente",
+      "Grupo": "Aorta descendente",
+      "itens": [
+        {
+          "id": "rot-aorta-descendente-1",
+          "Descricao": "Parte da aorta no mediastino posterior",
+          "Item": "Aorta descendente torácica",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-04010cf20e5e.png",
+              "indicação": "Em vermelho: Aorta descendente torácica (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-aorta-descendente-2",
+          "Descricao": "Ramos da aorta torácica nos espaços intercostais",
+          "Item": "Aa. intercostais posteriores direitas e esquerdas",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-a8b0c88b0aaa.png",
+              "indicação": "Em vermelho: Aa. intercostais posteriores direitas e esquerdas (vista anterolateral direita).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-aorta-descendente-3",
+          "Descricao": "Parte da aorta abaixo do hiato aórtico",
+          "Item": "Aorta descendente abdominal",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-32e189d62cf3.png",
+              "indicação": "Em vermelho: Aorta descendente abdominal (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-aorta-descendente-4",
+          "Descricao": "Ramo ímpar da aorta abdominal para estômago, fígado e baço",
+          "Item": "Tronco celíaco",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-dd098e7ec518.png",
+              "indicação": "Em vermelho: Tronco celíaco (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-aorta-descendente-5",
+          "Descricao": "Ramo do tronco celíaco para a curvatura menor do estômago",
+          "Item": "A. gástrica esquerda",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-0964499634a7.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: vaso não modelado; Tronco celíaco e estômago em vermelho (vista anterior). Localize: A. gástrica esquerda.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-aorta-descendente-6",
+          "Descricao": "Ramo do tronco celíaco para o fígado",
+          "Item": "A. hepática comum",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-68d068bd13b7.png",
+              "indicação": "Em vermelho: A. hepática comum (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-aorta-descendente-7",
+          "Descricao": "Ramo do tronco celíaco para o baço",
+          "Item": "A. esplênica",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-a785a530d1fe.png",
+              "indicação": "Em vermelho: A. esplênica (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-aorta-descendente-8",
+          "Descricao": "Ramo ímpar da aorta para o intestino delgado e parte do grosso",
+          "Item": "A. mesentérica superior",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-38e66c8d110d.png",
+              "indicação": "Em vermelho: A. mesentérica superior (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-aorta-descendente-9",
+          "Descricao": "Ramos laterais da aorta para os rins",
+          "Item": "Aa. renais direita e esquerda",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-9e6496e648e7.png",
+              "indicação": "Em vermelho: Aa. renais direita e esquerda (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-aorta-descendente-10",
+          "Descricao": "Ramos da aorta para testículos ou ovários (modelo masculino: Aa. testiculares)",
+          "Item": "Aa. gonadais direita e esquerda",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-dc475a5b93cd.png",
+              "indicação": "Em vermelho: Aa. gonadais direita e esquerda (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-aorta-descendente-11",
+          "Descricao": "Ramo ímpar da aorta para o colo esquerdo e reto",
+          "Item": "A. mesentérica inferior",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-dbbfa8594736.png",
+              "indicação": "Em vermelho: A. mesentérica inferior (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-aorta-descendente-12",
+          "Descricao": "Ramos posteriores da aorta abdominal",
+          "Item": "Aa. lombares",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-41006f79fc43.png",
+              "indicação": "Em vermelho: Aa. lombares (vista anterolateral direita).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-aorta-descendente-13",
+          "Descricao": "Ramos terminais da aorta abdominal",
+          "Item": "Aa. ilíacas comuns direita e esquerda",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-74b0bbcec7c1.png",
+              "indicação": "Em vermelho: Aa. ilíacas comuns direita e esquerda (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "arterias-iliacas-e-da-pelve",
+      "Grupo": "Artérias ilíacas e da pelve",
+      "itens": [
+        {
+          "id": "rot-arterias-iliacas-e-da-pelve-1",
+          "Descricao": "Ramo da ilíaca comum para a pelve",
+          "Item": "A. ilíaca interna",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-2faa58f09bf4.png",
+              "indicação": "Em vermelho: A. ilíaca interna (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-arterias-iliacas-e-da-pelve-2",
+          "Descricao": "Ramo da ilíaca comum que continua como A. femoral",
+          "Item": "A. ilíaca externa",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-73d02308330b.png",
+              "indicação": "Em vermelho: A. ilíaca externa (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-arterias-iliacas-e-da-pelve-3",
+          "Descricao": "Ramo da ilíaca interna que sai acima do piriforme",
+          "Item": "A. glútea superior",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-dd4d2a4ba0d1.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: vaso não modelado; A. ilíaca interna direita (origem) em vermelho (vista posterolateral direita). Localize: A. glútea superior.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-arterias-iliacas-e-da-pelve-4",
+          "Descricao": "Ramo da ilíaca interna que sai abaixo do piriforme",
+          "Item": "A. glútea inferior",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-dd4d2a4ba0d1.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: vaso não modelado; A. ilíaca interna direita (origem) em vermelho (vista posterolateral direita). Localize: A. glútea inferior.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-arterias-iliacas-e-da-pelve-5",
+          "Descricao": "Ramo da ilíaca interna, cuja parte distal se oblitera após o nascimento",
+          "Item": "A. umbilical",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-58cc3930e8bd.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: vaso não modelado; A. ilíaca interna direita (origem) em vermelho (vista anterior). Localize: A. umbilical.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-arterias-iliacas-e-da-pelve-6",
+          "Descricao": "Ramo da ilíaca interna que passa pelo canal obturatório",
+          "Item": "A. obturatória",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-0d11b954ecc3.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: vaso não modelado; A. ilíaca interna direita (origem) em vermelho (vista anterior). Localize: A. obturatória.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-arterias-iliacas-e-da-pelve-7",
+          "Descricao": "Ramo da ilíaca interna para o períneo",
+          "Item": "A. pudenda interna",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-110417f999c5.png",
+              "indicação": "Em vermelho: A. pudenda interna (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-arterias-iliacas-e-da-pelve-8",
+          "Descricao": "Ramo da ilíaca externa na parede anterior do abdome",
+          "Item": "A. epigástrica inferior",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-8d6b9b75d3c9.png",
+              "indicação": "Em vermelho: A. epigástrica inferior (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "arterias-do-membro-inferior",
+      "Grupo": "Artérias do membro inferior",
+      "itens": [
+        {
+          "id": "rot-arterias-do-membro-inferior-1",
+          "Descricao": "Continuação da ilíaca externa abaixo do ligamento inguinal",
+          "Item": "A. femoral",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-7b6dbd10aeb7.png",
+              "indicação": "Em vermelho: A. femoral (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-arterias-do-membro-inferior-2",
+          "Descricao": "Ramo profundo da A. femoral",
+          "Item": "A. femoral profunda",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-b1f932db076a.png",
+              "indicação": "Em vermelho: A. femoral profunda (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-arterias-do-membro-inferior-3",
+          "Descricao": "Continuação da femoral na fossa poplítea",
+          "Item": "A. poplítea",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-77a60535d476.png",
+              "indicação": "Em vermelho: A. poplítea (vista posterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-arterias-do-membro-inferior-4",
+          "Descricao": "Ramo da poplítea no compartimento anterior da perna",
+          "Item": "A. tibial anterior",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-58f4ddadc935.png",
+              "indicação": "Em vermelho: A. tibial anterior (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-arterias-do-membro-inferior-5",
+          "Descricao": "Continuação da tibial anterior no dorso do pé",
+          "Item": "A. dorsal do pé",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-6d2b88e7c636.png",
+              "indicação": "Em vermelho: A. dorsal do pé (vista superior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-arterias-do-membro-inferior-6",
+          "Descricao": "Ramo da poplítea no compartimento posterior da perna",
+          "Item": "A. tibial posterior",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-7708ac497b8c.png",
+              "indicação": "Em vermelho: A. tibial posterior (vista posterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-arterias-do-membro-inferior-7",
+          "Descricao": "Ramo da tibial posterior junto à fíbula",
+          "Item": "A. fibular",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-c85730786acc.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: vaso não modelado; A. tibial posterior e fíbula (trajeto) em vermelho (vista posterior). Localize: A. fibular.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-arterias-do-membro-inferior-8",
+          "Descricao": "Ramo terminal da tibial posterior na planta",
+          "Item": "A. plantar medial",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-9f123cf282bd.png",
+              "indicação": "Em vermelho: A. plantar medial (vista inferior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-arterias-do-membro-inferior-9",
+          "Descricao": "Ramo terminal da tibial posterior que forma o arco plantar",
+          "Item": "A. plantar lateral",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-4db49051030e.png",
+              "indicação": "Em vermelho: A. plantar lateral (vista inferior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-arterias-do-membro-inferior-10",
+          "Descricao": "Arco arterial profundo da planta do pé",
+          "Item": "Arco plantar",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-cba00ef404a7.png",
+              "indicação": "Em vermelho: Arco plantar (vista inferior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    }
+  ]
+}

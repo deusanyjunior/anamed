@@ -8,24 +8,440 @@
         {
           "Titulo": "Axial",
           "Rota": "axial",
-          "Imagem": [{
-            "url": "imagens/za-anatomia.png",
-            "Copyright": {
-              "licenca": "Z-Anatomy CC-BY-SA 4.0 / BodyParts3D CC BY-SA 2.1 JP",
-              "fonte": "Z-Anatomy / BodyParts3D/Anatomography (DBCLS)"
+          "Imagem": [
+            {
+              "url": "imagens/za-anatomia.png",
+              "Copyright": {
+                "licenca": "Z-Anatomy CC-BY-SA 4.0 / BodyParts3D CC BY-SA 2.1 JP",
+                "fonte": "Z-Anatomy / BodyParts3D/Anatomography (DBCLS)"
+              }
             }
-          }]
+          ]
         },
         {
           "Titulo": "Apendicular Superior",
           "Rota": "apendicular-superior",
-          "Imagem": [{
-            "url": "imagens/za-cingulo.png",
-            "Copyright": {
-              "licenca": "CC-BY-SA 4.0 / CC BY-SA 2.1 JP",
-              "fonte": "Z-Anatomy / BodyParts3D/Anatomography (DBCLS)"
+          "Imagem": [
+            {
+              "url": "imagens/za-cingulo.png",
+              "Copyright": {
+                "licenca": "CC-BY-SA 4.0 / CC BY-SA 2.1 JP",
+                "fonte": "Z-Anatomy / BodyParts3D/Anatomography (DBCLS)"
+              }
             }
-          }]
+          ]
+        },
+        {
+          "Titulo": "Apendicular Inferior",
+          "Rota": "apendicular-inferior",
+          "Imagem": [
+            {
+              "url": "imagens/bp3d-9a9dcc900f21.png",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Tema": "Artrologia",
+      "Rota": "artrologia",
+      "Estudos": [
+        {
+          "Titulo": "Articulações do esqueleto axial",
+          "Rota": "esqueleto-axial",
+          "Imagem": [
+            {
+              "url": "imagens/bp3d-2f61c41fb1f8.png",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ]
+        },
+        {
+          "Titulo": "Articulações do membro superior",
+          "Rota": "membro-superior",
+          "Imagem": [
+            {
+              "url": "imagens/bp3d-b59c04dacca8.png",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ]
+        },
+        {
+          "Titulo": "Articulações do membro inferior",
+          "Rota": "membro-inferior",
+          "Imagem": [
+            {
+              "url": "imagens/bp3d-8109c1c8605b.png",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Tema": "Miologia",
+      "Rota": "miologia",
+      "Estudos": [
+        {
+          "Titulo": "Músculos do membro superior",
+          "Rota": "membro-superior",
+          "Imagem": [
+            {
+              "url": "imagens/bp3d-c1ee889e8643.png",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ]
+        },
+        {
+          "Titulo": "Músculos do membro inferior",
+          "Rota": "membro-inferior",
+          "Imagem": [
+            {
+              "url": "imagens/bp3d-ab20228889e2.png",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ]
+        },
+        {
+          "Titulo": "Músculos da cabeça e do pescoço",
+          "Rota": "cabeca-pescoco",
+          "Imagem": [
+            {
+              "url": "imagens/bp3d-a0fb0fd534bd.png",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ]
+        },
+        {
+          "Titulo": "Músculos do tronco",
+          "Rota": "tronco",
+          "Imagem": [
+            {
+              "url": "imagens/bp3d-20016d435c01.png",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Tema": "Sistema Circulatório",
+      "Rota": "circulatorio",
+      "Estudos": [
+        {
+          "Titulo": "Coração",
+          "Rota": "coracao",
+          "Imagem": [
+            {
+              "url": "imagens/bp3d-fe6705b69caa.png",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ]
+        },
+        {
+          "Titulo": "Principais artérias",
+          "Rota": "arterias",
+          "Imagem": [
+            {
+              "url": "imagens/bp3d-8578b3c3a73d.png",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ]
+        },
+        {
+          "Titulo": "Principais veias",
+          "Rota": "veias",
+          "Imagem": [
+            {
+              "url": "imagens/bp3d-991fa9e6f607.png",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Tema": "Sistema Respiratório",
+      "Rota": "respiratorio",
+      "Estudos": [
+        {
+          "Titulo": "Nariz, seios paranasais, faringe e laringe",
+          "Rota": "vias-aereas-superiores",
+          "Imagem": [
+            {
+              "url": "imagens/bp3d-8cbace67d7d9.png",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ]
+        },
+        {
+          "Titulo": "Traqueia, brônquios, pulmões e pleura",
+          "Rota": "pulmoes",
+          "Imagem": [
+            {
+              "url": "imagens/bp3d-4d6626312bd5.png",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Tema": "Sistema Urinário",
+      "Rota": "urinario",
+      "Estudos": [
+        {
+          "Titulo": "Sistema urinário",
+          "Rota": "sistema-urinario",
+          "Imagem": [
+            {
+              "url": "imagens/bp3d-b6c8e853afc7.png",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Tema": "Sistema Genital",
+      "Rota": "genital",
+      "Estudos": [
+        {
+          "Titulo": "Sistema genital feminino",
+          "Rota": "feminino",
+          "Imagem": [
+            {
+              "url": "imagens/bp3d-67ffc43be0fa.png",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ]
+        },
+        {
+          "Titulo": "Sistema genital masculino",
+          "Rota": "masculino",
+          "Imagem": [
+            {
+              "url": "imagens/bp3d-d0b077c860b5.png",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Tema": "Sistema Digestório",
+      "Rota": "digestorio",
+      "Estudos": [
+        {
+          "Titulo": "Boca, faringe e esôfago",
+          "Rota": "boca-faringe-esofago",
+          "Imagem": [
+            {
+              "url": "imagens/bp3d-4e3a3c4a61c7.png",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ]
+        },
+        {
+          "Titulo": "Estômago, intestinos, fígado, pâncreas e peritônio",
+          "Rota": "abdome",
+          "Imagem": [
+            {
+              "url": "imagens/bp3d-ff412587551c.png",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Tema": "Neuroanatomia",
+      "Rota": "neuroanatomia",
+      "Estudos": [
+        {
+          "Titulo": "Introdução à Neuroanatomia",
+          "Rota": "introducao",
+          "Imagem": [
+            {
+              "url": "imagens/bp3d-07efa72be3db.png",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ]
+        },
+        {
+          "Titulo": "Telencéfalo e diencéfalo",
+          "Rota": "telencefalo-diencefalo",
+          "Imagem": [
+            {
+              "url": "imagens/bp3d-38ccf09a9ce8.png",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ]
+        },
+        {
+          "Titulo": "Tronco encefálico e cerebelo",
+          "Rota": "tronco-cerebelo",
+          "Imagem": [
+            {
+              "url": "imagens/bp3d-a1f550a55ae9.png",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ]
+        },
+        {
+          "Titulo": "Medula espinal e meninges",
+          "Rota": "medula-meninges",
+          "Imagem": [
+            {
+              "url": "imagens/bp3d-bb20e717f69c.png",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ]
+        },
+        {
+          "Titulo": "Vascularização do SNC",
+          "Rota": "vascularizacao",
+          "Imagem": [
+            {
+              "url": "imagens/bp3d-abd3f3ab213a.png",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ]
+        },
+        {
+          "Titulo": "Plexos nervosos",
+          "Rota": "plexos",
+          "Imagem": [
+            {
+              "url": "imagens/bp3d-c107f2479a65.png",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ]
+        },
+        {
+          "Titulo": "Sistema vestibulococlear",
+          "Rota": "vestibulococlear",
+          "Imagem": [
+            {
+              "url": "imagens/bp3d-9b641b2253ac.png",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ]
+        },
+        {
+          "Titulo": "Sistema visual – olho e anexos",
+          "Rota": "visual",
+          "Imagem": [
+            {
+              "url": "imagens/bp3d-79738d6af672.png",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ]
         }
       ]
     }

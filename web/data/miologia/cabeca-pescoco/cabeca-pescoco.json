@@ -1,0 +1,716 @@
+{
+  "schema": "bp3d_roteiro_v1",
+  "grupos": [
+    {
+      "ID": "musculos-da-face-mimica",
+      "Grupo": "Músculos da face (mímica)",
+      "itens": [
+        {
+          "id": "rot-musculos-da-face-mimica-1",
+          "Descricao": "Músculo do couro cabeludo com ventres frontal e occipital",
+          "Item": "M. occipitofrontal",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-a0fb0fd534bd.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os músculos da mímica não são modelados no BodyParts3D; Em vermelho: Frontal e occipital (sobre os quais estão os ventres) (vista lateral direita).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-musculos-da-face-mimica-2",
+          "Descricao": "Ventre anterior, sobre o frontal",
+          "Item": "Ventre frontal do M. occipitofrontal",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-ee387438240e.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os músculos da mímica não são modelados no BodyParts3D; Em vermelho: Frontal (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-musculos-da-face-mimica-3",
+          "Descricao": "Ventre posterior, sobre o occipital",
+          "Item": "Ventre occipital do M. occipitofrontal",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-d1223f25fdcd.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os músculos da mímica não são modelados no BodyParts3D; Em vermelho: Occipital (vista posterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-musculos-da-face-mimica-4",
+          "Descricao": "Sobre a raiz do nariz",
+          "Item": "M. prócero",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-b468d923f58a.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os músculos da mímica não são modelados no BodyParts3D; Em vermelho: Ossos nasais (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-musculos-da-face-mimica-5",
+          "Descricao": "Esfíncter ao redor da órbita",
+          "Item": "M. orbicular do olho",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-766d213608b1.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os músculos da mímica não são modelados no BodyParts3D; Em vermelho: Margem da órbita (frontal, zigomático e maxila) (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-musculos-da-face-mimica-6",
+          "Descricao": "Esfíncter ao redor da rima da boca",
+          "Item": "M. orbicular da boca",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-f8a7ab83ac39.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os músculos da mímica não são modelados no BodyParts3D; Em vermelho: Maxilas e mandíbula (região da boca) (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-musculos-da-face-mimica-7",
+          "Descricao": "Da mandíbula ao ângulo da boca",
+          "Item": "M. abaixador do ângulo da boca",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-37bc026a2d8a.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os músculos da mímica não são modelados no BodyParts3D; Em vermelho: Mandíbula (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-musculos-da-face-mimica-8",
+          "Descricao": "Da mandíbula ao lábio inferior",
+          "Item": "M. abaixador do lábio inferior",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-37bc026a2d8a.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os músculos da mímica não são modelados no BodyParts3D; Em vermelho: Mandíbula (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-musculos-da-face-mimica-9",
+          "Descricao": "Do zigomático ao ângulo da boca",
+          "Item": "M. zigomático maior",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-8dc8a0dca479.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os músculos da mímica não são modelados no BodyParts3D; Em vermelho: Zigomático direito (vista anterolateral direita).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-musculos-da-face-mimica-10",
+          "Descricao": "Do zigomático ao lábio superior",
+          "Item": "M. zigomático menor",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-8dc8a0dca479.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os músculos da mímica não são modelados no BodyParts3D; Em vermelho: Zigomático direito (vista anterolateral direita).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-musculos-da-face-mimica-11",
+          "Descricao": "Da maxila (fossa canina) ao ângulo da boca",
+          "Item": "M. levantador do ângulo da boca",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-ef0b69cb0703.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os músculos da mímica não são modelados no BodyParts3D; Em vermelho: Maxila direita (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-musculos-da-face-mimica-12",
+          "Descricao": "Da margem infraorbital ao lábio superior",
+          "Item": "M. levantador do lábio superior",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-ef0b69cb0703.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os músculos da mímica não são modelados no BodyParts3D; Em vermelho: Maxila direita (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-musculos-da-face-mimica-13",
+          "Descricao": "Do processo frontal da maxila ao lábio e à asa do nariz",
+          "Item": "M. levantador do lábio superior e da asa do nariz",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-ef0b69cb0703.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os músculos da mímica não são modelados no BodyParts3D; Em vermelho: Maxila direita (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-musculos-da-face-mimica-14",
+          "Descricao": "Músculo da bochecha, entre maxila e mandíbula",
+          "Item": "M. bucinador",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-a9cde4e19894.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os músculos da mímica não são modelados no BodyParts3D; Em vermelho: Maxila direita e mandíbula (vista lateral direita).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "musculos-da-mastigacao",
+      "Grupo": "Músculos da mastigação",
+      "itens": [
+        {
+          "id": "rot-musculos-da-mastigacao-1",
+          "Descricao": "Do arco zigomático ao ângulo e ramo da mandíbula",
+          "Item": "M. masseter",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-9dfab2e24f15.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os músculos da mastigação não são modelados no BodyParts3D; Em vermelho: Arco zigomático e mandíbula (origem e inserção) (vista lateral direita).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-musculos-da-mastigacao-2",
+          "Descricao": "Da fossa temporal ao processo coronoide da mandíbula",
+          "Item": "M. temporal",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-72c3183b0ac4.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os músculos da mastigação não são modelados no BodyParts3D; Em vermelho: Fossa temporal e mandíbula (origem e inserção) (vista lateral direita).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-musculos-da-mastigacao-3",
+          "Descricao": "Da lâmina lateral do processo pterigoide ao côndilo da mandíbula",
+          "Item": "M. pterigóideo lateral",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-a2e226f610d0.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os músculos da mastigação não são modelados no BodyParts3D; Em vermelho: Esfenoide e mandíbula (origem e inserção) (vista inferior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-musculos-da-mastigacao-4",
+          "Descricao": "Da fossa pterigoidea à face medial do ângulo da mandíbula",
+          "Item": "M. pterigóideo medial",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-a2e226f610d0.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os músculos da mastigação não são modelados no BodyParts3D; Em vermelho: Esfenoide e mandíbula (origem e inserção) (vista inferior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "musculos-do-pescoco",
+      "Grupo": "Músculos do pescoço",
+      "itens": [
+        {
+          "id": "rot-musculos-do-pescoco-1",
+          "Descricao": "Músculo cutâneo do pescoço",
+          "Item": "M. platisma",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-48cf361e0d28.png",
+              "indicação": "Em vermelho: M. platisma (vista anterolateral direita).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-musculos-do-pescoco-2",
+          "Descricao": "Do esterno e da clavícula ao processo mastoide",
+          "Item": "M. esternocleidomastóideo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-cbd2e7a32f2b.png",
+              "indicação": "Em vermelho: M. esternocleidomastóideo (vista anterolateral direita).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-dce193977e39.gif",
+              "indicação": "Em vermelho: M. esternocleidomastóideo (animação giratória).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-musculos-do-pescoco-3",
+          "Descricao": "Das vértebras cervicais à primeira costela",
+          "Item": "M. escaleno anterior",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-3749fad283d4.png",
+              "indicação": "Em vermelho: M. escaleno anterior (vista anterolateral direita).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-musculos-do-pescoco-4",
+          "Descricao": "Das vértebras cervicais à primeira costela",
+          "Item": "M. escaleno médio",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-b431b35bb1b5.png",
+              "indicação": "Em vermelho: M. escaleno médio (vista anterolateral direita).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-musculos-do-pescoco-5",
+          "Descricao": "Das vértebras cervicais à segunda costela",
+          "Item": "M. escaleno posterior",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-53848be3e955.png",
+              "indicação": "Em vermelho: M. escaleno posterior (vista posterolateral direita).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "musculos-suboccipitais",
+      "Grupo": "Músculos suboccipitais",
+      "itens": [
+        {
+          "id": "rot-musculos-suboccipitais-1",
+          "Descricao": "Do processo espinhoso do áxis ao occipital",
+          "Item": "M. reto posterior maior da cabeça",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-dc07c8eda08e.png",
+              "indicação": "Em vermelho: M. reto posterior maior da cabeça (vista posterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-musculos-suboccipitais-2",
+          "Descricao": "Do tubérculo posterior do atlas ao occipital",
+          "Item": "M. reto posterior menor da cabeça",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-81c740583334.png",
+              "indicação": "Em vermelho: M. reto posterior menor da cabeça (vista posterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-musculos-suboccipitais-3",
+          "Descricao": "Do processo transverso do atlas ao occipital",
+          "Item": "M. oblíquo superior da cabeça",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-8d5807a94766.png",
+              "indicação": "Em vermelho: M. oblíquo superior da cabeça (vista posterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-musculos-suboccipitais-4",
+          "Descricao": "Do processo espinhoso do áxis ao processo transverso do atlas",
+          "Item": "M. oblíquo inferior da cabeça",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-978100c07f97.png",
+              "indicação": "Em vermelho: M. oblíquo inferior da cabeça (vista posterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "musculos-supra-hioideos",
+      "Grupo": "Músculos supra-hióideos",
+      "itens": [
+        {
+          "id": "rot-musculos-supra-hioideos-1",
+          "Descricao": "Músculo com ventres anterior e posterior unidos por tendão intermédio",
+          "Item": "M. digástrico",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-6daf701f2912.png",
+              "indicação": "Em vermelho: M. digástrico (vista anterolateral direita).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-musculos-supra-hioideos-2",
+          "Descricao": "Ventre que vai do tendão intermédio à mandíbula",
+          "Item": "Ventre anterior do M. digástrico",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-6daf701f2912.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o digástrico é um modelo único (ventres não separados); M. digástrico direito em vermelho (vista anterolateral direita). Localize: ventre anterior do M. digástrico.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-musculos-supra-hioideos-3",
+          "Descricao": "Ventre que vai do processo mastoide ao tendão intermédio",
+          "Item": "Ventre posterior do M. digástrico",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-6fbac2886b12.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o digástrico é um modelo único (ventres não separados); M. digástrico direito em vermelho (vista lateral direita). Localize: ventre posterior do M. digástrico.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-musculos-supra-hioideos-4",
+          "Descricao": "Do processo estiloide ao hioide",
+          "Item": "M. estilo-hióideo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-d7a18928cafe.png",
+              "indicação": "Em vermelho: M. estilo-hióideo (vista lateral direita).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-musculos-supra-hioideos-5",
+          "Descricao": "Forma o assoalho da boca, profundo ao digástrico",
+          "Item": "M. milo-hióideo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-5f9508eb3341.png",
+              "indicação": "Em vermelho: M. milo-hióideo (vista anteroinferior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-musculos-supra-hioideos-6",
+          "Descricao": "Da face interna do centro da mandíbula ao hioide",
+          "Item": "M. gênio-hióideo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-b541b4d9ca13.png",
+              "indicação": "Em vermelho: M. gênio-hióideo (vista anteroinferior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "musculos-infra-hioideos",
+      "Grupo": "Músculos infra-hióideos",
+      "itens": [
+        {
+          "id": "rot-musculos-infra-hioideos-1",
+          "Descricao": "Do manúbrio ao hioide",
+          "Item": "M. esterno-hióideo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-33a4e7447a79.png",
+              "indicação": "Em vermelho: M. esterno-hióideo (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-musculos-infra-hioideos-2",
+          "Descricao": "Da escápula ao hioide, com dois ventres",
+          "Item": "M. omo-hióideo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-438045cc019e.png",
+              "indicação": "Em vermelho: M. omo-hióideo (vista anterolateral direita).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-musculos-infra-hioideos-3",
+          "Descricao": "Do manúbrio à cartilagem tireóidea",
+          "Item": "M. esternotireóideo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-075278391d84.png",
+              "indicação": "Em vermelho: M. esternotireóideo (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-musculos-infra-hioideos-4",
+          "Descricao": "Da cartilagem tireóidea ao hioide",
+          "Item": "M. tíreo-hióideo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-00870a158931.png",
+              "indicação": "Em vermelho: M. tíreo-hióideo (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    }
+  ]
+}

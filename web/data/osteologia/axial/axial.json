@@ -3236,7 +3236,2774 @@
       ],
       "id": "item-18",
       "Audios": []
+    },
+    {
+      "Grupo": "Calvária",
+      "id": "rot-calvaria-1",
+      "Descricao": "Camada compacta externa dos ossos da calvária",
+      "Item": "Lâmina externa",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-80cc1c266753.png",
+          "indicação": "Ossos da calvária (frontal, parietais e occipital) em vermelho (vista anterossuperior). Localize: lâmina externa.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Calvária",
+      "id": "rot-calvaria-2",
+      "Descricao": "Osso esponjoso entre as lâminas externa e interna da calvária",
+      "Item": "Díploe",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-80cc1c266753.png",
+          "indicação": "Ossos da calvária (frontal, parietais e occipital) em vermelho (vista anterossuperior). Localize: díploe.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Calvária",
+      "id": "rot-calvaria-3",
+      "Descricao": "Camada compacta interna dos ossos da calvária, voltada à cavidade do crânio",
+      "Item": "Lâmina interna",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-80cc1c266753.png",
+          "indicação": "Ossos da calvária (frontal, parietais e occipital) em vermelho (vista anterossuperior). Localize: lâmina interna.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Cavidade do crânio",
+      "id": "rot-cavidade-do-cranio-1",
+      "Descricao": "Andar anterior da base interna, sobre as órbitas",
+      "Item": "Fossa anterior do crânio",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-2f5d0d7418a0.png",
+          "indicação": "Frontal e etmoide em vermelho (vista superior). Localize: fossa anterior do crânio.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Cavidade do crânio",
+      "id": "rot-cavidade-do-cranio-2",
+      "Descricao": "Andar médio da base interna, que aloja os lobos temporais",
+      "Item": "Fossa média do crânio",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-ea623b70c531.png",
+          "indicação": "Esfenoide e temporais em vermelho (vista superior). Localize: fossa média do crânio.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Cavidade do crânio",
+      "id": "rot-cavidade-do-cranio-3",
+      "Descricao": "Andar posterior da base interna, que aloja o cerebelo",
+      "Item": "Fossa posterior do crânio",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-dea56f5926ea.png",
+          "indicação": "Occipital e temporais em vermelho (vista superior). Localize: fossa posterior do crânio.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Base interna — fossa anterior",
+      "id": "rot-base-interna-fossa-anterior-1",
+      "Descricao": "Acidente da fossa anterior do crânio",
+      "Item": "Crista etmoidal",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-52158514a85c.png",
+          "indicação": "Etmoide em vermelho (vista superior). Localize: crista etmoidal.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Base interna — fossa anterior",
+      "id": "rot-base-interna-fossa-anterior-2",
+      "Descricao": "Lâmina perfurada do etmoide por onde passam os filetes do nervo olfatório",
+      "Item": "Lâmina cribriforme",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-52158514a85c.png",
+          "indicação": "Etmoide em vermelho (vista superior). Localize: lâmina cribriforme.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Base interna — fossa anterior",
+      "id": "rot-base-interna-fossa-anterior-3",
+      "Descricao": "Parte do frontal que forma o teto da órbita e o assoalho da fossa anterior",
+      "Item": "Parte orbital do frontal",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-c023c1623d2c.png",
+          "indicação": "Frontal em vermelho (vista superior). Localize: parte orbital do frontal.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Base interna — fossa média",
+      "id": "rot-base-interna-fossa-media-1",
+      "Descricao": "Depressão do corpo do esfenoide",
+      "Item": "Sela turca",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-cce8e8f89657.png",
+          "indicação": "Esfenoide em vermelho (vista superior). Localize: sela turca.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Base interna — fossa média",
+      "id": "rot-base-interna-fossa-media-2",
+      "Descricao": "Depressão da sela turca que aloja a hipófise",
+      "Item": "Fossa hipofisial",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-cce8e8f89657.png",
+          "indicação": "Esfenoide em vermelho (vista superior). Localize: fossa hipofisial.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Base interna — fossa média",
+      "id": "rot-base-interna-fossa-media-3",
+      "Descricao": "Canal da asa menor do esfenoide para o nervo óptico",
+      "Item": "Canal óptico",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-cce8e8f89657.png",
+          "indicação": "Esfenoide em vermelho (vista superior). Localize: canal óptico.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Base interna — fossa média",
+      "id": "rot-base-interna-fossa-media-4",
+      "Descricao": "Fenda entre as asas maior e menor do esfenoide",
+      "Item": "Fissura orbital superior",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-cce8e8f89657.png",
+          "indicação": "Esfenoide em vermelho (vista superior). Localize: fissura orbital superior.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Base interna — fossa média",
+      "id": "rot-base-interna-fossa-media-5",
+      "Descricao": "Forame da asa maior do esfenoide",
+      "Item": "Forame redondo",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-cce8e8f89657.png",
+          "indicação": "Esfenoide em vermelho (vista superior). Localize: forame redondo.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Base interna — fossa média",
+      "id": "rot-base-interna-fossa-media-6",
+      "Descricao": "Forame da asa maior do esfenoide",
+      "Item": "Forame oval",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-cce8e8f89657.png",
+          "indicação": "Esfenoide em vermelho (vista superior). Localize: forame oval.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Base interna — fossa média",
+      "id": "rot-base-interna-fossa-media-7",
+      "Descricao": "Forame da asa maior do esfenoide",
+      "Item": "Forame espinhoso",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-cce8e8f89657.png",
+          "indicação": "Esfenoide em vermelho (vista superior). Localize: forame espinhoso.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Base interna — fossa média",
+      "id": "rot-base-interna-fossa-media-8",
+      "Descricao": "Abertura do canal carótico no ápice da parte petrosa",
+      "Item": "Abertura interna do canal carótico",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-4151fed98c3f.png",
+          "indicação": "Temporal direito em vermelho (vista superior). Localize: abertura interna do canal carótico.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Base interna — fossa média",
+      "id": "rot-base-interna-fossa-media-9",
+      "Descricao": "Limite entre as fossas média e posterior do crânio",
+      "Item": "Parte petrosa do temporal",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-4151fed98c3f.png",
+          "indicação": "Temporal direito em vermelho (vista superior). Localize: parte petrosa do temporal.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Base interna — fossa posterior",
+      "id": "rot-base-interna-fossa-posterior-1",
+      "Descricao": "Abertura na face posterior da parte petrosa do temporal",
+      "Item": "Meato acústico interno",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-4151fed98c3f.png",
+          "indicação": "Temporal direito em vermelho (vista superior). Localize: meato acústico interno.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Base interna — fossa posterior",
+      "id": "rot-base-interna-fossa-posterior-2",
+      "Descricao": "Forame entre o temporal e o occipital",
+      "Item": "Forame jugular",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-8ea9d941b336.png",
+          "indicação": "Occipital e temporal direito em vermelho (vista superior). Localize: forame jugular.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Base interna — fossa posterior",
+      "id": "rot-base-interna-fossa-posterior-3",
+      "Descricao": "Parte do occipital anterior ao forame magno (clivo)",
+      "Item": "Parte basilar do occipital",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-8959e23d97e7.png",
+          "indicação": "Occipital em vermelho (vista superior). Localize: parte basilar do occipital.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Base interna — fossa posterior",
+      "id": "rot-base-interna-fossa-posterior-4",
+      "Descricao": "Grande abertura do occipital que comunica a cavidade do crânio com o canal vertebral",
+      "Item": "Forame magno",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-8959e23d97e7.png",
+          "indicação": "Occipital em vermelho (vista superior). Localize: forame magno.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Base interna — fossa posterior",
+      "id": "rot-base-interna-fossa-posterior-5",
+      "Descricao": "Canal do occipital acima do côndilo occipital",
+      "Item": "Canal do nervo hipoglosso",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-8959e23d97e7.png",
+          "indicação": "Occipital em vermelho (vista superior). Localize: canal do nervo hipoglosso.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Base interna — fossa posterior",
+      "id": "rot-base-interna-fossa-posterior-6",
+      "Descricao": "Depressão do occipital que aloja o hemisfério cerebelar",
+      "Item": "Fossa cerebelar",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-8959e23d97e7.png",
+          "indicação": "Occipital em vermelho (vista superior). Localize: fossa cerebelar.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Base interna — fossa posterior",
+      "id": "rot-base-interna-fossa-posterior-7",
+      "Descricao": "Saliência mediana da face interna do occipital",
+      "Item": "Protuberância occipital interna",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-8959e23d97e7.png",
+          "indicação": "Occipital em vermelho (vista superior). Localize: protuberância occipital interna.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Base externa do crânio",
+      "id": "rot-base-externa-do-cranio-1",
+      "Descricao": "Saliência mediana da face externa do occipital",
+      "Item": "Protuberância occipital externa",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-754f4e9755f8.png",
+          "indicação": "Occipital em vermelho (vista posterior). Localize: protuberância occipital externa.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Base externa do crânio",
+      "id": "rot-base-externa-do-cranio-2",
+      "Descricao": "Grande abertura do occipital vista pela base externa",
+      "Item": "Forame magno",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-f59ce296239d.png",
+          "indicação": "Occipital em vermelho (vista inferior). Localize: forame magno.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Base externa do crânio",
+      "id": "rot-base-externa-do-cranio-3",
+      "Descricao": "Parte do occipital anterior ao forame magno",
+      "Item": "Parte basilar do occipital",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-f59ce296239d.png",
+          "indicação": "Occipital em vermelho (vista inferior). Localize: parte basilar do occipital.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Base externa do crânio",
+      "id": "rot-base-externa-do-cranio-4",
+      "Descricao": "Saliência articular do occipital para o atlas",
+      "Item": "Côndilo occipital",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-f59ce296239d.png",
+          "indicação": "Occipital em vermelho (vista inferior). Localize: côndilo occipital.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Base externa do crânio",
+      "id": "rot-base-externa-do-cranio-5",
+      "Descricao": "Canal na base do côndilo occipital",
+      "Item": "Canal do nervo hipoglosso",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-f59ce296239d.png",
+          "indicação": "Occipital em vermelho (vista inferior). Localize: canal do nervo hipoglosso.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Base externa do crânio",
+      "id": "rot-base-externa-do-cranio-6",
+      "Descricao": "Forame entre o temporal e o occipital",
+      "Item": "Forame jugular",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-bc441398be2b.png",
+          "indicação": "Occipital e temporal direito em vermelho (vista inferior). Localize: forame jugular.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Base externa do crânio",
+      "id": "rot-base-externa-do-cranio-7",
+      "Descricao": "Processo que desce da junção do corpo com a asa maior do esfenoide",
+      "Item": "Processo pterigoide",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-b40aa9203117.png",
+          "indicação": "Esfenoide em vermelho (vista inferior). Localize: processo pterigoide.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Base externa do crânio",
+      "id": "rot-base-externa-do-cranio-8",
+      "Descricao": "Lâmina lateral do processo pterigoide",
+      "Item": "Lâmina lateral do processo pterigoide",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-b40aa9203117.png",
+          "indicação": "Esfenoide em vermelho (vista inferior). Localize: lâmina lateral do processo pterigoide.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Base externa do crânio",
+      "id": "rot-base-externa-do-cranio-9",
+      "Descricao": "Fossa entre as lâminas medial e lateral do processo pterigoide",
+      "Item": "Fossa pterigoidea",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-b40aa9203117.png",
+          "indicação": "Esfenoide em vermelho (vista inferior). Localize: fossa pterigoidea.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Base externa do crânio",
+      "id": "rot-base-externa-do-cranio-10",
+      "Descricao": "Lâmina medial do processo pterigoide",
+      "Item": "Lâmina medial do processo pterigoide",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-b40aa9203117.png",
+          "indicação": "Esfenoide em vermelho (vista inferior). Localize: lâmina medial do processo pterigoide.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Base externa do crânio",
+      "id": "rot-base-externa-do-cranio-11",
+      "Descricao": "Forame da asa maior do esfenoide visto pela base externa",
+      "Item": "Forame oval",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-b40aa9203117.png",
+          "indicação": "Esfenoide em vermelho (vista inferior). Localize: forame oval.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Base externa do crânio",
+      "id": "rot-base-externa-do-cranio-12",
+      "Descricao": "Forame da asa maior do esfenoide visto pela base externa",
+      "Item": "Forame espinhoso",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-b40aa9203117.png",
+          "indicação": "Esfenoide em vermelho (vista inferior). Localize: forame espinhoso.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Base externa do crânio",
+      "id": "rot-base-externa-do-cranio-13",
+      "Descricao": "Abertura do canal carótico na face inferior da parte petrosa",
+      "Item": "Abertura externa do canal carótico",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-54c2d5b66512.png",
+          "indicação": "Temporal direito em vermelho (vista inferior). Localize: abertura externa do canal carótico.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Base externa do crânio",
+      "id": "rot-base-externa-do-cranio-14",
+      "Descricao": "Depressão do temporal que se articula com o côndilo da mandíbula",
+      "Item": "Fossa mandibular",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-54c2d5b66512.png",
+          "indicação": "Temporal direito em vermelho (vista inferior). Localize: fossa mandibular.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Base externa do crânio",
+      "id": "rot-base-externa-do-cranio-15",
+      "Descricao": "Processo delgado do temporal",
+      "Item": "Processo estiloide",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-54c2d5b66512.png",
+          "indicação": "Temporal direito em vermelho (vista inferior). Localize: processo estiloide.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Base externa do crânio",
+      "id": "rot-base-externa-do-cranio-16",
+      "Descricao": "Forame do temporal entre os processos estiloide e mastoide",
+      "Item": "Forame estilomastoideo",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-54c2d5b66512.png",
+          "indicação": "Temporal direito em vermelho (vista inferior). Localize: forame estilomastoideo.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Base externa do crânio",
+      "id": "rot-base-externa-do-cranio-17",
+      "Descricao": "Saliência da parte petrosa posterior ao meato acústico externo",
+      "Item": "Processo mastoide",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-54c2d5b66512.png",
+          "indicação": "Temporal direito em vermelho (vista inferior). Localize: processo mastoide.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Vista lateral do crânio",
+      "id": "rot-vista-lateral-do-cranio-1",
+      "Descricao": "Abertura do temporal que conduz à orelha média",
+      "Item": "Meato acústico externo",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-d9ab77e2fc19.png",
+          "indicação": "Temporal direito em vermelho (vista lateral direita). Localize: meato acústico externo.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Vista lateral do crânio",
+      "id": "rot-vista-lateral-do-cranio-2",
+      "Descricao": "Arco formado pelo processo zigomático do temporal e pelo processo temporal do zigomático",
+      "Item": "Arco zigomático",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-f02aa6256aba.png",
+          "indicação": "Temporal e zigomático direitos em vermelho (vista lateral direita). Localize: arco zigomático.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Vista lateral do crânio",
+      "id": "rot-vista-lateral-do-cranio-3",
+      "Descricao": "Depressão lateral do crânio acima do arco zigomático",
+      "Item": "Fossa temporal",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-7e688f898619.png",
+          "indicação": "Ossos da fossa temporal (temporal, parietal, frontal e esfenoide) em vermelho (vista lateral direita). Localize: fossa temporal.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Órbita",
+      "id": "rot-orbita-1",
+      "Descricao": "Margem superior da abertura da órbita",
+      "Item": "Margem supra-orbital",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-ee387438240e.png",
+          "indicação": "Frontal em vermelho (vista anterior). Localize: margem supra-orbital.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Órbita",
+      "id": "rot-orbita-2",
+      "Descricao": "Margem inferior da abertura da órbita",
+      "Item": "Margem infraorbital",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-8830afad6f2d.png",
+          "indicação": "Maxila e zigomático direitos em vermelho (vista anterior). Localize: margem infraorbital.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Órbita",
+      "id": "rot-orbita-3",
+      "Descricao": "Paredes ósseas da cavidade orbital",
+      "Item": "Paredes da órbita: superior, inferior, lateral e medial",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-ee2574a382cd.png",
+          "indicação": "Ossos das paredes da órbita (frontal, maxila, zigomático, etmoide, lacrimal e esfenoide) em vermelho (vista anterior). Localize: paredes da órbita: superior, inferior, lateral e medial.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Órbita",
+      "id": "rot-orbita-4",
+      "Descricao": "Canal ósseo entre o lacrimal e a maxila que drena a lágrima para o meato nasal inferior",
+      "Item": "Ducto lacrimonasal",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-7da242cb5583.png",
+          "indicação": "Lacrimal e maxila direitos em vermelho (vista anterior). Localize: ducto lacrimonasal.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Órbita",
+      "id": "rot-orbita-5",
+      "Descricao": "Abertura do canal óptico no ápice da órbita",
+      "Item": "Canal óptico",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-884503354264.png",
+          "indicação": "Esfenoide em vermelho (vista anterior). Localize: canal óptico.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Órbita",
+      "id": "rot-orbita-6",
+      "Descricao": "Fenda entre as asas do esfenoide no fundo da órbita",
+      "Item": "Fissura orbital superior",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-884503354264.png",
+          "indicação": "Esfenoide em vermelho (vista anterior). Localize: fissura orbital superior.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Órbita",
+      "id": "rot-orbita-7",
+      "Descricao": "Fenda entre a asa maior do esfenoide e a maxila",
+      "Item": "Fissura orbital inferior",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-4807bfece67f.png",
+          "indicação": "Esfenoide e maxila direita em vermelho (vista anterior). Localize: fissura orbital inferior.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Nariz e palato ósseos",
+      "id": "rot-nariz-e-palato-osseos-1",
+      "Descricao": "Contorno ósseo do nariz",
+      "Item": "Abertura piriforme",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-a64632f75abb.png",
+          "indicação": "Nasais e maxilas em vermelho (vista anterior). Localize: abertura piriforme.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Nariz e palato ósseos",
+      "id": "rot-nariz-e-palato-osseos-2",
+      "Descricao": "Septo formado pela lâmina perpendicular do etmoide e pelo vômer",
+      "Item": "Parte óssea do septo nasal",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-7bd167b084a4.png",
+          "indicação": "Etmoide e vômer em vermelho (vista anterior). Localize: parte óssea do septo nasal.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Nariz e palato ósseos",
+      "id": "rot-nariz-e-palato-osseos-3",
+      "Descricao": "Lâmina mediana do etmoide que forma a parte superior do septo nasal",
+      "Item": "Lâmina perpendicular do etmoide",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-e7e24208d7e7.png",
+          "indicação": "Etmoide em vermelho (vista anterior). Localize: lâmina perpendicular do etmoide.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Nariz e palato ósseos",
+      "id": "rot-nariz-e-palato-osseos-4",
+      "Descricao": "Osso ímpar que forma a parte posteroinferior do septo nasal",
+      "Item": "Vômer",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-64ad69f1680a.png",
+          "indicação": "Em vermelho: Vômer (vista anterior).",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Nariz e palato ósseos",
+      "id": "rot-nariz-e-palato-osseos-5",
+      "Descricao": "Lâminas ósseas da parede lateral da cavidade nasal",
+      "Item": "Conchas nasais: superior, média e inferior",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-d5aa87c00ba0.png",
+          "indicação": "Etmoide (conchas superior e média) e conchas nasais inferiores em vermelho (vista anterior). Localize: conchas nasais: superior, média e inferior.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Nariz e palato ósseos",
+      "id": "rot-nariz-e-palato-osseos-6",
+      "Descricao": "Forame da face anterior da maxila abaixo da margem infraorbital",
+      "Item": "Forame infraorbital",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-ef0b69cb0703.png",
+          "indicação": "Maxila direita em vermelho (vista anterior). Localize: forame infraorbital.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Nariz e palato ósseos",
+      "id": "rot-nariz-e-palato-osseos-7",
+      "Descricao": "Parte da maxila que contém os alvéolos dos dentes superiores",
+      "Item": "Processo alveolar da maxila",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-67319d4ecde7.png",
+          "indicação": "Maxilas em vermelho (vista anterior). Localize: processo alveolar da maxila.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Nariz e palato ósseos",
+      "id": "rot-nariz-e-palato-osseos-8",
+      "Descricao": "Palato ósseo formado pelas maxilas e palatinos",
+      "Item": "Parte óssea do palato duro",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-e9e695db724e.png",
+          "indicação": "Maxilas e palatinos em vermelho (vista inferior). Localize: parte óssea do palato duro.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Nariz e palato ósseos",
+      "id": "rot-nariz-e-palato-osseos-9",
+      "Descricao": "Parte anterior do palato ósseo",
+      "Item": "Processo palatino da maxila",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-6d1b38f0ce02.png",
+          "indicação": "Maxilas em vermelho (vista inferior). Localize: processo palatino da maxila.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Nariz e palato ósseos",
+      "id": "rot-nariz-e-palato-osseos-10",
+      "Descricao": "Parte posterior do palato ósseo",
+      "Item": "Lâmina horizontal do osso palatino",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-dba6e86d8b5a.png",
+          "indicação": "Palatinos em vermelho (vista inferior). Localize: lâmina horizontal do osso palatino.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Mandíbula",
+      "id": "rot-mandibula-1",
+      "Descricao": "Parte horizontal da mandíbula",
+      "Item": "Corpo da mandíbula",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-37bc026a2d8a.png",
+          "indicação": "Mandíbula em vermelho (vista anterior). Localize: corpo da mandíbula.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        },
+        {
+          "url": "imagens/bp3d-30722622ada8.png",
+          "indicação": "Mandíbula em vermelho (vista lateral direita). Localize: corpo da mandíbula.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Mandíbula",
+      "id": "rot-mandibula-2",
+      "Descricao": "Saliência mediana anterior do corpo da mandíbula",
+      "Item": "Protuberância mentual",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-37bc026a2d8a.png",
+          "indicação": "Mandíbula em vermelho (vista anterior). Localize: protuberância mentual.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Mandíbula",
+      "id": "rot-mandibula-3",
+      "Descricao": "Forame da face externa do corpo da mandíbula",
+      "Item": "Forame mentual",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-bbf03224cead.png",
+          "indicação": "Mandíbula em vermelho (vista anterolateral direita). Localize: forame mentual.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Mandíbula",
+      "id": "rot-mandibula-4",
+      "Descricao": "Parte do corpo que contém os alvéolos dos dentes inferiores",
+      "Item": "Parte alveolar da mandíbula",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-37bc026a2d8a.png",
+          "indicação": "Mandíbula em vermelho (vista anterior). Localize: parte alveolar da mandíbula.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Mandíbula",
+      "id": "rot-mandibula-5",
+      "Descricao": "Parte vertical posterior da mandíbula",
+      "Item": "Ramo da mandíbula",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-30722622ada8.png",
+          "indicação": "Mandíbula em vermelho (vista lateral direita). Localize: ramo da mandíbula.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Mandíbula",
+      "id": "rot-mandibula-6",
+      "Descricao": "Encontro da margem inferior do corpo com a margem posterior do ramo",
+      "Item": "Ângulo da mandíbula",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-30722622ada8.png",
+          "indicação": "Mandíbula em vermelho (vista lateral direita). Localize: ângulo da mandíbula.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Mandíbula",
+      "id": "rot-mandibula-7",
+      "Descricao": "Forame da face medial do ramo da mandíbula",
+      "Item": "Forame da mandíbula",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-b3fd774ca615.png",
+          "indicação": "Mandíbula em vermelho (vista posterior). Localize: forame da mandíbula.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Mandíbula",
+      "id": "rot-mandibula-8",
+      "Descricao": "Processo anterior do ramo da mandíbula",
+      "Item": "Processo coronoide da mandíbula",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-30722622ada8.png",
+          "indicação": "Mandíbula em vermelho (vista lateral direita). Localize: processo coronoide da mandíbula.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Mandíbula",
+      "id": "rot-mandibula-9",
+      "Descricao": "Incisura entre os processos coronoide e condilar",
+      "Item": "Incisura da mandíbula",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-30722622ada8.png",
+          "indicação": "Mandíbula em vermelho (vista lateral direita). Localize: incisura da mandíbula.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Mandíbula",
+      "id": "rot-mandibula-10",
+      "Descricao": "Processo posterior do ramo que se articula com o temporal",
+      "Item": "Processo condilar",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-30722622ada8.png",
+          "indicação": "Mandíbula em vermelho (vista lateral direita). Localize: processo condilar.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Seios paranasais",
+      "id": "rot-seios-paranasais-1",
+      "Descricao": "Cavidade pneumática de osso do crânio",
+      "Item": "Seio frontal",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-2d01c18eac7c.png",
+          "indicação": "Em vermelho: Frontal (vista anterior).",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Seios paranasais",
+      "id": "rot-seios-paranasais-2",
+      "Descricao": "Cavidade pneumática de osso do crânio",
+      "Item": "Seio maxilar",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-44a2589c8dc3.png",
+          "indicação": "Em vermelho: Maxilas (vista anterior).",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Seios paranasais",
+      "id": "rot-seios-paranasais-3",
+      "Descricao": "Cavidade pneumática de osso do crânio",
+      "Item": "Seio esfenoidal",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-89fc1b4b150b.png",
+          "indicação": "Em vermelho: Esfenoide (vista lateral direita).",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Seios paranasais",
+      "id": "rot-seios-paranasais-4",
+      "Descricao": "Cavidade pneumática de osso do crânio",
+      "Item": "Células etmoidais",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-e7e24208d7e7.png",
+          "indicação": "Em vermelho: Etmoide (vista anterior).",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Fontículos (crânio de recém-nascido)",
+      "id": "rot-fonticulos-cranio-de-recem-nascido-1",
+      "Descricao": "Entre o frontal e os parietais",
+      "Item": "Fontículo anterior",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-ca720672bb8b.png",
+          "indicação": "Estrutura não modelada no BodyParts3D: o modelo é adulto (fontículos já fechados); Em vermelho: Frontal e parietais (limites) (vista superior).",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Fontículos (crânio de recém-nascido)",
+      "id": "rot-fonticulos-cranio-de-recem-nascido-2",
+      "Descricao": "Entre os parietais e o occipital",
+      "Item": "Fontículo posterior",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-3dba88f6b88b.png",
+          "indicação": "Estrutura não modelada no BodyParts3D: o modelo é adulto (fontículos já fechados); Em vermelho: Parietais e occipital (limites) (vista posterior).",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Fontículos (crânio de recém-nascido)",
+      "id": "rot-fonticulos-cranio-de-recem-nascido-3",
+      "Descricao": "Entre frontal, parietal, esfenoide e temporal",
+      "Item": "Fontículo anterolateral",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-dc797171acae.png",
+          "indicação": "Estrutura não modelada no BodyParts3D: o modelo é adulto (fontículos já fechados); Em vermelho: Frontal, parietal, esfenoide e temporal (limites) (vista lateral direita).",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Fontículos (crânio de recém-nascido)",
+      "id": "rot-fonticulos-cranio-de-recem-nascido-4",
+      "Descricao": "Entre parietal, occipital e temporal",
+      "Item": "Fontículo pósterolateral",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-d1288878acd5.png",
+          "indicação": "Estrutura não modelada no BodyParts3D: o modelo é adulto (fontículos já fechados); Em vermelho: Parietal, occipital e temporal (limites) (vista posterolateral direita).",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Coluna vertebral",
+      "id": "rot-coluna-vertebral-1",
+      "Descricao": "Canal formado pela sobreposição dos forames vertebrais",
+      "Item": "Canal vertebral",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-f9e0766147d9.png",
+          "indicação": "Coluna vertebral em vermelho (vista lateral direita). Localize: canal vertebral.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        },
+        {
+          "url": "imagens/bp3d-32e323380282.png",
+          "indicação": "Coluna vertebral em vermelho (vista superior). Localize: canal vertebral.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Coluna vertebral",
+      "id": "rot-coluna-vertebral-2",
+      "Descricao": "Aberturas laterais entre vértebras adjacentes",
+      "Item": "Forames intervertebrais",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-65714434dff4.png",
+          "indicação": "Vértebras L3 e L4 em vermelho (vista lateral direita). Localize: forames intervertebrais.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Vértebra típica",
+      "id": "rot-vertebra-tipica-1",
+      "Descricao": "Parte anterior e cilíndrica da vértebra",
+      "Item": "Corpo vertebral",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-147ca1bbbc97.png",
+          "indicação": "Vértebra torácica (T6) em vermelho (vista superior). Localize: corpo vertebral.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        },
+        {
+          "url": "imagens/bp3d-6829fef7be04.png",
+          "indicação": "Vértebra torácica (T6) em vermelho (vista lateral direita). Localize: corpo vertebral.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Vértebra típica",
+      "id": "rot-vertebra-tipica-2",
+      "Descricao": "Abertura entre o corpo e o arco vertebral",
+      "Item": "Forame vertebral",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-147ca1bbbc97.png",
+          "indicação": "Vértebra torácica (T6) em vermelho (vista superior). Localize: forame vertebral.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Vértebra típica",
+      "id": "rot-vertebra-tipica-3",
+      "Descricao": "Parte posterior da vértebra formada por pedículos e lâminas",
+      "Item": "Arco vertebral",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-147ca1bbbc97.png",
+          "indicação": "Vértebra torácica (T6) em vermelho (vista superior). Localize: arco vertebral.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Vértebra típica",
+      "id": "rot-vertebra-tipica-4",
+      "Descricao": "Parte do arco que se une ao corpo vertebral",
+      "Item": "Pedículo do arco vertebral",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-147ca1bbbc97.png",
+          "indicação": "Vértebra torácica (T6) em vermelho (vista superior). Localize: pedículo do arco vertebral.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        },
+        {
+          "url": "imagens/bp3d-6829fef7be04.png",
+          "indicação": "Vértebra torácica (T6) em vermelho (vista lateral direita). Localize: pedículo do arco vertebral.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Vértebra típica",
+      "id": "rot-vertebra-tipica-5",
+      "Descricao": "Chanfraduras do pedículo que formam o forame intervertebral",
+      "Item": "Incisura vertebral: superior e inferior",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-6829fef7be04.png",
+          "indicação": "Vértebra torácica (T6) em vermelho (vista lateral direita). Localize: incisura vertebral: superior e inferior.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Vértebra típica",
+      "id": "rot-vertebra-tipica-6",
+      "Descricao": "Parte do arco entre o processo transverso e o processo espinhoso",
+      "Item": "Lâmina do arco vertebral",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-147ca1bbbc97.png",
+          "indicação": "Vértebra torácica (T6) em vermelho (vista superior). Localize: lâmina do arco vertebral.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Vértebra típica",
+      "id": "rot-vertebra-tipica-7",
+      "Descricao": "Processo mediano posterior do arco vertebral",
+      "Item": "Processo espinhoso",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-147ca1bbbc97.png",
+          "indicação": "Vértebra torácica (T6) em vermelho (vista superior). Localize: processo espinhoso.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        },
+        {
+          "url": "imagens/bp3d-6829fef7be04.png",
+          "indicação": "Vértebra torácica (T6) em vermelho (vista lateral direita). Localize: processo espinhoso.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Vértebra típica",
+      "id": "rot-vertebra-tipica-8",
+      "Descricao": "Processo lateral do arco vertebral",
+      "Item": "Processo transverso",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-147ca1bbbc97.png",
+          "indicação": "Vértebra torácica (T6) em vermelho (vista superior). Localize: processo transverso.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Vértebra típica",
+      "id": "rot-vertebra-tipica-9",
+      "Descricao": "Processo que se articula com a vértebra de cima",
+      "Item": "Processo articular superior",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-e164337bc41f.png",
+          "indicação": "Vértebra torácica (T6) em vermelho (vista posterolateral direita). Localize: processo articular superior.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Vértebra típica",
+      "id": "rot-vertebra-tipica-10",
+      "Descricao": "Processo que se articula com a vértebra de baixo",
+      "Item": "Processo articular inferior",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-e164337bc41f.png",
+          "indicação": "Vértebra torácica (T6) em vermelho (vista posterolateral direita). Localize: processo articular inferior.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Vértebras cervicais",
+      "id": "rot-vertebras-cervicais-1",
+      "Descricao": "Sete vértebras do pescoço",
+      "Item": "Vértebras cervicais (CI - CVII)",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-82aacc05d9cb.png",
+          "indicação": "Em vermelho: Vértebras cervicais (vista lateral direita).",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        },
+        {
+          "url": "imagens/bp3d-50e54bf2957e.gif",
+          "indicação": "Em vermelho: Vértebras cervicais (animação giratória).",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Vértebras cervicais",
+      "id": "rot-vertebras-cervicais-2",
+      "Descricao": "Forame do processo transverso das vértebras cervicais",
+      "Item": "Forame transversário",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-8407f5a7b8e5.png",
+          "indicação": "Vértebra cervical (C4) em vermelho (vista superior). Localize: forame transversário.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Vértebras cervicais",
+      "id": "rot-vertebras-cervicais-3",
+      "Descricao": "Margem elevada lateral da face superior do corpo das vértebras cervicais",
+      "Item": "Unco do corpo",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-4069319ccaff.png",
+          "indicação": "Vértebra cervical (C4) em vermelho (vista anterior). Localize: unco do corpo.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Vértebras cervicais",
+      "id": "rot-vertebras-cervicais-4",
+      "Descricao": "Sétima vértebra cervical, de processo espinhoso longo e palpável",
+      "Item": "Vértebra proeminente (C VII)",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-2e60e4511c61.png",
+          "indicação": "Em vermelho: Vértebra proeminente (C VII) (vista lateral direita).",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Atlas (CI)",
+      "id": "rot-atlas-ci-1",
+      "Descricao": "Face côncava que se articula com o côndilo occipital",
+      "Item": "Face articular superior do atlas",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-3eae3085270b.png",
+          "indicação": "Atlas em vermelho (vista superior). Localize: face articular superior do atlas.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Atlas (CI)",
+      "id": "rot-atlas-ci-2",
+      "Descricao": "Face que se articula com o áxis",
+      "Item": "Face articular inferior do atlas",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-74a9f170bbff.png",
+          "indicação": "Atlas em vermelho (vista inferior). Localize: face articular inferior do atlas.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Atlas (CI)",
+      "id": "rot-atlas-ci-3",
+      "Descricao": "Arco curto anterior do atlas",
+      "Item": "Arco anterior do atlas",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-3eae3085270b.png",
+          "indicação": "Atlas em vermelho (vista superior). Localize: arco anterior do atlas.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Atlas (CI)",
+      "id": "rot-atlas-ci-4",
+      "Descricao": "Arco longo posterior do atlas",
+      "Item": "Arco posterior do atlas",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-3eae3085270b.png",
+          "indicação": "Atlas em vermelho (vista superior). Localize: arco posterior do atlas.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Áxis (CII)",
+      "id": "rot-axis-cii-1",
+      "Descricao": "Processo vertical do corpo do áxis que se articula com o arco anterior do atlas",
+      "Item": "Dente do áxis",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-d6ec61a08054.png",
+          "indicação": "Áxis em vermelho (vista lateral direita). Localize: dente do áxis.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        },
+        {
+          "url": "imagens/bp3d-252a0d10561a.png",
+          "indicação": "Áxis em vermelho (vista anterior). Localize: dente do áxis.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Vértebras torácicas",
+      "id": "rot-vertebras-toracicas-1",
+      "Descricao": "Doze vértebras que se articulam com as costelas",
+      "Item": "Vértebras torácicas (TI - TXII)",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-168bc54a923b.png",
+          "indicação": "Em vermelho: Vértebras torácicas (vista lateral direita).",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Vértebras torácicas",
+      "id": "rot-vertebras-toracicas-2",
+      "Descricao": "Face articular na margem superior do corpo para a cabeça da costela",
+      "Item": "Fóvea costal superior",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-6829fef7be04.png",
+          "indicação": "Vértebra torácica (T6) em vermelho (vista lateral direita). Localize: fóvea costal superior.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Vértebras torácicas",
+      "id": "rot-vertebras-toracicas-3",
+      "Descricao": "Face articular na margem inferior do corpo para a cabeça da costela",
+      "Item": "Fóvea costal inferior",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-6829fef7be04.png",
+          "indicação": "Vértebra torácica (T6) em vermelho (vista lateral direita). Localize: fóvea costal inferior.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Vértebras torácicas",
+      "id": "rot-vertebras-toracicas-4",
+      "Descricao": "Face articular do processo transverso para o tubérculo da costela",
+      "Item": "Fóvea costal do processo transverso",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-e164337bc41f.png",
+          "indicação": "Vértebra torácica (T6) em vermelho (vista posterolateral direita). Localize: fóvea costal do processo transverso.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Vértebras lombares",
+      "id": "rot-vertebras-lombares-1",
+      "Descricao": "Cinco vértebras da região lombar, de corpos volumosos",
+      "Item": "Vértebras lombares (LI - LV)",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-d994882c51fc.png",
+          "indicação": "Em vermelho: Vértebras lombares (vista lateral direita).",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        },
+        {
+          "url": "imagens/bp3d-879d94185eb5.png",
+          "indicação": "Em vermelho: Vértebras lombares (vista anterior).",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Sacro",
+      "id": "rot-sacro-1",
+      "Descricao": "Cinco vértebras sacrais fundidas",
+      "Item": "Vértebras sacrais / Osso sacro (SI - SV)",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-b5372c474361.png",
+          "indicação": "Em vermelho: Sacro (vista anterior).",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        },
+        {
+          "url": "imagens/bp3d-43e8fba14318.png",
+          "indicação": "Em vermelho: Sacro (vista lateral direita).",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Sacro",
+      "id": "rot-sacro-2",
+      "Descricao": "Face superior do sacro, que se articula com L5",
+      "Item": "Base do sacro",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-53fe3f8fb8b2.png",
+          "indicação": "Sacro em vermelho (vista anterossuperior). Localize: base do sacro.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Sacro",
+      "id": "rot-sacro-3",
+      "Descricao": "Margem anterior saliente da base do sacro",
+      "Item": "Promontório",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-43e8fba14318.png",
+          "indicação": "Sacro em vermelho (vista lateral direita). Localize: promontório.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Sacro",
+      "id": "rot-sacro-4",
+      "Descricao": "Massa lateral do sacro",
+      "Item": "Parte lateral do sacro",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-b5372c474361.png",
+          "indicação": "Sacro em vermelho (vista anterior). Localize: parte lateral do sacro.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Sacro",
+      "id": "rot-sacro-5",
+      "Descricao": "Face articular lateral para o ílio",
+      "Item": "Face auricular do sacro",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-faebf337a07f.png",
+          "indicação": "Sacro em vermelho (vista lateral direita). Localize: face auricular do sacro.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Sacro",
+      "id": "rot-sacro-6",
+      "Descricao": "Face anterior côncava do sacro",
+      "Item": "Face pélvica do sacro",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-b5372c474361.png",
+          "indicação": "Sacro em vermelho (vista anterior). Localize: face pélvica do sacro.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Sacro",
+      "id": "rot-sacro-7",
+      "Descricao": "Forames da face pélvica do sacro",
+      "Item": "Forames sacrais anteriores",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-b5372c474361.png",
+          "indicação": "Sacro em vermelho (vista anterior). Localize: forames sacrais anteriores.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Sacro",
+      "id": "rot-sacro-8",
+      "Descricao": "Face posterior convexa do sacro",
+      "Item": "Face dorsal do sacro",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-99b71c2228bd.png",
+          "indicação": "Sacro em vermelho (vista posterior). Localize: face dorsal do sacro.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Sacro",
+      "id": "rot-sacro-9",
+      "Descricao": "Crista mediana da face dorsal, formada pelos processos espinhosos fundidos",
+      "Item": "Crista sacral mediana",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-99b71c2228bd.png",
+          "indicação": "Sacro em vermelho (vista posterior). Localize: crista sacral mediana.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Sacro",
+      "id": "rot-sacro-10",
+      "Descricao": "Forames da face dorsal do sacro",
+      "Item": "Forames sacrais posteriores",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-99b71c2228bd.png",
+          "indicação": "Sacro em vermelho (vista posterior). Localize: forames sacrais posteriores.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Sacro",
+      "id": "rot-sacro-11",
+      "Descricao": "Continuação do canal vertebral no sacro",
+      "Item": "Canal sacral",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-82e1b145bb4d.png",
+          "indicação": "Sacro em vermelho (vista superior). Localize: canal sacral.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Cóccix",
+      "id": "rot-coccix-1",
+      "Descricao": "Três a quatro vértebras coccígeas fundidas abaixo do sacro",
+      "Item": "Cóccix (COI – COIV)",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-39be61f7497d.png",
+          "indicação": "Estrutura não modelada no BodyParts3D: o cóccix não está disponível no modelo; ele se articula com o ápice do sacro. Sacro em vermelho (vista anterior). Localize: cóccix (COI – COIV).",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Costelas",
+      "id": "rot-costelas-1",
+      "Descricao": "Doze pares de ossos alongados do tórax",
+      "Item": "Costelas (I - XII)",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-8f8bfb5ff439.png",
+          "indicação": "Em vermelho: Costelas (vista anterior).",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        },
+        {
+          "url": "imagens/bp3d-d21b68236024.gif",
+          "indicação": "Em vermelho: Costelas (animação giratória).",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Costelas",
+      "id": "rot-costelas-2",
+      "Descricao": "Costelas que se unem diretamente ao esterno pela própria cartilagem costal",
+      "Item": "Costelas verdadeiras (I-VII)",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-1fb7e8e1dafa.png",
+          "indicação": "Em vermelho: Costelas verdadeiras (I–VII) (vista anterior).",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Costelas",
+      "id": "rot-costelas-3",
+      "Descricao": "Costelas cuja cartilagem se une à cartilagem da costela de cima",
+      "Item": "Costelas falsas (VIII-X)",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-0c20485ab27f.png",
+          "indicação": "Em vermelho: Costelas falsas (VIII–X) (vista anterior).",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Costelas",
+      "id": "rot-costelas-4",
+      "Descricao": "Costelas cuja extremidade anterior termina livre na musculatura",
+      "Item": "Costelas flutuantes (XI-XII)",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-2d6bb20e3202.png",
+          "indicação": "Em vermelho: Costelas flutuantes (XI–XII) (vista anterior).",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        },
+        {
+          "url": "imagens/bp3d-8f4ed71ed9cb.png",
+          "indicação": "Em vermelho: Costelas flutuantes (XI–XII) (vista posterior).",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Costelas",
+      "id": "rot-costelas-5",
+      "Descricao": "Cartilagem que prolonga anteriormente a costela",
+      "Item": "Cartilagem costal",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-1d19ff73a9e5.png",
+          "indicação": "Em vermelho: Cartilagens costais (vista anterior).",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Partes da costela",
+      "id": "rot-partes-da-costela-1",
+      "Descricao": "Extremidade posterior que se articula com os corpos vertebrais",
+      "Item": "Cabeça da costela",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-a45e381db3a9.png",
+          "indicação": "Sexta costela direita em vermelho (vista posterolateral direita). Localize: cabeça da costela.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Partes da costela",
+      "id": "rot-partes-da-costela-2",
+      "Descricao": "Parte estreita entre a cabeça e o tubérculo",
+      "Item": "Colo da costela",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-a45e381db3a9.png",
+          "indicação": "Sexta costela direita em vermelho (vista posterolateral direita). Localize: colo da costela.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Partes da costela",
+      "id": "rot-partes-da-costela-3",
+      "Descricao": "Parte longa e curva da costela",
+      "Item": "Corpo da costela",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-a45e381db3a9.png",
+          "indicação": "Sexta costela direita em vermelho (vista posterolateral direita). Localize: corpo da costela.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        },
+        {
+          "url": "imagens/bp3d-7338eb30b11c.png",
+          "indicação": "Sexta costela direita em vermelho (vista lateral direita). Localize: corpo da costela.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Partes da costela",
+      "id": "rot-partes-da-costela-4",
+      "Descricao": "Saliência posterior que se articula com o processo transverso",
+      "Item": "Tubérculo da costela",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-a45e381db3a9.png",
+          "indicação": "Sexta costela direita em vermelho (vista posterolateral direita). Localize: tubérculo da costela.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Partes da costela",
+      "id": "rot-partes-da-costela-5",
+      "Descricao": "Ponto de maior curvatura posterior do corpo da costela",
+      "Item": "Ângulo da costela",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-396e3f49120c.png",
+          "indicação": "Sexta costela direita em vermelho (vista posterior). Localize: ângulo da costela.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Partes da costela",
+      "id": "rot-partes-da-costela-6",
+      "Descricao": "Sulco na margem inferior da face interna do corpo",
+      "Item": "Sulco da costela",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-c1a5f5ff0e59.png",
+          "indicação": "Sexta costela direita em vermelho (vista inferior). Localize: sulco da costela.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Esterno",
+      "id": "rot-esterno-1",
+      "Descricao": "Parte superior do esterno",
+      "Item": "Manúbrio do esterno",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-995de1c1b25d.png",
+          "indicação": "Em vermelho: Manúbrio do esterno (vista anterior).",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Esterno",
+      "id": "rot-esterno-2",
+      "Descricao": "Incisura lateral do manúbrio para a clavícula",
+      "Item": "Incisura clavicular",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-995de1c1b25d.png",
+          "indicação": "Manúbrio em vermelho (vista anterior). Localize: incisura clavicular.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Esterno",
+      "id": "rot-esterno-3",
+      "Descricao": "Incisura mediana da margem superior do manúbrio",
+      "Item": "Incisura jugular",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-995de1c1b25d.png",
+          "indicação": "Manúbrio em vermelho (vista anterior). Localize: incisura jugular.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Esterno",
+      "id": "rot-esterno-4",
+      "Descricao": "Ângulo na união do manúbrio com o corpo do esterno",
+      "Item": "Ângulo do esterno",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-a61ec64bf4d6.png",
+          "indicação": "Manúbrio e corpo do esterno em vermelho (vista lateral direita). Localize: ângulo do esterno.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Esterno",
+      "id": "rot-esterno-5",
+      "Descricao": "Parte média e mais longa do esterno",
+      "Item": "Corpo do esterno",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-384e5dd71093.png",
+          "indicação": "Em vermelho: Corpo do esterno (vista anterior).",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Esterno",
+      "id": "rot-esterno-6",
+      "Descricao": "Parte inferior e menor do esterno",
+      "Item": "Processo xifóide",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-246c230fdf15.png",
+          "indicação": "Em vermelho: Processo xifóide (vista anterior).",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Caixa torácica",
+      "id": "rot-caixa-toracica-1",
+      "Descricao": "Espaço delimitado pela caixa torácica e pelo diafragma",
+      "Item": "Cavidade torácica",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-0321a2a4fa15.png",
+          "indicação": "Caixa torácica em vermelho (vista anterolateral direita). Localize: cavidade torácica.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Caixa torácica",
+      "id": "rot-caixa-toracica-2",
+      "Descricao": "Limitada por T1, primeiras costelas e margem superior do manúbrio",
+      "Item": "Abertura superior do tórax",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-722455f1685f.png",
+          "indicação": "T1, primeiras costelas e manúbrio em vermelho (vista anterossuperior). Localize: abertura superior do tórax.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Caixa torácica",
+      "id": "rot-caixa-toracica-3",
+      "Descricao": "Limitada por T12, últimas costelas, margem costal e processo xifoide",
+      "Item": "Abertura inferior do tórax",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-5f30609e0f07.png",
+          "indicação": "T12, costelas inferiores e processo xifoide em vermelho (vista anteroinferior). Localize: abertura inferior do tórax.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Caixa torácica",
+      "id": "rot-caixa-toracica-4",
+      "Descricao": "Espaço entre duas costelas adjacentes",
+      "Item": "Espaço intercostal",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-1687ce577c50.png",
+          "indicação": "Quinta e sexta costelas direitas (o espaço fica entre elas) em vermelho (vista anterolateral direita). Localize: espaço intercostal.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
+    },
+    {
+      "Grupo": "Caixa torácica",
+      "id": "rot-caixa-toracica-5",
+      "Descricao": "Ângulo formado pelas margens costais abaixo do processo xifoide",
+      "Item": "Ângulo infraesternal",
+      "Imagens": [
+        {
+          "url": "imagens/bp3d-858b5f5e7014.png",
+          "indicação": "Processo xifoide e sétimas cartilagens costais em vermelho (vista anterior). Localize: ângulo infraesternal.",
+          "Copyright": {
+            "licenca": "CC BY-SA 2.1 JP",
+            "fonte": "BodyParts3D/Anatomography (DBCLS)",
+            "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+          }
+        }
+      ],
+      "Audios": [],
+      "Videos": []
     }
   ]
 }
-

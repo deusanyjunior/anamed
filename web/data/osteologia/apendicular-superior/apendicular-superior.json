@@ -118,6 +118,24 @@
             }
           ],
           "id": "clavicula-3"
+        },
+        {
+          "id": "rot-clavicula-1",
+          "Descricao": "Saliência da face inferior da extremidade acromial da clavícula",
+          "Item": "Tubérculo conoide",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-d441fdaee39b.png",
+              "indicação": "Clavícula direita em vermelho (vista inferior). Localize: tubérculo conoide.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
         }
       ]
     },
@@ -128,7 +146,17 @@
         {
           "Descricao": "Crista posterior que divide as fossas supra e infraespinal",
           "Item": "Espinha",
-          "Imagens": [],
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-c9eb7a667d86.png",
+              "indicação": "Escápula direita em vermelho (vista posterior). Localize: espinha.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
           "Audios": [
             {
               "url": "audios/escapula-1.mp3",
@@ -143,7 +171,26 @@
         {
           "Descricao": "Prolongamento da espinha que se articula com a clavícula",
           "Item": "Acrômio",
-          "Imagens": [],
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-c9eb7a667d86.png",
+              "indicação": "Escápula direita em vermelho (vista posterior). Localize: acrômio.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-c3c9e5a3f774.png",
+              "indicação": "Escápula direita em vermelho (vista superior). Localize: acrômio.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
           "Audios": [
             {
               "url": "audios/escapula-2.mp3",
@@ -158,7 +205,17 @@
         {
           "Descricao": "Superfície articular lateral para a cabeça do úmero",
           "Item": "Cavidade glenoidal",
-          "Imagens": [],
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-06cfaa830254.png",
+              "indicação": "Escápula direita em vermelho (vista lateral direita). Localize: cavidade glenoidal.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
           "Audios": [
             {
               "url": "audios/escapula-3.mp3",
@@ -173,7 +230,17 @@
         {
           "Descricao": "Projeção anterior da escápula para inserção muscular",
           "Item": "Processo coracoide",
-          "Imagens": [],
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-794de8e18ba2.png",
+              "indicação": "Escápula direita em vermelho (vista anterior). Localize: processo coracoide.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
           "Audios": [
             {
               "url": "audios/escapula-4.mp3",
@@ -188,7 +255,17 @@
         {
           "Descricao": "Vértice inferior da escápula",
           "Item": "Ângulo inferior",
-          "Imagens": [],
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-c9eb7a667d86.png",
+              "indicação": "Escápula direita em vermelho (vista posterior). Localize: ângulo inferior.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
           "Audios": [
             {
               "url": "audios/escapula-5.mp3",
@@ -203,7 +280,17 @@
         {
           "Descricao": "Depressão posterior acima da espinha da escápula",
           "Item": "Fossa supraespinal",
-          "Imagens": [],
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-c9eb7a667d86.png",
+              "indicação": "Escápula direita em vermelho (vista posterior). Localize: fossa supraespinal.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
           "Audios": [
             {
               "url": "audios/escapula-6.mp3",
@@ -218,7 +305,17 @@
         {
           "Descricao": "Depressão posterior abaixo da espinha da escápula",
           "Item": "Fossa infraespinal",
-          "Imagens": [],
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-c9eb7a667d86.png",
+              "indicação": "Escápula direita em vermelho (vista posterior). Localize: fossa infraespinal.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
           "Audios": [
             {
               "url": "audios/escapula-7.mp3",
@@ -233,7 +330,17 @@
         {
           "Descricao": "Depressão da face costal da escápula",
           "Item": "Fossa subescapular",
-          "Imagens": [],
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-bf12e6427bb7.png",
+              "indicação": "Escápula direita em vermelho (vista anterior). Localize: fossa subescapular.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
           "Audios": [
             {
               "url": "audios/escapula-8.mp3",
@@ -244,6 +351,42 @@
           ],
           "Videos": [],
           "id": "escapula-8"
+        },
+        {
+          "id": "rot-escapula-9",
+          "Descricao": "Margens que delimitam o corpo triangular da escápula",
+          "Item": "Margens da escápula: medial, lateral e superior",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-c9eb7a667d86.png",
+              "indicação": "Escápula direita em vermelho (vista posterior). Localize: margens da escápula: medial, lateral e superior.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-escapula-10",
+          "Descricao": "Saliência acima da cavidade glenoidal",
+          "Item": "Tubérculo supraglenoidal",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-06cfaa830254.png",
+              "indicação": "Escápula direita em vermelho (vista lateral direita). Localize: tubérculo supraglenoidal.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
         }
       ]
     },
@@ -254,7 +397,17 @@
         {
           "Descricao": "Fileira proximal dos ossos carpais",
           "Item": "Osso escafóide, osso semilunar, osso piramidal, osso piziforme",
-          "Imagens": [],
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-524e8a57a9c2.png",
+              "indicação": "Em vermelho: Fileira proximal do carpo (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
           "Audios": [
             {
               "url": "audios/mao-1.mp3",
@@ -269,7 +422,17 @@
         {
           "Descricao": "Fileira distal dos ossos carpais",
           "Item": "Osso trapésio, osso trapezoide, osso capitato, osso hamato",
-          "Imagens": [],
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-a06635358328.png",
+              "indicação": "Em vermelho: Fileira distal do carpo (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
           "Audios": [
             {
               "url": "audios/mao-2.mp3",
@@ -284,7 +447,17 @@
         {
           "Descricao": "Osso com base, corpo e cabeça entre carpo e falanges",
           "Item": "Osso metacarpo",
-          "Imagens": [],
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-5630b1637046.png",
+              "indicação": "Em vermelho: Ossos metacarpais (I–V) (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
           "Audios": [
             {
               "url": "audios/mao-3.mp3",
@@ -299,7 +472,17 @@
         {
           "Descricao": "Osso entre o metacarpo e a falange média",
           "Item": "Falange proximal da mão",
-          "Imagens": [],
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-a98122f3b698.png",
+              "indicação": "Em vermelho: Falanges proximais (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
           "Audios": [
             {
               "url": "audios/mao-4.mp3",
@@ -314,7 +497,17 @@
         {
           "Descricao": "Osso entre a falange distal e falange proximal",
           "Item": "Falange média",
-          "Imagens": [],
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-741cf8efc590.png",
+              "indicação": "Em vermelho: Falanges médias (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
           "Audios": [
             {
               "url": "audios/mao-5.mp3",
@@ -329,7 +522,17 @@
         {
           "Descricao": "Falange mais distante do carpo",
           "Item": "Falange distal",
-          "Imagens": [],
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-31e21ebf11a1.png",
+              "indicação": "Em vermelho: Falanges distais (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
           "Audios": [
             {
               "url": "audios/mao-6.mp3",
@@ -340,6 +543,186 @@
           ],
           "Videos": [],
           "id": "mao-6"
+        },
+        {
+          "id": "rot-mao-7",
+          "Descricao": "Osso da fileira proximal do carpo, no lado do polegar",
+          "Item": "Escafoide",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-31cd11af544c.png",
+              "indicação": "Em vermelho: Escafoide (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-mao-8",
+          "Descricao": "Osso da fileira proximal do carpo, entre escafoide e piramidal",
+          "Item": "Semilunar",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-0e99070ed949.png",
+              "indicação": "Em vermelho: Semilunar (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-mao-9",
+          "Descricao": "Osso da fileira proximal do carpo, no lado ulnar",
+          "Item": "Piramidal",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-b5f81cb6f4f7.png",
+              "indicação": "Em vermelho: Piramidal (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-mao-10",
+          "Descricao": "Osso sesamoide da fileira proximal, anterior ao piramidal",
+          "Item": "Pisiforme",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-768044d8f6ea.png",
+              "indicação": "Em vermelho: Pisiforme (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-mao-11",
+          "Descricao": "Osso da fileira distal do carpo, na base do polegar",
+          "Item": "Trapézio",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-86af4f7b45f6.png",
+              "indicação": "Em vermelho: Trapézio (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-mao-12",
+          "Descricao": "Osso da fileira distal do carpo, entre trapézio e capitato",
+          "Item": "Trapezoide",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-684db5bee6f1.png",
+              "indicação": "Em vermelho: Trapezoide (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-mao-13",
+          "Descricao": "Maior osso do carpo, no centro da fileira distal",
+          "Item": "Capitato",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-45fc8cf95f88.png",
+              "indicação": "Em vermelho: Capitato (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-mao-14",
+          "Descricao": "Osso da fileira distal do carpo, no lado ulnar",
+          "Item": "Hamato",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-6950fc6f126a.png",
+              "indicação": "Em vermelho: Hamato (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-mao-15",
+          "Descricao": "Processo em gancho da face palmar do hamato",
+          "Item": "Hâmulo do hamato",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-cfdd25e6d07e.png",
+              "indicação": "Hamato direito em vermelho (vista anterolateral esquerda). Localize: hâmulo do hamato.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-mao-16",
+          "Descricao": "Partes proximal, média e distal de cada osso metacarpal",
+          "Item": "Base, corpo e cabeça dos metacarpais",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-e0db2be0cb0a.png",
+              "indicação": "Terceiro metacarpal direito em vermelho (vista anterior). Localize: base, corpo e cabeça dos metacarpais.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
         }
       ]
     },
@@ -350,7 +733,17 @@
         {
           "Descricao": "Parte do osso rádio próxima ao úmero",
           "Item": "Cabeça do rádio",
-          "Imagens": [],
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-d9a4e79b5baa.png",
+              "indicação": "Rádio direito em vermelho (vista anterior). Localize: cabeça do rádio.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
           "Audios": [
             {
               "url": "audios/radio-1.mp3",
@@ -365,7 +758,17 @@
         {
           "Descricao": "Parte do osso rádio entre a cabeça e a tuberosidade",
           "Item": "Colo do rádio",
-          "Imagens": [],
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-d9a4e79b5baa.png",
+              "indicação": "Rádio direito em vermelho (vista anterior). Localize: colo do rádio.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
           "Audios": [
             {
               "url": "audios/radio-2.mp3",
@@ -380,7 +783,17 @@
         {
           "Descricao": "Parte do rádio entre o colo e a incisura ulnar",
           "Item": "Corpo do rádio",
-          "Imagens": [],
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-d9a4e79b5baa.png",
+              "indicação": "Rádio direito em vermelho (vista anterior). Localize: corpo do rádio.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
           "Audios": [
             {
               "url": "audios/radio-3.mp3",
@@ -395,7 +808,17 @@
         {
           "Descricao": "Processo do rádio próximo do osso escafoide da mão",
           "Item": "Processo estiloide do rádio",
-          "Imagens": [],
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-d9a4e79b5baa.png",
+              "indicação": "Rádio direito em vermelho (vista anterior). Localize: processo estiloide do rádio.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
           "Audios": [
             {
               "url": "audios/radio-4.mp3",
@@ -410,7 +833,17 @@
         {
           "Descricao": "Parte do osso rádio entre o colo e o corpo",
           "Item": "Tuberosidade do rádio",
-          "Imagens": [],
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-d9a4e79b5baa.png",
+              "indicação": "Rádio direito em vermelho (vista anterior). Localize: tuberosidade do rádio.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
           "Audios": [
             {
               "url": "audios/radio-5.mp3",
@@ -425,7 +858,17 @@
         {
           "Descricao": "Parte distal do radio em contato com o osso ulna",
           "Item": "Incisura ulnar do rádio",
-          "Imagens": [],
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-83193d74efa8.png",
+              "indicação": "Rádio direito em vermelho (vista anterior). Localize: incisura ulnar do rádio.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
           "Audios": [
             {
               "url": "audios/radio-6.mp3",
@@ -436,6 +879,60 @@
           ],
           "Videos": [],
           "id": "radio-6"
+        },
+        {
+          "id": "rot-radio-7",
+          "Descricao": "Epífise proximal: contorno articular da cabeça do rádio",
+          "Item": "Circunferência articular do rádio",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-83193d74efa8.png",
+              "indicação": "Rádio direito em vermelho (vista anterior). Localize: circunferência articular do rádio.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-radio-8",
+          "Descricao": "Epífise distal: saliência da face posterior",
+          "Item": "Tubérculo dorsal do rádio",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-2fd15c34292a.png",
+              "indicação": "Rádio direito em vermelho (vista posterior). Localize: tubérculo dorsal do rádio.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-radio-9",
+          "Descricao": "Epífise distal: face que se articula com os ossos do carpo",
+          "Item": "Face articular carpal do rádio",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-6eb8cecdef36.png",
+              "indicação": "Rádio direito em vermelho (vista inferior). Localize: face articular carpal do rádio.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
         }
       ]
     },
@@ -446,7 +943,26 @@
         {
           "Descricao": "Parte do osso ulna posterior à incisura troclear",
           "Item": "Olécrano da ulna",
-          "Imagens": [],
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-90ed821c3a6a.png",
+              "indicação": "Ulna direita em vermelho (vista posterior). Localize: olécrano da ulna.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-58ec0b022727.png",
+              "indicação": "Ulna direita em vermelho (vista lateral direita). Localize: olécrano da ulna.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
           "Audios": [
             {
               "url": "audios/ulna-1.mp3",
@@ -461,7 +977,17 @@
         {
           "Descricao": "Depressão da ulna entre o olécrano e o processo coronoide",
           "Item": "Incisura troclear da ulna",
-          "Imagens": [],
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-09066e7935ff.png",
+              "indicação": "Ulna direita em vermelho (vista lateral direita). Localize: incisura troclear da ulna.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
           "Audios": [
             {
               "url": "audios/ulna-2.mp3",
@@ -476,7 +1002,17 @@
         {
           "Descricao": "Parte da ulna entre a incisura troclear e a cabeça",
           "Item": "Corpo da ulna",
-          "Imagens": [],
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-f79626d5b3d2.png",
+              "indicação": "Ulna direita em vermelho (vista anterior). Localize: corpo da ulna.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
           "Audios": [
             {
               "url": "audios/ulna-3.mp3",
@@ -491,7 +1027,17 @@
         {
           "Descricao": "Extremidade distal da ulna próxima ao punho",
           "Item": "Cabeça da ulna",
-          "Imagens": [],
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-f79626d5b3d2.png",
+              "indicação": "Ulna direita em vermelho (vista anterior). Localize: cabeça da ulna.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
           "Audios": [
             {
               "url": "audios/ulna-4.mp3",
@@ -506,7 +1052,17 @@
         {
           "Descricao": "Projeção distal da ulna próxima ao punho",
           "Item": "Processo estiloide da ulna",
-          "Imagens": [],
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-90ed821c3a6a.png",
+              "indicação": "Ulna direita em vermelho (vista posterior). Localize: processo estiloide da ulna.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
           "Audios": [
             {
               "url": "audios/ulna-5.mp3",
@@ -521,7 +1077,17 @@
         {
           "Descricao": "Projeção anterior da ulna abaixo da incisura troclear",
           "Item": "Processo coronoide da ulna",
-          "Imagens": [],
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-09066e7935ff.png",
+              "indicação": "Ulna direita em vermelho (vista lateral direita). Localize: processo coronoide da ulna.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
           "Audios": [
             {
               "url": "audios/ulna-6.mp3",
@@ -536,7 +1102,17 @@
         {
           "Descricao": "Parte da ulna abaixo do processo coronoide",
           "Item": "Tuberosidade da ulna",
-          "Imagens": [],
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-f79626d5b3d2.png",
+              "indicação": "Ulna direita em vermelho (vista anterior). Localize: tuberosidade da ulna.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
           "Audios": [
             {
               "url": "audios/ulna-7.mp3",
@@ -547,6 +1123,24 @@
           ],
           "Videos": [],
           "id": "ulna-7"
+        },
+        {
+          "id": "rot-ulna-8",
+          "Descricao": "Epífise proximal: face lateral que se articula com a cabeça do rádio",
+          "Item": "Incisura radial da ulna",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-ec45c683dbd3.png",
+              "indicação": "Ulna direita em vermelho (vista anterolateral direita). Localize: incisura radial da ulna.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
         }
       ]
     },
@@ -557,7 +1151,26 @@
         {
           "Descricao": "Parte proximal do úmero que se articula com a escápula",
           "Item": "Cabeça do úmero",
-          "Imagens": [],
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-e80f82af1779.png",
+              "indicação": "Úmero direito em vermelho (vista anterior). Localize: cabeça do úmero.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-c67fdcbfade1.png",
+              "indicação": "Úmero direito em vermelho (vista posterior). Localize: cabeça do úmero.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
           "Audios": [
             {
               "url": "audios/umero-1.mp3",
@@ -572,7 +1185,26 @@
         {
           "Descricao": "Proeminência lateral do úmero para inserção muscular",
           "Item": "Tubérculo maior do úmero",
-          "Imagens": [],
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-e80f82af1779.png",
+              "indicação": "Úmero direito em vermelho (vista anterior). Localize: tubérculo maior do úmero.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-64f2f252a5ee.png",
+              "indicação": "Úmero direito em vermelho (vista lateral direita). Localize: tubérculo maior do úmero.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
           "Audios": [
             {
               "url": "audios/umero-2.mp3",
@@ -587,7 +1219,17 @@
         {
           "Descricao": "Proeminência anterior do úmero para inserção muscular",
           "Item": "Tubérculo menor do úmero",
-          "Imagens": [],
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-e80f82af1779.png",
+              "indicação": "Úmero direito em vermelho (vista anterior). Localize: tubérculo menor do úmero.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
           "Audios": [
             {
               "url": "audios/umero-3.mp3",
@@ -602,7 +1244,17 @@
         {
           "Descricao": "Parte do úmero entre a cabeça e os epicôndilos",
           "Item": "Corpo do úmero",
-          "Imagens": [],
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-e80f82af1779.png",
+              "indicação": "Úmero direito em vermelho (vista anterior). Localize: corpo do úmero.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
           "Audios": [
             {
               "url": "audios/umero-4.mp3",
@@ -617,7 +1269,17 @@
         {
           "Descricao": "Proeminência medial do úmero próxima à ulna",
           "Item": "Epicôndilo medial do úmero",
-          "Imagens": [],
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-e80f82af1779.png",
+              "indicação": "Úmero direito em vermelho (vista anterior). Localize: epicôndilo medial do úmero.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
           "Audios": [
             {
               "url": "audios/umero-5.mp3",
@@ -632,7 +1294,17 @@
         {
           "Descricao": "Superfície articular lateral do úmero para o rádio",
           "Item": "Capítulo do úmero",
-          "Imagens": [],
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-e80f82af1779.png",
+              "indicação": "Úmero direito em vermelho (vista anterior). Localize: capítulo do úmero.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
           "Audios": [
             {
               "url": "audios/umero-6.mp3",
@@ -647,7 +1319,17 @@
         {
           "Descricao": "Superfície articular medial do úmero para a ulna",
           "Item": "Tróclea do úmero",
-          "Imagens": [],
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-e80f82af1779.png",
+              "indicação": "Úmero direito em vermelho (vista anterior). Localize: tróclea do úmero.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
           "Audios": [
             {
               "url": "audios/umero-7.mp3",
@@ -662,7 +1344,17 @@
         {
           "Descricao": "Proeminência lateral do úmero próxima ao rádio",
           "Item": "Epicôndilo lateral do úmero",
-          "Imagens": [],
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-e80f82af1779.png",
+              "indicação": "Úmero direito em vermelho (vista anterior). Localize: epicôndilo lateral do úmero.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
           "Audios": [
             {
               "url": "audios/umero-8.mp3",
@@ -677,7 +1369,17 @@
         {
           "Descricao": "Depressão posterior do úmero para o olécrano",
           "Item": "Fossa do olécrano no úmero",
-          "Imagens": [],
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-c67fdcbfade1.png",
+              "indicação": "Úmero direito em vermelho (vista posterior). Localize: fossa do olécrano no úmero.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
           "Audios": [
             {
               "url": "audios/umero-9.mp3",
@@ -690,22 +1392,105 @@
           "id": "umero-9"
         },
         {
-          "Descricao": "Sulco posterior do úmero por onde passa o nervo radial",
-          "Item": "Sulco do nervo radial no úmero",
-          "Imagens": [],
-          "Audios": [
+          "id": "rot-umero-10",
+          "Descricao": "Epífise proximal: sulco que contorna a cabeça do úmero",
+          "Item": "Colo anatômico do úmero",
+          "Imagens": [
             {
-              "url": "audios/umero-10.mp3",
-              "Titulo": "Indicação em áudio",
-              "Transcricao": "Você está analisando o sulco do nervonar.",
-              "id": "umero-10-audio-1"
+              "url": "imagens/bp3d-e80f82af1779.png",
+              "indicação": "Úmero direito em vermelho (vista anterior). Localize: colo anatômico do úmero.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-c67fdcbfade1.png",
+              "indicação": "Úmero direito em vermelho (vista posterior). Localize: colo anatômico do úmero.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
             }
           ],
-          "Videos": [],
-          "id": "umero-10"
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-umero-11",
+          "Descricao": "Epífise proximal: sulco entre os tubérculos maior e menor",
+          "Item": "Sulco intertubercular",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-e80f82af1779.png",
+              "indicação": "Úmero direito em vermelho (vista anterior). Localize: sulco intertubercular.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-umero-12",
+          "Descricao": "Epífise proximal: estreitamento abaixo dos tubérculos",
+          "Item": "Colo cirúrgico do úmero",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-e80f82af1779.png",
+              "indicação": "Úmero direito em vermelho (vista anterior). Localize: colo cirúrgico do úmero.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-umero-13",
+          "Descricao": "Epífise distal: depressão anterior acima da tróclea",
+          "Item": "Fossa coronoidea",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-e80f82af1779.png",
+              "indicação": "Úmero direito em vermelho (vista anterior). Localize: fossa coronoidea.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-umero-14",
+          "Descricao": "Epífise distal: sulco posterior ao epicôndilo medial",
+          "Item": "Sulco do nervo ulnar",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-c67fdcbfade1.png",
+              "indicação": "Úmero direito em vermelho (vista posterior). Localize: sulco do nervo ulnar.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
         }
       ]
     }
   ]
 }
-

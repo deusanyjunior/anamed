@@ -1,0 +1,1166 @@
+{
+  "schema": "bp3d_roteiro_v1",
+  "grupos": [
+    {
+      "ID": "plexo-cervical",
+      "Grupo": "Plexo cervical",
+      "itens": [
+        {
+          "id": "rot-plexo-cervical-1",
+          "Descricao": "Sobe pelo esternocleidomastóideo até a orelha e a região parotídea",
+          "Item": "Nervo auricular magno",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-c107f2479a65.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os nervos periféricos não são modelados no BodyParts3D; M. esternocleidomastóideo e orelha em vermelho (vista lateral direita). Localize: nervo auricular magno.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-plexo-cervical-2",
+          "Descricao": "Cruza o esternocleidomastóideo para a pele da região anterior do pescoço",
+          "Item": "N. cervical transverso",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-802c00c21d6e.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os nervos periféricos não são modelados no BodyParts3D; M. esternocleidomastóideo em vermelho (vista lateral direita). Localize: n. cervical transverso.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-82b5395a99dc.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os nervos periféricos não são modelados no BodyParts3D; M. esternocleidomastóideo em vermelho (vista anterior). Localize: n. cervical transverso.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-plexo-cervical-3",
+          "Descricao": "Descem sobre a clavícula para a pele do ombro e do tórax",
+          "Item": "Nn. supraclaviculares",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-93e6896f0b0b.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os nervos periféricos não são modelados no BodyParts3D; Clavícula em vermelho (vista anterior). Localize: nn. supraclaviculares.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-2770d96a4f4c.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os nervos periféricos não são modelados no BodyParts3D; Clavícula em vermelho (vista lateral direita). Localize: nn. supraclaviculares.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-plexo-cervical-4",
+          "Descricao": "Alça de C1–C3 que inerva os músculos infra-hióideos",
+          "Item": "Alça cervical",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-ca91d926dc3b.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os nervos periféricos não são modelados no BodyParts3D; Músculos infra-hióideos (inervados pela alça) em vermelho (vista anterior). Localize: alça cervical.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-plexo-cervical-5",
+          "Descricao": "C3–C5: desce sobre o escaleno anterior até o diafragma",
+          "Item": "Nervo frênico",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-3568ea3f5fbc.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os nervos periféricos não são modelados no BodyParts3D; M. escaleno anterior e diafragma em vermelho (vista anterior). Localize: nervo frênico.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "plexo-braquial-raizes-e-troncos",
+      "Grupo": "Plexo braquial – raízes e troncos",
+      "itens": [
+        {
+          "id": "rot-plexo-braquial-raizes-e-troncos-1",
+          "Descricao": "Raiz do 5º nervo cervical; sai entre C4 e C5",
+          "Item": "C5",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-873161f1588b.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: as raízes do plexo braquial não são modeladas; a raiz sai pelo forame intervertebral entre as vértebras destacadas; Vértebras C4 e C5 em vermelho (vista anterior). Localize: c5.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-c6db3d9867f6.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: as raízes do plexo braquial não são modeladas; a raiz sai pelo forame intervertebral entre as vértebras destacadas; Vértebras C4 e C5 em vermelho (vista lateral direita). Localize: c5.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-plexo-braquial-raizes-e-troncos-2",
+          "Descricao": "Raiz do 6º nervo cervical; sai entre C5 e C6",
+          "Item": "C6",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-651cb5043b4c.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: as raízes do plexo braquial não são modeladas; a raiz sai pelo forame intervertebral entre as vértebras destacadas; Vértebras C5 e C6 em vermelho (vista anterior). Localize: c6.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-7c06a891beb5.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: as raízes do plexo braquial não são modeladas; a raiz sai pelo forame intervertebral entre as vértebras destacadas; Vértebras C5 e C6 em vermelho (vista lateral direita). Localize: c6.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-plexo-braquial-raizes-e-troncos-3",
+          "Descricao": "Raiz do 7º nervo cervical; sai entre C6 e C7",
+          "Item": "C7",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-44c633bbb2f3.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: as raízes do plexo braquial não são modeladas; a raiz sai pelo forame intervertebral entre as vértebras destacadas; Vértebras C6 e C7 em vermelho (vista anterior). Localize: c7.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-501b0f2d9e54.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: as raízes do plexo braquial não são modeladas; a raiz sai pelo forame intervertebral entre as vértebras destacadas; Vértebras C6 e C7 em vermelho (vista lateral direita). Localize: c7.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-plexo-braquial-raizes-e-troncos-4",
+          "Descricao": "Raiz do 8º nervo cervical; sai entre C7 e T1",
+          "Item": "C8",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-1f038dbcf935.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: as raízes do plexo braquial não são modeladas; a raiz sai pelo forame intervertebral entre as vértebras destacadas; Vértebras C7 e T1 em vermelho (vista anterior). Localize: c8.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-cf547114976a.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: as raízes do plexo braquial não são modeladas; a raiz sai pelo forame intervertebral entre as vértebras destacadas; Vértebras C7 e T1 em vermelho (vista lateral direita). Localize: c8.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-plexo-braquial-raizes-e-troncos-5",
+          "Descricao": "Raiz do 1º nervo torácico; sai entre T1 e T2",
+          "Item": "T1",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-5afb2e3c45cc.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: as raízes do plexo braquial não são modeladas; a raiz sai pelo forame intervertebral entre as vértebras destacadas; Vértebras T1 e T2 em vermelho (vista anterior). Localize: t1.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-7b07ef8cb28f.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: as raízes do plexo braquial não são modeladas; a raiz sai pelo forame intervertebral entre as vértebras destacadas; Vértebras T1 e T2 em vermelho (vista lateral direita). Localize: t1.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-plexo-braquial-raizes-e-troncos-6",
+          "Descricao": "União das raízes C5 e C6",
+          "Item": "Tronco superior",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-b91608950e30.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os troncos do plexo braquial não são modelados; eles passam entre os músculos escalenos anterior e médio; Mm. escalenos anterior e médio em vermelho (vista lateral direita). Localize: tronco superior. Origem: C5 e C6 (entre as vértebras C4 a C6).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-f5319ffc1945.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os troncos do plexo braquial não são modelados; eles passam entre os músculos escalenos anterior e médio; Mm. escalenos anterior e médio em vermelho (vista anterior). Localize: tronco superior. Origem: C5 e C6 (entre as vértebras C4 a C6).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-plexo-braquial-raizes-e-troncos-7",
+          "Descricao": "Continuação da raiz C7",
+          "Item": "Tronco médio",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-b91608950e30.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os troncos do plexo braquial não são modelados; eles passam entre os músculos escalenos anterior e médio; Mm. escalenos anterior e médio em vermelho (vista lateral direita). Localize: tronco médio. Origem: C7 (entre as vértebras C6 e C7).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-f5319ffc1945.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os troncos do plexo braquial não são modelados; eles passam entre os músculos escalenos anterior e médio; Mm. escalenos anterior e médio em vermelho (vista anterior). Localize: tronco médio. Origem: C7 (entre as vértebras C6 e C7).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-plexo-braquial-raizes-e-troncos-8",
+          "Descricao": "União das raízes C8 e T1; apoia-se na 1ª costela",
+          "Item": "Tronco inferior",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-3ac3bc5c653c.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os troncos do plexo braquial não são modelados; eles passam entre os músculos escalenos anterior e médio; Mm. escalenos anterior e médio e 1ª costela em vermelho (vista lateral direita). Localize: tronco inferior.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-718ed4ac4125.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os troncos do plexo braquial não são modelados; eles passam entre os músculos escalenos anterior e médio; Mm. escalenos anterior e médio e 1ª costela em vermelho (vista anterior). Localize: tronco inferior.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "plexo-braquial-nervos-colaterais",
+      "Grupo": "Plexo braquial – nervos colaterais",
+      "itens": [
+        {
+          "id": "rot-plexo-braquial-nervos-colaterais-1",
+          "Descricao": "C5–C7: desce na parede lateral do tórax e inerva o serrátil anterior",
+          "Item": "N. torácico longo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-e92b9b25ce64.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os nervos periféricos não são modelados no BodyParts3D; M. serrátil anterior (inervado pelo nervo) em vermelho (vista lateral direita). Localize: n. torácico longo.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-d415be1150a1.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os nervos periféricos não são modelados no BodyParts3D; M. serrátil anterior (inervado pelo nervo) em vermelho (vista anterolateral direita). Localize: n. torácico longo.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-plexo-braquial-nervos-colaterais-2",
+          "Descricao": "Tronco superior: passa pela incisura da escápula e inerva supra e infraespinal",
+          "Item": "N. supraescapular",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-87c85154ea1f.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os nervos periféricos não são modelados no BodyParts3D; Mm. supraespinal e infraespinal (inervados pelo nervo) em vermelho (vista posterior). Localize: n. supraescapular.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-plexo-braquial-nervos-colaterais-3",
+          "Descricao": "C5: inerva os romboides e o levantador da escápula",
+          "Item": "N. dorsal da escápula",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-ac1dbd7fddce.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os nervos periféricos não são modelados no BodyParts3D; Mm. romboides e levantador da escápula (inervados pelo nervo) em vermelho (vista posterior). Localize: n. dorsal da escápula.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-plexo-braquial-nervos-colaterais-4",
+          "Descricao": "Fascículo posterior: inerva o latíssimo do dorso",
+          "Item": "N. toracodorsal",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-dcbceb139bbd.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os nervos periféricos e o m. latíssimo do dorso não são modelados; M. redondo maior (o latíssimo do dorso passa junto dele) em vermelho (vista posterior). Localize: n. toracodorsal.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-8fe4a76fa563.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os nervos periféricos e o m. latíssimo do dorso não são modelados; M. redondo maior (o latíssimo do dorso passa junto dele) em vermelho (vista lateral direita). Localize: n. toracodorsal.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-plexo-braquial-nervos-colaterais-5",
+          "Descricao": "Dos fascículos medial e lateral: inervam os peitorais maior e menor",
+          "Item": "Nn. peitorais (medial e lateral)",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-7549e0a495a4.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os nervos periféricos não são modelados no BodyParts3D; Mm. peitorais maior e menor (inervados pelos nervos) em vermelho (vista anterior). Localize: nn. peitorais (medial e lateral).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-plexo-braquial-nervos-colaterais-6",
+          "Descricao": "Fascículo posterior: inerva o subescapular e o redondo maior",
+          "Item": "Nervo subescapular",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-1446c5fb0a06.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os nervos periféricos não são modelados no BodyParts3D; Mm. subescapular e redondo maior (inervados pelo nervo) em vermelho (vista anterior). Localize: nervo subescapular.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-ddf32d9f53aa.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os nervos periféricos não são modelados no BodyParts3D; Mm. subescapular e redondo maior (inervados pelo nervo) em vermelho (vista posterior). Localize: nervo subescapular.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-plexo-braquial-nervos-colaterais-7",
+          "Descricao": "Ramo cutâneo lateral de T2 para a pele da axila e do braço medial",
+          "Item": "N. intercostobraquial",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-b97dca940906.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os nervos periféricos não são modelados no BodyParts3D; 2ª costela (o nervo sai do 2º espaço intercostal) em vermelho (vista lateral direita). Localize: n. intercostobraquial.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-bc1321d0cc53.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os nervos periféricos não são modelados no BodyParts3D; 2ª costela (o nervo sai do 2º espaço intercostal) em vermelho (vista anterior). Localize: n. intercostobraquial.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "plexo-braquial-fasciculos",
+      "Grupo": "Plexo braquial – fascículos",
+      "itens": [
+        {
+          "id": "rot-plexo-braquial-fasciculos-1",
+          "Descricao": "Lateral à a. axilar; origina o musculocutâneo e a raiz lateral do mediano",
+          "Item": "Fascículo lateral",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-e0ffb67c9a83.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os fascículos do plexo braquial não são modelados; eles são nomeados pela posição em relação à a. axilar; A. axilar em vermelho (vista anterior). Localize: fascículo lateral.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-plexo-braquial-fasciculos-2",
+          "Descricao": "Medial à a. axilar; origina o ulnar e a raiz medial do mediano",
+          "Item": "Fascículo medial",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-e0ffb67c9a83.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os fascículos do plexo braquial não são modelados; eles são nomeados pela posição em relação à a. axilar; A. axilar em vermelho (vista anterior). Localize: fascículo medial.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-plexo-braquial-fasciculos-3",
+          "Descricao": "Posterior à a. axilar; origina o axilar e o radial",
+          "Item": "Fascículo posterior",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-d89788310969.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os fascículos do plexo braquial não são modelados; eles são nomeados pela posição em relação à a. axilar; A. axilar em vermelho (vista posterior). Localize: fascículo posterior.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "plexo-braquial-nervos-terminais",
+      "Grupo": "Plexo braquial – nervos terminais",
+      "itens": [
+        {
+          "id": "rot-plexo-braquial-nervos-terminais-1",
+          "Descricao": "Inerva o compartimento anterior do braço",
+          "Item": "N. musculocutâneo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-862a6383f92d.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os nervos periféricos não são modelados no BodyParts3D; Mm. bíceps, braquial e coracobraquial (inervados pelo nervo) em vermelho (vista anterior). Localize: n. musculocutâneo.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-plexo-braquial-nervos-terminais-2",
+          "Descricao": "Acompanha a a. braquial e passa no túnel do carpo; inerva a maioria dos flexores do antebraço",
+          "Item": "N. mediano",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-ad4b43440ee3.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os nervos periféricos não são modelados no BodyParts3D; A. braquial (trajeto) e flexores do antebraço (inervados) em vermelho (vista anterior). Localize: n. mediano.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-plexo-braquial-nervos-terminais-3",
+          "Descricao": "Passa atrás do epicôndilo medial; inerva o flexor ulnar do carpo e a maioria dos músculos da mão",
+          "Item": "N. ulnar",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-39aeedddca12.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os nervos periféricos não são modelados no BodyParts3D; Mm. flexor ulnar do carpo e flexor profundo dos dedos (inervados) em vermelho (vista anterior). Localize: n. ulnar.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-ff3aba244380.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os nervos periféricos não são modelados no BodyParts3D; Mm. flexor ulnar do carpo e flexor profundo dos dedos (inervados) em vermelho (vista posterior). Localize: n. ulnar.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-plexo-braquial-nervos-terminais-4",
+          "Descricao": "Contorna o colo cirúrgico do úmero; inerva o deltoide e o redondo menor",
+          "Item": "N. axilar",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-4d081720c54c.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os nervos periféricos não são modelados no BodyParts3D; Mm. deltoide e redondo menor (inervados pelo nervo) em vermelho (vista posterior). Localize: n. axilar.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-490a4482db95.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os nervos periféricos não são modelados no BodyParts3D; Mm. deltoide e redondo menor (inervados pelo nervo) em vermelho (vista lateral direita). Localize: n. axilar.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-plexo-braquial-nervos-terminais-5",
+          "Descricao": "Passa no sulco do nervo radial; inerva os extensores do braço e do antebraço",
+          "Item": "N. radial",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-b23c3dad6470.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os nervos periféricos não são modelados no BodyParts3D; Mm. tríceps e extensores do antebraço (inervados pelo nervo) em vermelho (vista posterior). Localize: n. radial.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-plexo-braquial-nervos-terminais-6",
+          "Descricao": "Ramo sensitivo sob o braquiorradial até o dorso lateral da mão",
+          "Item": "Ramo superficial do N. radial",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-25ae468a4df0.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os nervos periféricos não são modelados no BodyParts3D; M. braquiorradial e rádio (trajeto) em vermelho (vista anterior). Localize: ramo superficial do N. radial.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-61d1782e3217.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os nervos periféricos não são modelados no BodyParts3D; M. braquiorradial e rádio (trajeto) em vermelho (vista posterior). Localize: ramo superficial do N. radial.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-plexo-braquial-nervos-terminais-7",
+          "Descricao": "Continuação sensitiva do musculocutâneo na face lateral do antebraço",
+          "Item": "N. cutâneo lateral do antebraço",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-eaeed9d4af81.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os nervos periféricos não são modelados no BodyParts3D; Rádio (face lateral do antebraço) em vermelho (vista anterior). Localize: n. cutâneo lateral do antebraço.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-plexo-braquial-nervos-terminais-8",
+          "Descricao": "Do fascículo medial para a pele da face medial do antebraço",
+          "Item": "N. cutâneo medial do antebraço",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-7f4ddb4355b2.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os nervos periféricos não são modelados no BodyParts3D; Ulna (face medial do antebraço) em vermelho (vista anterior). Localize: n. cutâneo medial do antebraço.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "plexo-lombossacral",
+      "Grupo": "Plexo lombossacral",
+      "itens": [
+        {
+          "id": "rot-plexo-lombossacral-1",
+          "Descricao": "Ramo anterior de T12, abaixo da 12ª costela",
+          "Item": "N. subcostal",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-0bdf20b273dd.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os nervos periféricos não são modelados no BodyParts3D; 12ª costela em vermelho (vista anterior). Localize: n. subcostal.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-53bd1b7754fc.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os nervos periféricos não são modelados no BodyParts3D; 12ª costela em vermelho (vista lateral direita). Localize: n. subcostal.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-plexo-lombossacral-2",
+          "Descricao": "L1: emerge na margem lateral do psoas, abaixo da 12ª costela, e segue entre os músculos do abdome",
+          "Item": "N. ílio-hipogástrico",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-bb4fcfc3329d.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os nervos periféricos não são modelados no BodyParts3D; M. psoas maior e 12ª costela (trajeto) em vermelho (vista anterior). Localize: n. ílio-hipogástrico.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-plexo-lombossacral-3",
+          "Descricao": "L1: abaixo do ílio-hipogástrico; atravessa o canal inguinal",
+          "Item": "N. ilioinguinal",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-e1afb475f72c.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os nervos periféricos não são modelados no BodyParts3D; M. ilíaco e osso do quadril (trajeto até o canal inguinal) em vermelho (vista anterior). Localize: n. ilioinguinal.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-plexo-lombossacral-4",
+          "Descricao": "L2–L3: passa junto à espinha ilíaca anterossuperior para a face lateral da coxa",
+          "Item": "N. cutâneo femoral lateral",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-fef5ffdcdbd2.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os nervos periféricos não são modelados no BodyParts3D; Mm. ilíaco e sartório (trajeto) em vermelho (vista anterior). Localize: n. cutâneo femoral lateral.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-plexo-lombossacral-5",
+          "Descricao": "L1–L2: atravessa e desce sobre a face anterior do psoas maior",
+          "Item": "N. genitofemoral",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-8e07f73cafba.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os nervos periféricos não são modelados no BodyParts3D; M. psoas maior (trajeto) em vermelho (vista anterior). Localize: n. genitofemoral.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-plexo-lombossacral-6",
+          "Descricao": "L2–L4: desce entre o psoas e o ilíaco; inerva o quadríceps e o sartório",
+          "Item": "N. femoral",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-42b33ab58797.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os nervos periféricos não são modelados no BodyParts3D; Quadríceps, sartório e ilíaco (inervados pelo nervo) em vermelho (vista anterior). Localize: n. femoral.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-plexo-lombossacral-7",
+          "Descricao": "Ramo sensitivo do femoral; acompanha a veia safena magna na face medial da perna",
+          "Item": "N. safeno",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-aaaeaff38333.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os nervos periféricos não são modelados no BodyParts3D; V. safena magna (trajeto) em vermelho (vista anterior). Localize: n. safeno.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-1372e948f36d.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os nervos periféricos não são modelados no BodyParts3D; V. safena magna (trajeto) em vermelho (vista lateral esquerda). Localize: n. safeno.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-plexo-lombossacral-8",
+          "Descricao": "L2–L4: passa pelo forame obturado; inerva os adutores da coxa",
+          "Item": "N. obturatório",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-0dc81fb9c3a4.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os nervos periféricos não são modelados no BodyParts3D; Mm. adutores da coxa (inervados pelo nervo) em vermelho (vista anterior). Localize: n. obturatório.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-plexo-lombossacral-9",
+          "Descricao": "União de parte de L4 com L5; desce para o plexo sacral",
+          "Item": "Tronco lombossacral (L4+L5)",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-e30d9879b50d.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o tronco lombossacral não é modelado; Vértebras L4 e L5 em vermelho (vista anterior). Localize: tronco lombossacral (L4+L5).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-plexo-lombossacral-10",
+          "Descricao": "Sai acima do piriforme; inerva os glúteos médio e mínimo e o tensor da fáscia lata",
+          "Item": "N. glúteo superior",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-57b3fac91b7f.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os nervos periféricos não são modelados no BodyParts3D; Mm. glúteo médio, glúteo mínimo e tensor da fáscia lata (inervados) em vermelho (vista posterior). Localize: n. glúteo superior.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-6d0664bded35.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os nervos periféricos não são modelados no BodyParts3D; Mm. glúteo médio, glúteo mínimo e tensor da fáscia lata (inervados) em vermelho (vista lateral direita). Localize: n. glúteo superior.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-plexo-lombossacral-11",
+          "Descricao": "Sai abaixo do piriforme; inerva o glúteo máximo",
+          "Item": "N. glúteo inferior",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-2b4342c28987.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os nervos periféricos não são modelados no BodyParts3D; M. glúteo máximo (inervado pelo nervo) em vermelho (vista posterior). Localize: n. glúteo inferior.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-plexo-lombossacral-12",
+          "Descricao": "S2–S4: sai abaixo do piriforme e entra no períneo pelo forame isquiático menor",
+          "Item": "N. pudendo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-0f34fdd432ef.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os nervos periféricos não são modelados no BodyParts3D; Mm. piriforme e obturador interno (trajeto) em vermelho (vista posterior). Localize: n. pudendo.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-plexo-lombossacral-13",
+          "Descricao": "S1–S3: sai abaixo do piriforme para a pele da face posterior da coxa",
+          "Item": "N. cutâneo femoral posterior",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-d9381fc2370e.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os nervos periféricos não são modelados no BodyParts3D; M. piriforme e cabeça longa do bíceps femoral (trajeto) em vermelho (vista posterior). Localize: n. cutâneo femoral posterior.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-plexo-lombossacral-14",
+          "Descricao": "L4–S3: sai abaixo do piriforme; inerva os músculos posteriores da coxa",
+          "Item": "N. isquiático",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-810133bf5804.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os nervos periféricos não são modelados no BodyParts3D; M. piriforme e músculos posteriores da coxa (inervados) em vermelho (vista posterior). Localize: n. isquiático.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-plexo-lombossacral-15",
+          "Descricao": "Ramo do isquiático; contorna o colo da fíbula",
+          "Item": "N. fibular comum",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-6805f3a6ea84.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os nervos periféricos não são modelados no BodyParts3D; Fíbula e cabeça curta do bíceps femoral (trajeto) em vermelho (vista posterior). Localize: n. fibular comum.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-661ecc392669.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os nervos periféricos não são modelados no BodyParts3D; Fíbula e cabeça curta do bíceps femoral (trajeto) em vermelho (vista lateral direita). Localize: n. fibular comum.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-plexo-lombossacral-16",
+          "Descricao": "Inerva os músculos fibulares longo e curto",
+          "Item": "N. fibular superficial",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-2325006dc374.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os nervos periféricos não são modelados no BodyParts3D; Mm. fibulares longo e curto (inervados pelo nervo) em vermelho (vista lateral direita). Localize: n. fibular superficial.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-plexo-lombossacral-17",
+          "Descricao": "Inerva os músculos do compartimento anterior da perna",
+          "Item": "N. fibular profundo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-f8ea7fddc601.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os nervos periféricos não são modelados no BodyParts3D; Músculos anteriores da perna (inervados pelo nervo) em vermelho (vista anterior). Localize: n. fibular profundo.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-plexo-lombossacral-18",
+          "Descricao": "Ramo do isquiático; inerva os músculos posteriores da perna",
+          "Item": "N. tibial",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-b06568c8fba8.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os nervos periféricos não são modelados no BodyParts3D; Músculos posteriores da perna (inervados pelo nervo) em vermelho (vista posterior). Localize: n. tibial.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-plexo-lombossacral-19",
+          "Descricao": "Ramo sensitivo; desce entre as cabeças do gastrocnêmio, com a veia safena parva",
+          "Item": "N. sural",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-c397b80e71ab.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os nervos periféricos não são modelados no BodyParts3D; V. safena parva e gastrocnêmio (trajeto) em vermelho (vista posterior). Localize: n. sural.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-plexo-lombossacral-20",
+          "Descricao": "Ramo do tibial; inerva o abdutor do hálux e o flexor curto dos dedos",
+          "Item": "N. plantar medial",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-7b8c58afb9e9.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os nervos periféricos não são modelados no BodyParts3D; Mm. abdutor do hálux e flexor curto dos dedos (inervados) em vermelho (vista inferior). Localize: n. plantar medial.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-plexo-lombossacral-21",
+          "Descricao": "Ramo do tibial; inerva o quadrado plantar e o abdutor do dedo mínimo",
+          "Item": "N. plantar lateral",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-86e4ec3f0255.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os nervos periféricos não são modelados no BodyParts3D; M. abdutor do dedo mínimo (inervado pelo nervo) em vermelho (vista inferior). Localize: n. plantar lateral.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    }
+  ]
+}

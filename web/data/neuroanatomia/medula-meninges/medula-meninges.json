@@ -1,0 +1,686 @@
+{
+  "schema": "bp3d_roteiro_v1",
+  "grupos": [
+    {
+      "ID": "medula-espinal-morfologia-interna",
+      "Grupo": "Medula espinal – morfologia interna",
+      "itens": [
+        {
+          "id": "rot-medula-espinal-morfologia-interna-1",
+          "Descricao": "Substância cinzenta anterior (motora), no H medular",
+          "Item": "Coluna anterior",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-63311dbd8031.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: a medula espinal, suas raízes e gânglios não são modelados; a imagem mostra a coluna vertebral que os contém; Vértebra torácica (canal vertebral) em vermelho (vista superior). Localize: coluna anterior.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-medula-espinal-morfologia-interna-2",
+          "Descricao": "Substância cinzenta lateral, na medula torácica",
+          "Item": "Coluna lateral",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-63311dbd8031.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: a medula espinal, suas raízes e gânglios não são modelados; a imagem mostra a coluna vertebral que os contém; Vértebra torácica (canal vertebral) em vermelho (vista superior). Localize: coluna lateral.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-medula-espinal-morfologia-interna-3",
+          "Descricao": "Substância cinzenta posterior (sensitiva)",
+          "Item": "Coluna posterior",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-63311dbd8031.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: a medula espinal, suas raízes e gânglios não são modelados; a imagem mostra a coluna vertebral que os contém; Vértebra torácica (canal vertebral) em vermelho (vista superior). Localize: coluna posterior.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-medula-espinal-morfologia-interna-4",
+          "Descricao": "Substância branca entre a fissura mediana anterior e as raízes anteriores",
+          "Item": "Funículo anterior",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-63311dbd8031.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: a medula espinal, suas raízes e gânglios não são modelados; a imagem mostra a coluna vertebral que os contém; Vértebra torácica (canal vertebral) em vermelho (vista superior). Localize: funículo anterior.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-medula-espinal-morfologia-interna-5",
+          "Descricao": "Substância branca entre as raízes anteriores e posteriores",
+          "Item": "Funículo lateral",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-63311dbd8031.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: a medula espinal, suas raízes e gânglios não são modelados; a imagem mostra a coluna vertebral que os contém; Vértebra torácica (canal vertebral) em vermelho (vista superior). Localize: funículo lateral.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-medula-espinal-morfologia-interna-6",
+          "Descricao": "Substância branca entre o sulco mediano posterior e as raízes posteriores",
+          "Item": "Funículo posterior",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-63311dbd8031.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: a medula espinal, suas raízes e gânglios não são modelados; a imagem mostra a coluna vertebral que os contém; Vértebra torácica (canal vertebral) em vermelho (vista superior). Localize: funículo posterior.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-medula-espinal-morfologia-interna-7",
+          "Descricao": "Parte medial do funículo posterior",
+          "Item": "Fascículo grácil",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-63311dbd8031.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: a medula espinal, suas raízes e gânglios não são modelados; a imagem mostra a coluna vertebral que os contém; Vértebra torácica (canal vertebral) em vermelho (vista superior). Localize: fascículo grácil.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-medula-espinal-morfologia-interna-8",
+          "Descricao": "Parte lateral do funículo posterior, acima de T6",
+          "Item": "Fascículo cuneiforme",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-63311dbd8031.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: a medula espinal, suas raízes e gânglios não são modelados; a imagem mostra a coluna vertebral que os contém; Vértebra torácica (canal vertebral) em vermelho (vista superior). Localize: fascículo cuneiforme.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-medula-espinal-morfologia-interna-9",
+          "Descricao": "Fenda mediana da face anterior da medula",
+          "Item": "Fissura mediana anterior",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-63311dbd8031.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: a medula espinal, suas raízes e gânglios não são modelados; a imagem mostra a coluna vertebral que os contém; Vértebra torácica (canal vertebral) em vermelho (vista superior). Localize: fissura mediana anterior.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-medula-espinal-morfologia-interna-10",
+          "Descricao": "Sulco mediano da face posterior da medula",
+          "Item": "Sulco mediano posterior",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-63311dbd8031.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: a medula espinal, suas raízes e gânglios não são modelados; a imagem mostra a coluna vertebral que os contém; Vértebra torácica (canal vertebral) em vermelho (vista superior). Localize: sulco mediano posterior.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "medula-espinal-morfologia-externa",
+      "Grupo": "Medula espinal – morfologia externa",
+      "itens": [
+        {
+          "id": "rot-medula-espinal-morfologia-externa-1",
+          "Descricao": "Dilatação da medula de C3 a T1, origem do plexo braquial",
+          "Item": "Intumescência cervical",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-7024ce1a13b6.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: a medula espinal, suas raízes e gânglios não são modelados; a imagem mostra a coluna vertebral que os contém; Em vermelho: Vértebras cervicais e T1 (vista lateral direita).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-f6d32d1f254e.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: a medula espinal, suas raízes e gânglios não são modelados; a imagem mostra a coluna vertebral que os contém; Em vermelho: Vértebras cervicais e T1 (vista posterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-medula-espinal-morfologia-externa-2",
+          "Descricao": "Dilatação da medula de T9 a T12, origem do plexo lombossacral",
+          "Item": "Intumescência lombossacral",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-ec2cf380ed42.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: a medula espinal, suas raízes e gânglios não são modelados; a imagem mostra a coluna vertebral que os contém; Em vermelho: Vértebras T9 a T12 (vista lateral direita).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-290cee01f38a.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: a medula espinal, suas raízes e gânglios não são modelados; a imagem mostra a coluna vertebral que os contém; Em vermelho: Vértebras T9 a T12 (vista posterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-medula-espinal-morfologia-externa-3",
+          "Descricao": "Extremidade final da medula, em L1–L2",
+          "Item": "Cone medular",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-bb20e717f69c.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: a medula espinal, suas raízes e gânglios não são modelados; a imagem mostra a coluna vertebral que os contém; Em vermelho: Vértebras L1 e L2 (vista lateral direita).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-d18d068ae8cb.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: a medula espinal, suas raízes e gânglios não são modelados; a imagem mostra a coluna vertebral que os contém; Em vermelho: Vértebras L1 e L2 (vista posterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-medula-espinal-morfologia-externa-4",
+          "Descricao": "Raízes nervosas abaixo do cone medular",
+          "Item": "Cauda equina",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-f4e16ac5fc83.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: a medula espinal, suas raízes e gânglios não são modelados; a imagem mostra a coluna vertebral que os contém; Em vermelho: Vértebras lombares e sacro (vista posterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-d960a74c2a6f.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: a medula espinal, suas raízes e gânglios não são modelados; a imagem mostra a coluna vertebral que os contém; Em vermelho: Vértebras lombares e sacro (vista lateral direita).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-medula-espinal-morfologia-externa-5",
+          "Descricao": "União das raízes anterior e posterior; sai pelo forame intervertebral",
+          "Item": "Nervo espinal (misto)",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-2b3f33d54122.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: a medula espinal, suas raízes e gânglios não são modelados; a imagem mostra a coluna vertebral que os contém; Em vermelho: Vértebras C4 e C5 (forame intervertebral entre elas) (vista lateral direita).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-medula-espinal-morfologia-externa-6",
+          "Descricao": "Filamentos que saem do sulco lateral anterior da medula",
+          "Item": "Radículas anteriores",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-0d7d7a8d3300.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: a medula espinal, suas raízes e gânglios não são modelados; a imagem mostra a coluna vertebral que os contém; Em vermelho: Vértebra C5 (vista superior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-medula-espinal-morfologia-externa-7",
+          "Descricao": "Filamentos que entram pelo sulco lateral posterior da medula",
+          "Item": "Radículas posteriores",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-0d7d7a8d3300.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: a medula espinal, suas raízes e gânglios não são modelados; a imagem mostra a coluna vertebral que os contém; Em vermelho: Vértebra C5 (vista superior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-medula-espinal-morfologia-externa-8",
+          "Descricao": "Formada pelas radículas anteriores",
+          "Item": "Raiz anterior (motora)",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-2b3f33d54122.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: a medula espinal, suas raízes e gânglios não são modelados; a imagem mostra a coluna vertebral que os contém; Em vermelho: Vértebras C4 e C5 (vista lateral direita).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-medula-espinal-morfologia-externa-9",
+          "Descricao": "Formada pelas radículas posteriores; tem o gânglio sensitivo",
+          "Item": "Raiz posterior (sensitiva)",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-496d5cba6745.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: a medula espinal, suas raízes e gânglios não são modelados; a imagem mostra a coluna vertebral que os contém; Em vermelho: Vértebras C4 e C5 (vista posterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-medula-espinal-morfologia-externa-10",
+          "Descricao": "Dilatação da raiz posterior, no forame intervertebral",
+          "Item": "Gânglio sensitivo do nervo espinal",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-2b3f33d54122.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: a medula espinal, suas raízes e gânglios não são modelados; a imagem mostra a coluna vertebral que os contém; Em vermelho: Vértebras C4 e C5 (forame intervertebral) (vista lateral direita).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "meninges-parte-espinal",
+      "Grupo": "Meninges – parte espinal",
+      "itens": [
+        {
+          "id": "rot-meninges-parte-espinal-1",
+          "Descricao": "Meninge externa, espessa",
+          "Item": "Dura-máter",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-1089d7494c48.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: as meninges espinais não são modeladas; elas revestem a medula no canal vertebral; Vértebras lombares (canal vertebral) em vermelho (vista posterior). Localize: dura-máter.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-80640d9dad8a.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: as meninges espinais não são modeladas; elas revestem a medula no canal vertebral; Vértebras lombares (canal vertebral) em vermelho (vista superior). Localize: dura-máter.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-meninges-parte-espinal-2",
+          "Descricao": "Meninge intermédia, delicada",
+          "Item": "Aracnoide-máter",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-1089d7494c48.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: as meninges espinais não são modeladas; elas revestem a medula no canal vertebral; Vértebras lombares (canal vertebral) em vermelho (vista posterior). Localize: aracnoide-máter.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-80640d9dad8a.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: as meninges espinais não são modeladas; elas revestem a medula no canal vertebral; Vértebras lombares (canal vertebral) em vermelho (vista superior). Localize: aracnoide-máter.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-meninges-parte-espinal-3",
+          "Descricao": "Entre a dura-máter e o periósteo do canal vertebral; tem gordura e veias",
+          "Item": "Espaço extradural (peridural)",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-1089d7494c48.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: as meninges espinais não são modeladas; elas revestem a medula no canal vertebral; Vértebras lombares (canal vertebral) em vermelho (vista posterior). Localize: espaço extradural (peridural).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-80640d9dad8a.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: as meninges espinais não são modeladas; elas revestem a medula no canal vertebral; Vértebras lombares (canal vertebral) em vermelho (vista superior). Localize: espaço extradural (peridural).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-meninges-parte-espinal-4",
+          "Descricao": "Entre a aracnoide e a pia-máter; contém o líquor",
+          "Item": "Espaço subaracnóideo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-1089d7494c48.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: as meninges espinais não são modeladas; elas revestem a medula no canal vertebral; Vértebras lombares (canal vertebral) em vermelho (vista posterior). Localize: espaço subaracnóideo.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-80640d9dad8a.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: as meninges espinais não são modeladas; elas revestem a medula no canal vertebral; Vértebras lombares (canal vertebral) em vermelho (vista superior). Localize: espaço subaracnóideo.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-meninges-parte-espinal-5",
+          "Descricao": "Meninge interna, aderida à medula",
+          "Item": "Pia-máter",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-1089d7494c48.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: as meninges espinais não são modeladas; elas revestem a medula no canal vertebral; Vértebras lombares (canal vertebral) em vermelho (vista posterior). Localize: pia-máter.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-80640d9dad8a.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: as meninges espinais não são modeladas; elas revestem a medula no canal vertebral; Vértebras lombares (canal vertebral) em vermelho (vista superior). Localize: pia-máter.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-meninges-parte-espinal-6",
+          "Descricao": "Prolongamento da pia-máter do cone medular até o cóccix",
+          "Item": "Filamento terminal",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-bae5965e97ba.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: as meninges espinais não são modeladas; elas revestem a medula no canal vertebral; Sacro (o filamento termina no cóccix) em vermelho (vista posterior). Localize: filamento terminal.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-ea37aec7c092.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: as meninges espinais não são modeladas; elas revestem a medula no canal vertebral; Sacro (o filamento termina no cóccix) em vermelho (vista lateral direita). Localize: filamento terminal.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "meninges-parte-encefalica",
+      "Grupo": "Meninges – parte encefálica",
+      "itens": [
+        {
+          "id": "rot-meninges-parte-encefalica-1",
+          "Descricao": "Septo da dura-máter na fissura longitudinal, entre os hemisférios",
+          "Item": "Foice do cérebro",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-69797bebc54d.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: a foice do cérebro não é modelada; Hemisférios cerebrais (a foice fica entre eles) em vermelho (vista superior). Localize: foice do cérebro.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-b36af2991a72.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: a foice do cérebro não é modelada; Hemisférios cerebrais (a foice fica entre eles) em vermelho (vista anterior). Localize: foice do cérebro.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-meninges-parte-encefalica-2",
+          "Descricao": "Septo da dura-máter entre o cérebro e o cerebelo",
+          "Item": "Tentório do cerebelo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-3ae002da8e18.png",
+              "indicação": "Em vermelho: Tentório do cerebelo (vista lateral esquerda).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-7616a335630c.png",
+              "indicação": "Em vermelho: Tentório do cerebelo (vista superior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-meninges-parte-encefalica-3",
+          "Descricao": "Projeções da aracnoide nos seios da dura-máter; drenam o líquor",
+          "Item": "Granulações aracnóideas",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-1c9460118e8d.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: as granulações não são modeladas; Parietal (fovéolas granulares na face interna) em vermelho (vista superior). Localize: granulações aracnóideas.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-f923b0393b5b.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: as granulações não são modeladas; Parietal (fovéolas granulares na face interna) em vermelho (vista lateral esquerda). Localize: granulações aracnóideas.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-meninges-parte-encefalica-4",
+          "Descricao": "Meninge interna, aderida à superfície do encéfalo",
+          "Item": "Pia-máter",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-a99dba4c537d.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: a pia-máter não é modelada; Córtex do hemisfério direito (coberto pela pia-máter) em vermelho (vista lateral direita). Localize: pia-máter.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    }
+  ]
+}

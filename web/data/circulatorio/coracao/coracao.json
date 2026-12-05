@@ -1,0 +1,1274 @@
+{
+  "schema": "bp3d_roteiro_v1",
+  "grupos": [
+    {
+      "ID": "configuracao-externa-do-coracao",
+      "Grupo": "Configuração externa do coração",
+      "itens": [
+        {
+          "id": "rot-configuracao-externa-do-coracao-1",
+          "Descricao": "Face posterior, formada principalmente pelo átrio esquerdo",
+          "Item": "Base do coração",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-fe6705b69caa.png",
+              "indicação": "Paredes do coração em vermelho (vista posterior). Localize: base do coração.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-configuracao-externa-do-coracao-2",
+          "Descricao": "Extremidade formada pelo ventrículo esquerdo, voltada para a esquerda, para a frente e para baixo",
+          "Item": "Ápice do coração",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-9f459e27247a.png",
+              "indicação": "Paredes do coração em vermelho (vista anterolateral esquerda). Localize: ápice do coração.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-configuracao-externa-do-coracao-3",
+          "Descricao": "Face anterior, formada principalmente pelo ventrículo direito",
+          "Item": "Face esternocostal",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-a7064a394751.png",
+              "indicação": "Paredes do coração em vermelho (vista anterior). Localize: face esternocostal.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-1f9db4a9aff2.gif",
+              "indicação": "Paredes do coração em vermelho (animação giratória). Localize: face esternocostal.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-configuracao-externa-do-coracao-4",
+          "Descricao": "Face formada principalmente pelo ventrículo esquerdo",
+          "Item": "Face pulmonar ou esquerda",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-fb7bd6ee57f8.png",
+              "indicação": "Paredes do coração em vermelho (vista lateral esquerda). Localize: face pulmonar ou esquerda.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-configuracao-externa-do-coracao-5",
+          "Descricao": "Face inferior apoiada no diafragma",
+          "Item": "Face diafragmática",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-8087183fed96.png",
+              "indicação": "Paredes do coração em vermelho (vista inferior). Localize: face diafragmática.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-configuracao-externa-do-coracao-6",
+          "Descricao": "Margem formada pelo átrio direito",
+          "Item": "Margem direita do coração",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-a7064a394751.png",
+              "indicação": "Paredes do coração em vermelho (vista anterior). Localize: margem direita do coração.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-configuracao-externa-do-coracao-7",
+          "Descricao": "Sulco entre átrios e ventrículos, onde correm as artérias coronárias",
+          "Item": "Sulco coronário ou atrioventricular",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-3ed843a2d2da.png",
+              "indicação": "Artérias coronárias no sulco em vermelho (vista anterior). Localize: sulco coronário ou atrioventricular.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-configuracao-externa-do-coracao-8",
+          "Descricao": "Sulco anterior entre os ventrículos",
+          "Item": "Sulco interventricular anterior",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-a6961c948256.png",
+              "indicação": "Ramo interventricular anterior (corre no sulco) em vermelho (vista anterior). Localize: sulco interventricular anterior.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-configuracao-externa-do-coracao-9",
+          "Descricao": "Sulco posterior entre os ventrículos",
+          "Item": "Sulco interventricular posterior",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-860eb68e3138.png",
+              "indicação": "Ramo interventricular posterior (corre no sulco) em vermelho (vista inferior). Localize: sulco interventricular posterior.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "paredes-das-cavidades-cardiacas",
+      "Grupo": "Paredes das cavidades cardíacas",
+      "itens": [
+        {
+          "id": "rot-paredes-das-cavidades-cardiacas-1",
+          "Descricao": "Parede de uma cavidade cardíaca",
+          "Item": "Parede do átrio direito",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-28bc30114f3c.png",
+              "indicação": "Em vermelho: Parede do átrio direito (vista anterolateral direita).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-paredes-das-cavidades-cardiacas-2",
+          "Descricao": "Expansão anterior do átrio direito",
+          "Item": "Aurícula direita",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-28bc30114f3c.png",
+              "indicação": "Átrio direito em vermelho (vista anterolateral direita). Localize: aurícula direita.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-paredes-das-cavidades-cardiacas-3",
+          "Descricao": "Parede de uma cavidade cardíaca",
+          "Item": "Parede do átrio esquerdo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-fdb1fc02f12d.png",
+              "indicação": "Em vermelho: Parede do átrio esquerdo (vista posterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-paredes-das-cavidades-cardiacas-4",
+          "Descricao": "Expansão anterior do átrio esquerdo",
+          "Item": "Aurícula esquerda",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-44995ec6cdca.png",
+              "indicação": "Átrio esquerdo em vermelho (vista anterolateral esquerda). Localize: aurícula esquerda.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-paredes-das-cavidades-cardiacas-5",
+          "Descricao": "Parede de uma cavidade cardíaca",
+          "Item": "Parede do ventrículo direito",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-093f21dd19f8.png",
+              "indicação": "Em vermelho: Parede do ventrículo direito (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-paredes-das-cavidades-cardiacas-6",
+          "Descricao": "Parede de uma cavidade cardíaca",
+          "Item": "Parede do ventrículo esquerdo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-fea3fb49ae7c.png",
+              "indicação": "Em vermelho: Parede do ventrículo esquerdo (vista anterolateral esquerda).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "vasos-da-base",
+      "Grupo": "Vasos da base",
+      "itens": [
+        {
+          "id": "rot-vasos-da-base-1",
+          "Descricao": "Vaso da base do coração",
+          "Item": "Veia cava superior",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-7ccc87df5536.png",
+              "indicação": "Em vermelho: Veia cava superior (vista anterolateral direita).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-vasos-da-base-2",
+          "Descricao": "Vaso da base do coração",
+          "Item": "Veia cava inferior",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-1618244c0738.png",
+              "indicação": "Em vermelho: Veia cava inferior (vista posterolateral direita).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-vasos-da-base-3",
+          "Descricao": "Desemboca no átrio direito e recebe as veias do coração",
+          "Item": "Seio coronário",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-fcb2246f3f33.png",
+              "indicação": "Em vermelho: Seio coronário (vista inferior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-vasos-da-base-4",
+          "Descricao": "Sai do ventrículo direito e se divide nas artérias pulmonares",
+          "Item": "Tronco pulmonar",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-a55591cb981e.png",
+              "indicação": "Em vermelho: Tronco pulmonar (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-vasos-da-base-5",
+          "Descricao": "Vaso da base do coração",
+          "Item": "Artéria pulmonar direita",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-cedaf4e61e9a.png",
+              "indicação": "Em vermelho: Artéria pulmonar direita (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-vasos-da-base-6",
+          "Descricao": "Vaso da base do coração",
+          "Item": "Artéria pulmonar esquerda",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-21e597631574.png",
+              "indicação": "Em vermelho: Artéria pulmonar esquerda (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-vasos-da-base-7",
+          "Descricao": "Vaso da base do coração",
+          "Item": "Veias pulmonares direitas",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-b0afd260634d.png",
+              "indicação": "Em vermelho: Veias pulmonares direitas (vista posterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-vasos-da-base-8",
+          "Descricao": "Vaso da base do coração",
+          "Item": "Veias pulmonares esquerdas",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-856112d2da98.png",
+              "indicação": "Em vermelho: Veias pulmonares esquerdas (vista posterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-vasos-da-base-9",
+          "Descricao": "Vaso da base do coração",
+          "Item": "Aorta ascendente",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-48019cad7eb2.png",
+              "indicação": "Em vermelho: Aorta ascendente (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "pericardio",
+      "Grupo": "Pericárdio",
+      "itens": [
+        {
+          "id": "rot-pericardio-1",
+          "Descricao": "Saco fibroso externo que envolve o coração",
+          "Item": "Pericárdio fibroso",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-a7064a394751.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o pericárdio não é modelado no BodyParts3D; Coração em vermelho (vista anterior). Localize: pericárdio fibroso.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-pericardio-2",
+          "Descricao": "Membrana serosa com lâminas parietal e visceral",
+          "Item": "Pericárdio seroso",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-a7064a394751.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o pericárdio não é modelado no BodyParts3D; Coração em vermelho (vista anterior). Localize: pericárdio seroso.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-pericardio-3",
+          "Descricao": "Reveste internamente o pericárdio fibroso",
+          "Item": "Lâmina parietal do pericárdio seroso",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-a7064a394751.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o pericárdio não é modelado no BodyParts3D; Coração em vermelho (vista anterior). Localize: lâmina parietal do pericárdio seroso.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-pericardio-4",
+          "Descricao": "Reveste a superfície do coração",
+          "Item": "Lâmina visceral do pericárdio seroso (=epicárdio)",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-a7064a394751.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o pericárdio não é modelado no BodyParts3D; Coração em vermelho (vista anterior). Localize: lâmina visceral do pericárdio seroso (=epicárdio).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-pericardio-5",
+          "Descricao": "Espaço virtual entre as lâminas parietal e visceral",
+          "Item": "Cavidade do pericárdio",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-a7064a394751.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o pericárdio não é modelado no BodyParts3D; Coração em vermelho (vista anterior). Localize: cavidade do pericárdio.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "septos-do-coracao",
+      "Grupo": "Septos do coração",
+      "itens": [
+        {
+          "id": "rot-septos-do-coracao-1",
+          "Descricao": "Separa os átrios direito e esquerdo",
+          "Item": "Septo interatrial",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-a40efb1269c0.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: estrutura interna não modelada separadamente; Em vermelho: Paredes dos átrios (vista posterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-septos-do-coracao-2",
+          "Descricao": "Separa o átrio direito do ventrículo esquerdo",
+          "Item": "Septo atrioventricular",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-46ca80923f76.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: estrutura interna não modelada separadamente; Paredes do coração em vermelho (vista anterior). Localize: septo atrioventricular.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-septos-do-coracao-3",
+          "Descricao": "Separa os ventrículos",
+          "Item": "Septo interventricular",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-ca7bedac489e.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: estrutura interna não modelada separadamente; Em vermelho: Paredes dos ventrículos (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-septos-do-coracao-4",
+          "Descricao": "Parte fina e superior do septo interventricular",
+          "Item": "Porção membranácea do septo interventricular",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-ca7bedac489e.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: estrutura interna não modelada separadamente; Em vermelho: Paredes dos ventrículos (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-septos-do-coracao-5",
+          "Descricao": "Parte espessa do septo interventricular",
+          "Item": "Porção muscular do septo interventricular",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-ca7bedac489e.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: estrutura interna não modelada separadamente; Em vermelho: Paredes dos ventrículos (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "atrio-e-ventriculo-direitos",
+      "Grupo": "Átrio e ventrículo direitos",
+      "itens": [
+        {
+          "id": "rot-atrio-e-ventriculo-direitos-1",
+          "Descricao": "Cristas musculares da parede da aurícula direita",
+          "Item": "Músculos pectíneos",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-d3beda351c32.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: estrutura interna não modelada separadamente; Átrio direito em vermelho (vista anterolateral direita). Localize: músculos pectíneos.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-atrio-e-ventriculo-direitos-2",
+          "Descricao": "Crista que separa a parte lisa da parte com músculos pectíneos",
+          "Item": "Crista terminal",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-d3beda351c32.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: estrutura interna não modelada separadamente; Átrio direito em vermelho (vista anterolateral direita). Localize: crista terminal.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-atrio-e-ventriculo-direitos-3",
+          "Descricao": "Depressão do septo interatrial, resquício do forame oval",
+          "Item": "Fossa oval",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-d3beda351c32.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: estrutura interna não modelada separadamente; Átrio direito em vermelho (vista anterolateral direita). Localize: fossa oval.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-atrio-e-ventriculo-direitos-4",
+          "Descricao": "Feixes musculares da parede interna do ventrículo",
+          "Item": "Trabéculas cárneas do ventrículo direito",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-e05aa58849ef.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: estrutura interna não modelada separadamente; Ventrículo direito em vermelho (vista anterolateral direita). Localize: trabéculas cárneas do ventrículo direito.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-atrio-e-ventriculo-direitos-5",
+          "Descricao": "Valva entre átrio e ventrículo direitos, com três válvulas",
+          "Item": "Valva atrioventricular direita",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-621f5627f537.png",
+              "indicação": "Em vermelho: Valva atrioventricular direita (vista anterolateral direita).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-atrio-e-ventriculo-direitos-6",
+          "Descricao": "Filamentos que unem as válvulas aos músculos papilares",
+          "Item": "Cordas tendíneas do ventrículo direito",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-621f5627f537.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: estrutura interna não modelada separadamente; Valva tricúspide (onde se prendem) em vermelho (vista anterolateral direita). Localize: cordas tendíneas do ventrículo direito.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-atrio-e-ventriculo-direitos-7",
+          "Descricao": "Projeções musculares que ancoram as cordas tendíneas",
+          "Item": "Músculos papilares do ventrículo direito",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-e05aa58849ef.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: estrutura interna não modelada separadamente; Ventrículo direito em vermelho (vista anterolateral direita). Localize: músculos papilares do ventrículo direito.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-atrio-e-ventriculo-direitos-8",
+          "Descricao": "Feixe muscular do septo à base do músculo papilar anterior",
+          "Item": "Trabécula septomarginal",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-e05aa58849ef.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: estrutura interna não modelada separadamente; Ventrículo direito em vermelho (vista anterolateral direita). Localize: trabécula septomarginal.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-atrio-e-ventriculo-direitos-9",
+          "Descricao": "Valva semilunar na saída do ventrículo direito",
+          "Item": "Valva do tronco pulmonar",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-3c177315a359.png",
+              "indicação": "Em vermelho: Valva do tronco pulmonar (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "atrio-e-ventriculo-esquerdos",
+      "Grupo": "Átrio e ventrículo esquerdos",
+      "itens": [
+        {
+          "id": "rot-atrio-e-ventriculo-esquerdos-1",
+          "Descricao": "Prega do lado esquerdo do septo interatrial",
+          "Item": "Válvula do forame oval",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-8c3ca4eb4dfd.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: estrutura interna não modelada separadamente; Átrio esquerdo em vermelho (vista posterior). Localize: válvula do forame oval.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-atrio-e-ventriculo-esquerdos-2",
+          "Descricao": "Feixes musculares da parede interna do ventrículo",
+          "Item": "Trabéculas cárneas do ventrículo esquerdo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-a46d215a2d70.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: estrutura interna não modelada separadamente; Ventrículo esquerdo em vermelho (vista anterolateral esquerda). Localize: trabéculas cárneas do ventrículo esquerdo.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-atrio-e-ventriculo-esquerdos-3",
+          "Descricao": "Valva entre átrio e ventrículo esquerdos, com duas válvulas",
+          "Item": "Valva atrioventricular esquerda",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-55c3cf6f6d71.png",
+              "indicação": "Em vermelho: Valva atrioventricular esquerda (vista anterolateral esquerda).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-atrio-e-ventriculo-esquerdos-4",
+          "Descricao": "Filamentos que unem as válvulas aos músculos papilares",
+          "Item": "Cordas tendíneas do ventrículo esquerdo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-55c3cf6f6d71.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: estrutura interna não modelada separadamente; Valva mitral (onde se prendem) em vermelho (vista anterolateral esquerda). Localize: cordas tendíneas do ventrículo esquerdo.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-atrio-e-ventriculo-esquerdos-5",
+          "Descricao": "Projeções musculares que ancoram as cordas tendíneas",
+          "Item": "Músculos papilares do ventrículo esquerdo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-a46d215a2d70.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: estrutura interna não modelada separadamente; Ventrículo esquerdo em vermelho (vista anterolateral esquerda). Localize: músculos papilares do ventrículo esquerdo.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-atrio-e-ventriculo-esquerdos-6",
+          "Descricao": "Valva semilunar na saída do ventrículo esquerdo",
+          "Item": "Valva da aorta",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-49c72d06db75.png",
+              "indicação": "Em vermelho: Valva da aorta (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-atrio-e-ventriculo-esquerdos-7",
+          "Descricao": "Válvulas das valvas da aorta e do tronco pulmonar",
+          "Item": "Válvulas semilunares",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-dae6840eb4cd.png",
+              "indicação": "Em vermelho: Válvulas semilunares (vista anterossuperior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-atrio-e-ventriculo-esquerdos-8",
+          "Descricao": "Dilatações da raiz da aorta atrás de cada válvula semilunar",
+          "Item": "Seios da aorta",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-7fb7298ad071.png",
+              "indicação": "Valva da aorta e aorta ascendente em vermelho (vista anterolateral esquerda). Localize: seios da aorta.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "vascularizacao-cardiaca-arterias",
+      "Grupo": "Vascularização cardíaca — artérias",
+      "itens": [
+        {
+          "id": "rot-vascularizacao-cardiaca-arterias-1",
+          "Descricao": "Origina-se no seio direito da aorta e percorre o sulco coronário direito",
+          "Item": "A. coronária direita",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-4449a0bfd66f.png",
+              "indicação": "Em vermelho: A. coronária direita (vista anterolateral direita).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-vascularizacao-cardiaca-arterias-2",
+          "Descricao": "Ramo da coronária direita para o nó sinoatrial",
+          "Item": "Ramo do nó sinoatrial",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-4449a0bfd66f.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: ramo não modelado; A. coronária direita em vermelho (vista anterolateral direita). Localize: ramo do nó sinoatrial.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-vascularizacao-cardiaca-arterias-3",
+          "Descricao": "Ramo da coronária direita para a face anterior do ventrículo direito",
+          "Item": "Ramo ventricular anterior",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-6c662284599c.png",
+              "indicação": "Em vermelho: Ramo ventricular anterior (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-vascularizacao-cardiaca-arterias-4",
+          "Descricao": "Ramo da coronária direita ao longo da margem direita",
+          "Item": "Ramo marginal direito",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-fc2ad5fbe365.png",
+              "indicação": "Em vermelho: Ramo marginal direito (vista anterolateral direita).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-vascularizacao-cardiaca-arterias-5",
+          "Descricao": "Ramo no sulco interventricular posterior",
+          "Item": "Ramo interventricular posterior",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-860eb68e3138.png",
+              "indicação": "Em vermelho: Ramo interventricular posterior (vista inferior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-vascularizacao-cardiaca-arterias-6",
+          "Descricao": "Ramo para a face diafragmática do ventrículo esquerdo",
+          "Item": "Ramo posterior do ventrículo esquerdo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-5552d2085558.png",
+              "indicação": "Em vermelho: Ramo posterior do ventrículo esquerdo (vista inferior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-vascularizacao-cardiaca-arterias-7",
+          "Descricao": "Origina-se no seio esquerdo da aorta",
+          "Item": "A. coronária esquerda",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-dad03ea70ec8.png",
+              "indicação": "Em vermelho: A. coronária esquerda (vista anterolateral esquerda).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-vascularizacao-cardiaca-arterias-8",
+          "Descricao": "Ramo da coronária esquerda no sulco interventricular anterior",
+          "Item": "Ramo interventricular anterior",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-a6961c948256.png",
+              "indicação": "Em vermelho: Ramo interventricular anterior (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-vascularizacao-cardiaca-arterias-9",
+          "Descricao": "Ramo diagonal para a parede lateral do ventrículo esquerdo",
+          "Item": "Ramo ventricular lateral",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-cec4bb108d65.png",
+              "indicação": "Em vermelho: Ramo ventricular lateral (vista anterolateral esquerda).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-vascularizacao-cardiaca-arterias-10",
+          "Descricao": "Ramo da coronária esquerda no sulco coronário esquerdo",
+          "Item": "Ramo circunflexo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-0f61ecaf7594.png",
+              "indicação": "Em vermelho: Ramo circunflexo (vista lateral esquerda).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-vascularizacao-cardiaca-arterias-11",
+          "Descricao": "Ramo do circunflexo ao longo da margem esquerda",
+          "Item": "Ramo marginal esquerdo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-0f61ecaf7594.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: ramo não modelado; Ramo circunflexo (origem do marginal esquerdo) em vermelho (vista lateral esquerda). Localize: ramo marginal esquerdo.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "vascularizacao-cardiaca-veias",
+      "Grupo": "Vascularização cardíaca — veias",
+      "itens": [
+        {
+          "id": "rot-vascularizacao-cardiaca-veias-1",
+          "Descricao": "Acompanha o ramo interventricular anterior",
+          "Item": "V. interventricular anterior (=v. cardíaca magna)",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-38d3511bf568.png",
+              "indicação": "Em vermelho: V. interventricular anterior (=v. cardíaca magna) (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-vascularizacao-cardiaca-veias-2",
+          "Descricao": "Acompanha o ramo marginal esquerdo",
+          "Item": "Veia marginal esquerda",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-f9557e6bec0b.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: vaso não modelado; V. cardíaca magna (onde desemboca) em vermelho (vista lateral esquerda). Localize: veia marginal esquerda.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-vascularizacao-cardiaca-veias-3",
+          "Descricao": "Coletor das veias do coração no sulco coronário posterior",
+          "Item": "Seio coronário",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-d5596e4db3bc.png",
+              "indicação": "Em vermelho: Seio coronário (vista inferior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-vascularizacao-cardiaca-veias-4",
+          "Descricao": "Drena a face diafragmática do ventrículo esquerdo",
+          "Item": "V. posterior do ventrículo esquerdo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-cea307d2b173.png",
+              "indicação": "Em vermelho: V. posterior do ventrículo esquerdo (vista inferior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-vascularizacao-cardiaca-veias-5",
+          "Descricao": "Acompanha o ramo interventricular posterior",
+          "Item": "V. interventricular posterior (v. cardíaca média)",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-880498a92e9e.png",
+              "indicação": "Em vermelho: V. interventricular posterior (v. cardíaca média) (vista inferior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    }
+  ]
+}

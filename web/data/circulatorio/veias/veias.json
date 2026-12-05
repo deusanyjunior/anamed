@@ -1,0 +1,797 @@
+{
+  "schema": "bp3d_roteiro_v1",
+  "grupos": [
+    {
+      "ID": "veias-da-cabeca-e-do-pescoco",
+      "Grupo": "Veias da cabeça e do pescoço",
+      "itens": [
+        {
+          "id": "rot-veias-da-cabeca-e-do-pescoco-1",
+          "Descricao": "Início da V. facial junto ao ângulo medial do olho",
+          "Item": "V. angular",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-991fa9e6f607.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: vaso não modelado; Maxila e nasal direitos (trajeto) em vermelho (vista anterior). Localize: V. angular.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-veias-da-cabeca-e-do-pescoco-2",
+          "Descricao": "Drena a face para a V. jugular interna",
+          "Item": "V. facial",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-4222f7be16f6.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: vaso não modelado; V. jugular interna direita e mandíbula em vermelho (vista lateral direita). Localize: V. facial.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-veias-da-cabeca-e-do-pescoco-3",
+          "Descricao": "Acompanha a artéria homônima, anterior à orelha",
+          "Item": "V. temporal superficial",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-d9ab77e2fc19.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: vaso não modelado; Temporal direito (trajeto) em vermelho (vista lateral direita). Localize: V. temporal superficial.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-veias-da-cabeca-e-do-pescoco-4",
+          "Descricao": "Formada atrás do ramo da mandíbula",
+          "Item": "V. retromandibular",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-30722622ada8.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: vaso não modelado; Mandíbula (a veia fica atrás do ramo) em vermelho (vista lateral direita). Localize: V. retromandibular.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-veias-da-cabeca-e-do-pescoco-5",
+          "Descricao": "Veia superficial do pescoço sobre o esternocleidomastóideo",
+          "Item": "V. jugular externa",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-789dab2a959f.png",
+              "indicação": "Em vermelho: V. jugular externa (vista lateral direita).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-veias-da-cabeca-e-do-pescoco-6",
+          "Descricao": "Grande veia profunda do pescoço que drena o encéfalo",
+          "Item": "V. jugular interna",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-027e1362b0dc.png",
+              "indicação": "Em vermelho: V. jugular interna (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-veias-da-cabeca-e-do-pescoco-7",
+          "Descricao": "Drena a glândula tireoide para a jugular interna",
+          "Item": "V. tireóidea superior",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-d8a6482dbf06.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: vaso não modelado; V. jugular interna direita e cartilagem tireóidea em vermelho (vista anterior). Localize: V. tireóidea superior.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-veias-da-cabeca-e-do-pescoco-8",
+          "Descricao": "Drena a tireoide para as braquiocefálicas",
+          "Item": "V. tireóidea inferior",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-8e2cac0410d6.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: vaso não modelado; Vv. braquiocefálicas e cartilagem tireóidea em vermelho (vista anterior). Localize: V. tireóidea inferior.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "veias-do-membro-superior",
+      "Grupo": "Veias do membro superior",
+      "itens": [
+        {
+          "id": "rot-veias-do-membro-superior-1",
+          "Descricao": "Rede superficial do dorso da mão",
+          "Item": "Rede venosa dorsal da mão",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-38e265273339.png",
+              "indicação": "Em vermelho: Rede venosa dorsal da mão (vista posterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-veias-do-membro-superior-2",
+          "Descricao": "Veia superficial lateral do membro superior",
+          "Item": "V. cefálica",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-9f7a1d1a0ab2.png",
+              "indicação": "Em vermelho: V. cefálica (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-b62859fc5fce.gif",
+              "indicação": "Em vermelho: V. cefálica (animação giratória).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-veias-do-membro-superior-3",
+          "Descricao": "Veia superficial medial do membro superior",
+          "Item": "V. basílica",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-7d84bbd0ba13.png",
+              "indicação": "Em vermelho: V. basílica (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-veias-do-membro-superior-4",
+          "Descricao": "Comunica as veias cefálica e basílica na fossa cubital",
+          "Item": "V. intermédia do cotovelo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-4bdaa82b07bd.png",
+              "indicação": "Em vermelho: V. intermédia do cotovelo (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-veias-do-membro-superior-5",
+          "Descricao": "Veias profundas que acompanham a A. ulnar",
+          "Item": "Vv. ulnares",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-3e47414feb03.png",
+              "indicação": "Em vermelho: Vv. ulnares (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-veias-do-membro-superior-6",
+          "Descricao": "Veias profundas que acompanham a A. radial",
+          "Item": "Vv. radiais",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-2d1af960a04b.png",
+              "indicação": "Em vermelho: Vv. radiais (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-veias-do-membro-superior-7",
+          "Descricao": "Veias profundas que acompanham a A. braquial",
+          "Item": "Vv. braquiais",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-897630b24c31.png",
+              "indicação": "Em vermelho: Vv. braquiais (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-veias-do-membro-superior-8",
+          "Descricao": "Continuação das veias braquiais e basílica",
+          "Item": "V. axilar",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-2054463577ab.png",
+              "indicação": "Em vermelho: V. axilar (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-veias-do-membro-superior-9",
+          "Descricao": "Continuação da V. axilar",
+          "Item": "V. subclávia",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-489e42e70325.png",
+              "indicação": "Em vermelho: V. subclávia (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "veias-do-torax",
+      "Grupo": "Veias do tórax",
+      "itens": [
+        {
+          "id": "rot-veias-do-torax-1",
+          "Descricao": "Formadas pela união da jugular interna com a subclávia",
+          "Item": "Vv. braquiocefálicas direita e esquerda",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-9f0f2d2075ed.png",
+              "indicação": "Em vermelho: Vv. braquiocefálicas direita e esquerda (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-veias-do-torax-2",
+          "Descricao": "Formada pela união das braquiocefálicas",
+          "Item": "V. cava superior",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-96dd85897629.png",
+              "indicação": "Em vermelho: V. cava superior (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-veias-do-torax-3",
+          "Descricao": "Drenam os espaços intercostais para os sistemas ázigo e hemiázigo",
+          "Item": "Vv. intercostais posteriores direitas e esquerdas",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-b11b8e96de01.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: vaso não modelado; Vv. ázigo e hemiázigo (onde desembocam) em vermelho (vista anterolateral direita). Localize: Vv. intercostais posteriores direitas e esquerdas.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-veias-do-torax-4",
+          "Descricao": "Veia do lado esquerdo da coluna que cruza para a ázigo",
+          "Item": "V. hemiázigo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-35d4a0f09a00.png",
+              "indicação": "Em vermelho: V. hemiázigo (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-veias-do-torax-5",
+          "Descricao": "Veia do lado direito da coluna que desemboca na cava superior",
+          "Item": "V. ázigo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-89da94822ba7.png",
+              "indicação": "Em vermelho: V. ázigo (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "veias-do-membro-inferior",
+      "Grupo": "Veias do membro inferior",
+      "itens": [
+        {
+          "id": "rot-veias-do-membro-inferior-1",
+          "Descricao": "Arco superficial do dorso do pé",
+          "Item": "Arco venoso dorsal do pé",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-6fe8b85e9d14.png",
+              "indicação": "Em vermelho: Arco venoso dorsal do pé (vista superior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-veias-do-membro-inferior-2",
+          "Descricao": "Veia superficial posterior da perna",
+          "Item": "V. safena parva",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-7c469bf999f2.png",
+              "indicação": "Em vermelho: V. safena parva (vista posterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-veias-do-membro-inferior-3",
+          "Descricao": "Veia superficial medial do membro inferior",
+          "Item": "V. safena magna",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-13bf5b5e6847.png",
+              "indicação": "Em vermelho: V. safena magna (vista anterolateral esquerda).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-959dfe48cc48.gif",
+              "indicação": "Em vermelho: V. safena magna (animação giratória).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-veias-do-membro-inferior-4",
+          "Descricao": "Veias profundas do compartimento anterior da perna",
+          "Item": "Vv. tibiais anteriores",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-e79bdc1c1ba3.png",
+              "indicação": "Em vermelho: Vv. tibiais anteriores (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-veias-do-membro-inferior-5",
+          "Descricao": "Veias profundas do compartimento posterior da perna",
+          "Item": "Vv. tibiais posteriores",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-4ba8a666dd43.png",
+              "indicação": "Em vermelho: Vv. tibiais posteriores (vista posterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-veias-do-membro-inferior-6",
+          "Descricao": "Veias profundas junto à fíbula",
+          "Item": "Vv. fibulares",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-8a94132000d4.png",
+              "indicação": "Em vermelho: Vv. fibulares (vista posterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-veias-do-membro-inferior-7",
+          "Descricao": "Veia da fossa poplítea",
+          "Item": "V. poplítea",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-5ec696a92fed.png",
+              "indicação": "Em vermelho: V. poplítea (vista posterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-veias-do-membro-inferior-8",
+          "Descricao": "Continuação da V. poplítea na coxa",
+          "Item": "V. femoral",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-864f1dff0d75.png",
+              "indicação": "Em vermelho: V. femoral (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-veias-do-membro-inferior-9",
+          "Descricao": "Tributária profunda da V. femoral",
+          "Item": "V. femoral profunda",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-a5c102e1dd17.png",
+              "indicação": "Em vermelho: V. femoral profunda (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "veias-da-pelve-e-do-abdome",
+      "Grupo": "Veias da pelve e do abdome",
+      "itens": [
+        {
+          "id": "rot-veias-da-pelve-e-do-abdome-1",
+          "Descricao": "Continuação da V. femoral na pelve",
+          "Item": "V. ilíaca externa",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-7e154175538e.png",
+              "indicação": "Em vermelho: V. ilíaca externa (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-veias-da-pelve-e-do-abdome-2",
+          "Descricao": "Drena a pelve",
+          "Item": "V. ilíaca interna",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-17f365cfa851.png",
+              "indicação": "Em vermelho: V. ilíaca interna (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-veias-da-pelve-e-do-abdome-3",
+          "Descricao": "Unem-se para formar a cava inferior",
+          "Item": "Vv. ilíacas comuns direita e esquerda",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-939496200ba4.png",
+              "indicação": "Em vermelho: Vv. ilíacas comuns direita e esquerda (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-veias-da-pelve-e-do-abdome-4",
+          "Descricao": "Grande veia que leva o sangue do abdome e dos membros inferiores ao átrio direito",
+          "Item": "V. cava inferior",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-ee3f22beddf1.png",
+              "indicação": "Em vermelho: V. cava inferior (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-veias-da-pelve-e-do-abdome-5",
+          "Descricao": "Drenam os rins para a cava inferior",
+          "Item": "Vv. renais direita e esquerda",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-33359edc38ef.png",
+              "indicação": "Em vermelho: Vv. renais direita e esquerda (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-veias-da-pelve-e-do-abdome-6",
+          "Descricao": "Drenam testículos ou ovários (modelo masculino: Vv. testiculares)",
+          "Item": "Vv. gonadais direita e esquerda",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-7ad5ceb878e9.png",
+              "indicação": "Em vermelho: Vv. gonadais direita e esquerda (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "sistema-porta-hepatico",
+      "Grupo": "Sistema porta-hepático",
+      "itens": [
+        {
+          "id": "rot-sistema-porta-hepatico-1",
+          "Descricao": "Drena o colo esquerdo e o reto",
+          "Item": "V. mesentérica inferior",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-389d5578feae.png",
+              "indicação": "Em vermelho: V. mesentérica inferior (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-sistema-porta-hepatico-2",
+          "Descricao": "Drena o baço e recebe a mesentérica inferior",
+          "Item": "V. esplênica",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-97c697843bf0.png",
+              "indicação": "Em vermelho: V. esplênica (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-sistema-porta-hepatico-3",
+          "Descricao": "Drena o intestino delgado e o colo direito",
+          "Item": "V. mesentérica superior",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-9b17443068a0.png",
+              "indicação": "Em vermelho: V. mesentérica superior (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-sistema-porta-hepatico-4",
+          "Descricao": "Formada pela união da esplênica com a mesentérica superior; leva sangue ao fígado",
+          "Item": "V. porta",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-db49c230474f.png",
+              "indicação": "Em vermelho: V. porta (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    }
+  ]
+}

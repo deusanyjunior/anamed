@@ -34,3 +34,10 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+# roteiros, ferramentas locais e anotações
+*.docx
+*.pdf
+/tools/
+/databases/
+/TODO
+databases

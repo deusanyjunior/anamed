@@ -1,0 +1,2027 @@
+{
+  "schema": "bp3d_roteiro_v1",
+  "grupos": [
+    {
+      "ID": "face-superolateral-do-hemisferio-cerebral",
+      "Grupo": "Face superolateral do hemisfério cerebral",
+      "itens": [
+        {
+          "id": "rot-face-superolateral-do-hemisferio-cerebral-1",
+          "Descricao": "Separa os lobos frontal e parietal",
+          "Item": "Sulco central (fissura de Rolando)",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-38ccf09a9ce8.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os sulcos não são modelados separadamente; o sulco fica entre os giros destacados; Giros pré-central e pós-central em vermelho (vista lateral direita). Localize: sulco central (fissura de Rolando).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-5c8599000050.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os sulcos não são modelados separadamente; o sulco fica entre os giros destacados; Giros pré-central e pós-central em vermelho (vista superior). Localize: sulco central (fissura de Rolando).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-face-superolateral-do-hemisferio-cerebral-2",
+          "Descricao": "Separa o lobo temporal dos lobos frontal e parietal",
+          "Item": "Sulco lateral (fissura de Sylvius)",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-250e02f8e5a2.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os sulcos não são modelados separadamente; o sulco fica entre os giros destacados; Giros temporal superior e frontal inferior em vermelho (vista lateral direita). Localize: sulco lateral (fissura de Sylvius).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "lobo-frontal",
+      "Grupo": "Lobo frontal",
+      "itens": [
+        {
+          "id": "rot-lobo-frontal-1",
+          "Descricao": "Limite anterior do giro pré-central",
+          "Item": "Sulco pré-central",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-d94c60bf7196.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os sulcos não são modelados separadamente; o sulco fica entre os giros destacados; Giros pré-central e frontal médio em vermelho (vista lateral direita). Localize: sulco pré-central.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-lobo-frontal-2",
+          "Descricao": "Área motora primária, à frente do sulco central",
+          "Item": "Giro pré-central",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-15f9277459a8.png",
+              "indicação": "Em vermelho: Giro pré-central (vista lateral direita).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-c8b2b21da5a3.png",
+              "indicação": "Em vermelho: Giro pré-central (vista superior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-lobo-frontal-3",
+          "Descricao": "Giro mais alto do lobo frontal",
+          "Item": "Giro frontal superior",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-2e255da8b7ea.png",
+              "indicação": "Em vermelho: Giro frontal superior (vista lateral direita).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-244e65c0c173.png",
+              "indicação": "Em vermelho: Giro frontal superior (vista superior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-lobo-frontal-4",
+          "Descricao": "Separa os giros frontais superior e médio",
+          "Item": "Sulco frontal superior",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-329c4ca8ffff.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os sulcos não são modelados separadamente; o sulco fica entre os giros destacados; Giros frontais superior e médio em vermelho (vista lateral direita). Localize: sulco frontal superior.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-a3ef44d69160.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os sulcos não são modelados separadamente; o sulco fica entre os giros destacados; Giros frontais superior e médio em vermelho (vista superior). Localize: sulco frontal superior.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-lobo-frontal-5",
+          "Descricao": "Giro entre os sulcos frontais superior e inferior",
+          "Item": "Giro frontal médio",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-8dea5f46a336.png",
+              "indicação": "Em vermelho: Giro frontal médio (vista lateral direita).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-lobo-frontal-6",
+          "Descricao": "Separa os giros frontais médio e inferior",
+          "Item": "Sulco frontal inferior",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-727e9078d3f9.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os sulcos não são modelados separadamente; o sulco fica entre os giros destacados; Giros frontais médio e inferior em vermelho (vista lateral direita). Localize: sulco frontal inferior.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-lobo-frontal-7",
+          "Descricao": "Giro dividido pelos ramos do sulco lateral em partes orbital, triangular e opercular",
+          "Item": "Giro frontal inferior, partes",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-74a831626eea.png",
+              "indicação": "Em vermelho: Giro frontal inferior, partes (vista lateral direita).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-lobo-frontal-8",
+          "Descricao": "Parte anterior e inferior do giro frontal inferior",
+          "Item": "Orbital",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-74a831626eea.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: as partes do giro não são separadas; Giro frontal inferior em vermelho (vista lateral direita). Localize: orbital.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-5f653ba36714.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: as partes do giro não são separadas; Giro frontal inferior em vermelho (vista anterolateral direita). Localize: orbital.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-lobo-frontal-9",
+          "Descricao": "Parte média do giro frontal inferior, entre os ramos anterior e ascendente do sulco lateral",
+          "Item": "Triangular",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-74a831626eea.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: as partes do giro não são separadas; Giro frontal inferior em vermelho (vista lateral direita). Localize: triangular.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-lobo-frontal-10",
+          "Descricao": "Parte posterior do giro frontal inferior, à frente do giro pré-central",
+          "Item": "Opercular",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-ab86d9f3b57d.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: as partes do giro não são separadas; Giro frontal inferior em vermelho (vista lateral direita). Localize: opercular.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "lobo-parietal",
+      "Grupo": "Lobo parietal",
+      "itens": [
+        {
+          "id": "rot-lobo-parietal-1",
+          "Descricao": "Limite posterior do giro pós-central",
+          "Item": "Sulco pós-central",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-655ffea1364f.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os sulcos não são modelados separadamente; o sulco fica entre os giros destacados; Giro pós-central e lóbulos parietais em vermelho (vista lateral direita). Localize: sulco pós-central.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-lobo-parietal-2",
+          "Descricao": "Área somestésica primária, atrás do sulco central",
+          "Item": "Giro pós-central",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-1c7bf8c96ca5.png",
+              "indicação": "Em vermelho: Giro pós-central (vista lateral direita).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-b0340ac08d70.png",
+              "indicação": "Em vermelho: Giro pós-central (vista superior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-lobo-parietal-3",
+          "Descricao": "Acima do sulco intraparietal",
+          "Item": "Lóbulo parietal superior",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-021ef1fede6f.png",
+              "indicação": "Em vermelho: Lóbulo parietal superior (vista lateral direita).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-67f06d5a6831.png",
+              "indicação": "Em vermelho: Lóbulo parietal superior (vista superior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-lobo-parietal-4",
+          "Descricao": "Abaixo do sulco intraparietal; formado pelos giros supramarginal e angular",
+          "Item": "Lóbulo parietal inferior",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-7069b3cf382a.png",
+              "indicação": "Em vermelho: Giros supramarginal e angular (lóbulo parietal inferior) (vista lateral direita).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-lobo-parietal-5",
+          "Descricao": "Curva-se em torno da extremidade do ramo posterior do sulco lateral",
+          "Item": "Giro supramarginal",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-c91e69707ca0.png",
+              "indicação": "Em vermelho: Giro supramarginal (vista lateral direita).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-lobo-parietal-6",
+          "Descricao": "Curva-se em torno da extremidade do sulco temporal superior",
+          "Item": "Giro angular",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-024d65453c66.png",
+              "indicação": "Em vermelho: Giro angular (vista lateral direita).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "lobo-occipital",
+      "Grupo": "Lobo occipital",
+      "itens": [
+        {
+          "id": "rot-lobo-occipital-1",
+          "Descricao": "Giros da face lateral do lobo occipital",
+          "Item": "Giros occipitais",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-c8c64f5f42e2.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os giros occipitais não são separados; Lobo occipital em vermelho (vista lateral direita). Localize: giros occipitais.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-2889132a8722.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os giros occipitais não são separados; Lobo occipital em vermelho (vista posterior). Localize: giros occipitais.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "lobo-temporal",
+      "Grupo": "Lobo temporal",
+      "itens": [
+        {
+          "id": "rot-lobo-temporal-1",
+          "Descricao": "Abaixo do sulco lateral",
+          "Item": "Giro temporal superior",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-98972fff44b8.png",
+              "indicação": "Em vermelho: Giro temporal superior (vista lateral direita).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-lobo-temporal-2",
+          "Descricao": "Separa os giros temporais superior e médio",
+          "Item": "Sulco temporal superior",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-ae81040c5d4f.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os sulcos não são modelados separadamente; o sulco fica entre os giros destacados; Giros temporais superior e médio em vermelho (vista lateral direita). Localize: sulco temporal superior.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-lobo-temporal-3",
+          "Descricao": "Entre os sulcos temporais superior e inferior",
+          "Item": "Giro temporal médio",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-ffbf1a929675.png",
+              "indicação": "Em vermelho: Giro temporal médio (vista lateral direita).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-lobo-temporal-4",
+          "Descricao": "Separa os giros temporais médio e inferior",
+          "Item": "Sulco temporal inferior",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-a9a72f9450fd.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os sulcos não são modelados separadamente; o sulco fica entre os giros destacados; Giros temporais médio e inferior em vermelho (vista lateral direita). Localize: sulco temporal inferior.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-d018079c3bf3.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os sulcos não são modelados separadamente; o sulco fica entre os giros destacados; Giros temporais médio e inferior em vermelho (vista inferior). Localize: sulco temporal inferior.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-lobo-temporal-5",
+          "Descricao": "Margem inferolateral do lobo temporal",
+          "Item": "Giro temporal inferior",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-d0da228ac7b6.png",
+              "indicação": "Em vermelho: Giro temporal inferior (vista lateral direita).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-0935749541d1.png",
+              "indicação": "Em vermelho: Giro temporal inferior (vista inferior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-lobo-temporal-6",
+          "Descricao": "Na face superior do giro temporal superior, dentro do sulco lateral (área auditiva)",
+          "Item": "Giros temporais transversos",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-e58bfcb061a1.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: este giro não é modelado separadamente; Giro temporal superior em vermelho (vista lateral direita). Localize: giros temporais transversos.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-559e6dd471e2.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: este giro não é modelado separadamente; Giro temporal superior em vermelho (vista superior). Localize: giros temporais transversos.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "lobo-insular",
+      "Grupo": "Lobo insular",
+      "itens": [
+        {
+          "id": "rot-lobo-insular-1",
+          "Descricao": "Lobo escondido no fundo do sulco lateral, coberto pelos opérculos",
+          "Item": "Lobo insular",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-03b164c8df9e.png",
+              "indicação": "Em vermelho: Lobo insular (vista lateral direita).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-c6182599ca02.png",
+              "indicação": "Em vermelho: Lobo insular (vista anterolateral direita).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-lobo-insular-2",
+          "Descricao": "Giros da parte anterior da ínsula",
+          "Item": "Giros curtos",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-03b164c8df9e.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os giros da ínsula não são separados; Ínsula em vermelho (vista lateral direita). Localize: giros curtos.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-lobo-insular-3",
+          "Descricao": "Giro da parte posterior da ínsula",
+          "Item": "Giro longo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-03b164c8df9e.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os giros da ínsula não são separados; Ínsula em vermelho (vista lateral direita). Localize: giro longo.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "faces-medial-e-inferior-do-hemisferio-cerebral",
+      "Grupo": "Faces medial e inferior do hemisfério cerebral",
+      "itens": [
+        {
+          "id": "rot-faces-medial-e-inferior-do-hemisferio-cerebral-1",
+          "Descricao": "Parte medial do giro frontal superior",
+          "Item": "Giro frontal superior (giro frontal medial)",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-b9854490e754.png",
+              "indicação": "Em vermelho: Giro frontal superior (giro frontal medial) (vista lateral esquerda).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-faces-medial-e-inferior-do-hemisferio-cerebral-2",
+          "Descricao": "Acima do giro do cíngulo",
+          "Item": "Sulco do cíngulo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-df11f4f9b07f.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os sulcos não são modelados separadamente; o sulco fica entre os giros destacados; Giros do cíngulo e frontal superior em vermelho (vista lateral esquerda). Localize: sulco do cíngulo.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-faces-medial-e-inferior-do-hemisferio-cerebral-3",
+          "Descricao": "Contorna o corpo caloso",
+          "Item": "Giro do cíngulo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-0e2ba04e8de0.png",
+              "indicação": "Em vermelho: Giro do cíngulo (vista lateral esquerda).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-faces-medial-e-inferior-do-hemisferio-cerebral-4",
+          "Descricao": "Entre o corpo caloso e o giro do cíngulo",
+          "Item": "Sulco do corpo caloso",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-ed48e56487c2.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os sulcos não são modelados separadamente; o sulco fica entre os giros destacados; Corpo caloso e giro do cíngulo em vermelho (vista lateral esquerda). Localize: sulco do corpo caloso.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-faces-medial-e-inferior-do-hemisferio-cerebral-5",
+          "Descricao": "Continuação medial dos giros pré e pós-central",
+          "Item": "Lóbulo paracentral",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-a1dd3e289b0d.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o lóbulo paracentral não é separado; ele continua os giros destacados na face medial; Giros pré-central e pós-central em vermelho (vista lateral esquerda). Localize: lóbulo paracentral.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-567c558e3ec1.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o lóbulo paracentral não é separado; ele continua os giros destacados na face medial; Giros pré-central e pós-central em vermelho (vista superior). Localize: lóbulo paracentral.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-faces-medial-e-inferior-do-hemisferio-cerebral-6",
+          "Descricao": "Sobe até a margem superior atrás do lóbulo paracentral",
+          "Item": "Ramo marginal do sulco do cíngulo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-03010cb78127.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os sulcos não são modelados separadamente; o sulco fica entre os giros destacados; Giro do cíngulo e lobo parietal em vermelho (vista lateral esquerda). Localize: ramo marginal do sulco do cíngulo.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-faces-medial-e-inferior-do-hemisferio-cerebral-7",
+          "Descricao": "Área do lobo parietal na face medial, à frente do sulco parietoccipital",
+          "Item": "Pré-cúneo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-69e03b35fd95.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: este giro não é modelado separadamente; Lobo parietal em vermelho (vista lateral esquerda). Localize: pré-cúneo.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-faces-medial-e-inferior-do-hemisferio-cerebral-8",
+          "Descricao": "Separa os lobos parietal e occipital na face medial",
+          "Item": "Sulco parietoccipital",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-20c9d344e573.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os sulcos não são modelados separadamente; o sulco fica entre os giros destacados; Lobos parietal e occipital em vermelho (vista lateral esquerda). Localize: sulco parietoccipital.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-faces-medial-e-inferior-do-hemisferio-cerebral-9",
+          "Descricao": "Área do lobo occipital entre os sulcos parietoccipital e calcarino",
+          "Item": "Cúneo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-5734ea262a4b.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: este giro não é modelado separadamente; Lobo occipital em vermelho (vista lateral esquerda). Localize: cúneo.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-faces-medial-e-inferior-do-hemisferio-cerebral-10",
+          "Descricao": "Sulco do lobo occipital na face medial (área visual)",
+          "Item": "Sulco calcarino",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-5734ea262a4b.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os sulcos não são modelados separadamente; o sulco fica entre os giros destacados; Lobo occipital em vermelho (vista lateral esquerda). Localize: sulco calcarino.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-faces-medial-e-inferior-do-hemisferio-cerebral-11",
+          "Descricao": "Abaixo do sulco calcarino; continua-se com o giro para-hipocampal",
+          "Item": "Giro occipitotemporal medial",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-be3a14ce05dd.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: este giro não é modelado separadamente; Lobo occipital e giro para-hipocampal em vermelho (vista lateral esquerda). Localize: giro occipitotemporal medial.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-d91669bb028c.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: este giro não é modelado separadamente; Lobo occipital e giro para-hipocampal em vermelho (vista inferior). Localize: giro occipitotemporal medial.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-faces-medial-e-inferior-do-hemisferio-cerebral-12",
+          "Descricao": "Giro medial da face inferior do lobo temporal",
+          "Item": "Giro para-hipocampal",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-6dfeedfe1bf4.png",
+              "indicação": "Em vermelho: Giro para-hipocampal (vista lateral esquerda).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-0e6c3c9a233a.png",
+              "indicação": "Em vermelho: Giro para-hipocampal (vista inferior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-faces-medial-e-inferior-do-hemisferio-cerebral-13",
+          "Descricao": "Extremidade anterior recurvada do giro para-hipocampal",
+          "Item": "Unco",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-6dfeedfe1bf4.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o unco não é separado; Giro para-hipocampal em vermelho (vista lateral esquerda). Localize: unco.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-0e6c3c9a233a.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o unco não é separado; Giro para-hipocampal em vermelho (vista inferior). Localize: unco.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-faces-medial-e-inferior-do-hemisferio-cerebral-14",
+          "Descricao": "Separa os giros para-hipocampal e occipitotemporal lateral",
+          "Item": "Sulco colateral",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-50f46a215624.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os sulcos não são modelados separadamente; o sulco fica entre os giros destacados; Giros para-hipocampal e fusiforme em vermelho (vista inferior). Localize: sulco colateral.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-faces-medial-e-inferior-do-hemisferio-cerebral-15",
+          "Descricao": "Continuação anterior do sulco colateral, lateral ao unco",
+          "Item": "Sulco rinal",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-b3be6e9acf05.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os sulcos não são modelados separadamente; o sulco fica entre os giros destacados; Giros para-hipocampal e fusiforme em vermelho (vista anteroinferior). Localize: sulco rinal.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-faces-medial-e-inferior-do-hemisferio-cerebral-16",
+          "Descricao": "Giro fusiforme, entre os sulcos colateral e occipitotemporal",
+          "Item": "Giro occipitotemporal lateral",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-b6b45fbc9f40.png",
+              "indicação": "Em vermelho: Giro occipitotemporal lateral (vista inferior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-faces-medial-e-inferior-do-hemisferio-cerebral-17",
+          "Descricao": "Separa os giros occipitotemporal lateral e temporal inferior",
+          "Item": "Sulco occipitotemporal",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-501a4124b1ca.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os sulcos não são modelados separadamente; o sulco fica entre os giros destacados; Giros fusiforme e temporal inferior em vermelho (vista inferior). Localize: sulco occipitotemporal.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-faces-medial-e-inferior-do-hemisferio-cerebral-18",
+          "Descricao": "Sulco da face orbital do lobo frontal onde ficam o bulbo e o trato olfatórios",
+          "Item": "Sulco olfatório",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-fb19cda375fd.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os sulcos não são modelados separadamente; o sulco fica entre os giros destacados; Lobo frontal em vermelho (vista inferior). Localize: sulco olfatório.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-faces-medial-e-inferior-do-hemisferio-cerebral-19",
+          "Descricao": "Ficam no sulco olfatório, na face inferior do lobo frontal",
+          "Item": "Trato olfatório e bulbo olfatório",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-fb19cda375fd.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o bulbo e o trato olfatórios não são modelados; Lobo frontal em vermelho (vista inferior). Localize: trato olfatório e bulbo olfatório.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-faces-medial-e-inferior-do-hemisferio-cerebral-20",
+          "Descricao": "Giro medial ao sulco olfatório",
+          "Item": "Giro reto",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-fb19cda375fd.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: este giro não é modelado separadamente; Lobo frontal em vermelho (vista inferior). Localize: giro reto.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-faces-medial-e-inferior-do-hemisferio-cerebral-21",
+          "Descricao": "Giros da face orbital do lobo frontal, lateral ao sulco olfatório",
+          "Item": "Giros orbitais",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-47cd0a8c15ec.png",
+              "indicação": "Em vermelho: Giros orbitais (vista inferior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "comissuras-fornice-e-ventriculo-lateral",
+      "Grupo": "Comissuras, fórnice e ventrículo lateral",
+      "itens": [
+        {
+          "id": "rot-comissuras-fornice-e-ventriculo-lateral-1",
+          "Descricao": "Maior comissura do telencéfalo",
+          "Item": "Corpo caloso (rostro, joelho, tronco e esplênio)",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-1c7a301e3253.png",
+              "indicação": "Corpo caloso em vermelho (vista lateral esquerda). Localize: corpo caloso (rostro, joelho, tronco e esplênio). Partes de anterior para posterior: rostro, joelho, tronco e esplênio.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-comissuras-fornice-e-ventriculo-lateral-2",
+          "Descricao": "Feixe de fibras na lâmina terminal, à frente da coluna do fórnice",
+          "Item": "Comissura anterior",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-4beef16c1af7.png",
+              "indicação": "Em vermelho: Comissura anterior (vista lateral esquerda).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-ece52554ae0c.png",
+              "indicação": "Em vermelho: Comissura anterior (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-comissuras-fornice-e-ventriculo-lateral-3",
+          "Descricao": "Parede anterior do III ventrículo",
+          "Item": "Lâmina terminal",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-8c6ac59d0e5e.png",
+              "indicação": "Em vermelho: Lâmina terminal (vista lateral esquerda).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-comissuras-fornice-e-ventriculo-lateral-4",
+          "Descricao": "Área abaixo do rostro do corpo caloso, à frente da lâmina terminal",
+          "Item": "Área septal",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-3efa7498f2eb.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: a área septal não é separada; Septo e lâmina terminal em vermelho (vista lateral esquerda). Localize: área septal.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-comissuras-fornice-e-ventriculo-lateral-5",
+          "Descricao": "Feixe arqueado de fibras sob o corpo caloso",
+          "Item": "Fórnice (coluna, corpo, comissura e pilar ou perna)",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-e1860e2ca5ec.png",
+              "indicação": "Fórnice em vermelho (vista lateral esquerda). Localize: fórnice (coluna, corpo, comissura e pilar ou perna).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-e8ffc061ca7c.png",
+              "indicação": "Fórnice em vermelho (vista superior). Localize: fórnice (coluna, corpo, comissura e pilar ou perna).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-comissuras-fornice-e-ventriculo-lateral-6",
+          "Descricao": "Lâmina entre o corpo caloso e o fórnice, separa os ventrículos laterais",
+          "Item": "Septo pelúcido",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-f77f1beb5fda.png",
+              "indicação": "Em vermelho: Septo pelúcido (vista lateral esquerda).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-comissuras-fornice-e-ventriculo-lateral-7",
+          "Descricao": "Cavidade do hemisfério cerebral",
+          "Item": "Ventrículo lateral",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-b3fe799a7649.png",
+              "indicação": "Em vermelho: Ventrículo lateral (vista lateral esquerda).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-d1c19b91a2b5.png",
+              "indicação": "Em vermelho: Ventrículo lateral (vista superior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-comissuras-fornice-e-ventriculo-lateral-8",
+          "Descricao": "Comunica o ventrículo lateral com o III ventrículo",
+          "Item": "Forame interventricular",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-e6eb8f430ba4.png",
+              "indicação": "Em vermelho: Forame interventricular (vista lateral esquerda).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-comissuras-fornice-e-ventriculo-lateral-9",
+          "Descricao": "Parte do ventrículo lateral no lobo frontal",
+          "Item": "Corno frontal (anterior)",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-b3fe799a7649.png",
+              "indicação": "Ventrículo lateral em vermelho (vista lateral esquerda). Localize: corno frontal (anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-d1c19b91a2b5.png",
+              "indicação": "Ventrículo lateral em vermelho (vista superior). Localize: corno frontal (anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-comissuras-fornice-e-ventriculo-lateral-10",
+          "Descricao": "Parte do ventrículo lateral no lobo occipital",
+          "Item": "Corno occipital (posterior)",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-b3fe799a7649.png",
+              "indicação": "Ventrículo lateral em vermelho (vista lateral esquerda). Localize: corno occipital (posterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-d1c19b91a2b5.png",
+              "indicação": "Ventrículo lateral em vermelho (vista superior). Localize: corno occipital (posterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-comissuras-fornice-e-ventriculo-lateral-11",
+          "Descricao": "Parte do ventrículo lateral no lobo temporal",
+          "Item": "Corno temporal (inferior)",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-b3fe799a7649.png",
+              "indicação": "Ventrículo lateral em vermelho (vista lateral esquerda). Localize: corno temporal (inferior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-5fd61dbf9c40.png",
+              "indicação": "Ventrículo lateral em vermelho (vista inferior). Localize: corno temporal (inferior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-comissuras-fornice-e-ventriculo-lateral-12",
+          "Descricao": "Produz o líquor no ventrículo lateral",
+          "Item": "Plexo corióideo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-86ab62eed2df.png",
+              "indicação": "Em vermelho: Plexo corióideo (vista lateral esquerda).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-comissuras-fornice-e-ventriculo-lateral-13",
+          "Descricao": "Eminência no assoalho do corno temporal",
+          "Item": "Hipocampo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-b0a73a3dd226.png",
+              "indicação": "Em vermelho: Hipocampo (vista lateral esquerda).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-f9864dede15d.png",
+              "indicação": "Em vermelho: Hipocampo (vista inferior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "nucleos-da-base",
+      "Grupo": "Núcleos da base",
+      "itens": [
+        {
+          "id": "rot-nucleos-da-base-1",
+          "Descricao": "Núcleo em forma de C junto ao ventrículo lateral",
+          "Item": "Núcleo caudado",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-25c0acc95694.png",
+              "indicação": "Em vermelho: Núcleo caudado (vista lateral direita).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-e7c1775bdf99.png",
+              "indicação": "Em vermelho: Núcleo caudado (vista superior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-nucleos-da-base-2",
+          "Descricao": "Formado pelo putame e pelo globo pálido",
+          "Item": "Núcleo lentiforme",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-bd28b1b9dda0.png",
+              "indicação": "Em vermelho: Putame e globo pálido (núcleo lentiforme) (vista lateral direita).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-a00d412d93b1.png",
+              "indicação": "Em vermelho: Putame e globo pálido (núcleo lentiforme) (vista superior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-nucleos-da-base-3",
+          "Descricao": "Parte lateral do núcleo lentiforme",
+          "Item": "Putame",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-20b511c72147.png",
+              "indicação": "Em vermelho: Putame (vista lateral direita).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-d28ceb92d9bc.png",
+              "indicação": "Em vermelho: Putame (vista superior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-nucleos-da-base-4",
+          "Descricao": "Parte medial do núcleo lentiforme",
+          "Item": "Globo pálido",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-e11a943ffd36.png",
+              "indicação": "Em vermelho: Globo pálido (vista lateral direita).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-57b59cce5d90.png",
+              "indicação": "Em vermelho: Globo pálido (vista superior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-nucleos-da-base-5",
+          "Descricao": "Lâmina de substância cinzenta entre o putame e a ínsula",
+          "Item": "Claustro",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-99ed9ff0e51b.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o claustro não é modelado; ele fica entre o putame e a ínsula; Putame e ínsula em vermelho (vista lateral direita). Localize: claustro.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-1c3ae3ca2ffe.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o claustro não é modelado; ele fica entre o putame e a ínsula; Putame e ínsula em vermelho (vista superior). Localize: claustro.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-nucleos-da-base-6",
+          "Descricao": "Núcleo no lobo temporal, à frente do corno temporal",
+          "Item": "Corpo amigdaloide",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-a2308858cd01.png",
+              "indicação": "Em vermelho: Corpo amigdaloide (vista lateral direita).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-9b41fee8ed21.png",
+              "indicação": "Em vermelho: Corpo amigdaloide (vista superior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-nucleos-da-base-7",
+          "Descricao": "Substância branca entre o tálamo, o caudado e o lentiforme",
+          "Item": "Cápsula interna",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-8c4807dec662.png",
+              "indicação": "Em vermelho: Cápsula interna (vista lateral direita).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-5ecfeebf65fb.png",
+              "indicação": "Em vermelho: Cápsula interna (vista superior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-nucleos-da-base-8",
+          "Descricao": "Substância branca entre o putame e o claustro",
+          "Item": "Cápsula externa",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-99ed9ff0e51b.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: a cápsula externa não é modelada; ela fica lateral ao putame; Putame e ínsula em vermelho (vista lateral direita). Localize: cápsula externa.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-1c3ae3ca2ffe.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: a cápsula externa não é modelada; ela fica lateral ao putame; Putame e ínsula em vermelho (vista superior). Localize: cápsula externa.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-nucleos-da-base-9",
+          "Descricao": "Substância branca entre o claustro e a ínsula",
+          "Item": "Cápsula extrema",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-52ec76110eec.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: a cápsula extrema não é modelada; ela fica medial à ínsula; Putame e ínsula em vermelho (vista anterior). Localize: cápsula extrema.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-1c3ae3ca2ffe.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: a cápsula extrema não é modelada; ela fica medial à ínsula; Putame e ínsula em vermelho (vista superior). Localize: cápsula extrema.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "diencefalo",
+      "Grupo": "Diencéfalo",
+      "itens": [
+        {
+          "id": "rot-diencefalo-1",
+          "Descricao": "Epitálamo: glândula mediana acima dos colículos superiores",
+          "Item": "Glândula pineal",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-da815489e1dd.png",
+              "indicação": "Em vermelho: Glândula pineal (vista lateral esquerda).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-30e5583e093d.png",
+              "indicação": "Em vermelho: Glândula pineal (vista posterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-diencefalo-2",
+          "Descricao": "Epitálamo: área triangular à frente da pineal",
+          "Item": "Trígono habenular",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-d68f1b8d1f53.png",
+              "indicação": "Em vermelho: Habênula (trígono habenular) (vista lateral esquerda).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-7c769e0659f1.png",
+              "indicação": "Em vermelho: Habênula (trígono habenular) (vista posterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-diencefalo-3",
+          "Descricao": "Massa de substância cinzenta de cada lado do III ventrículo",
+          "Item": "Tálamo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-4716fd043ed5.png",
+              "indicação": "Em vermelho: Tálamo (vista lateral esquerda).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-5695aba535f7.png",
+              "indicação": "Em vermelho: Tálamo (vista superior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-diencefalo-4",
+          "Descricao": "Extremidade anterior do tálamo",
+          "Item": "Tubérculo anterior do tálamo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-4716fd043ed5.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o tubérculo não é separado; Tálamo em vermelho (vista lateral esquerda). Localize: tubérculo anterior do tálamo.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-5695aba535f7.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o tubérculo não é separado; Tálamo em vermelho (vista superior). Localize: tubérculo anterior do tálamo.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-diencefalo-5",
+          "Descricao": "Extremidade posterior do tálamo",
+          "Item": "Pulvinar do tálamo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-4716fd043ed5.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o pulvinar não é separado; Tálamo em vermelho (vista lateral esquerda). Localize: pulvinar do tálamo.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-d64407a92550.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o pulvinar não é separado; Tálamo em vermelho (vista posterior). Localize: pulvinar do tálamo.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-diencefalo-6",
+          "Descricao": "Ponte de substância cinzenta que une os dois tálamos pelo III ventrículo",
+          "Item": "Aderência intertalâmica",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-bc76569fc518.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: a aderência não é modelada; Tálamos e III ventrículo em vermelho (vista lateral esquerda). Localize: aderência intertalâmica.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-0a6ecd527229.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: a aderência não é modelada; Tálamos e III ventrículo em vermelho (vista anterior). Localize: aderência intertalâmica.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-diencefalo-7",
+          "Descricao": "Metatálamo: relé da via auditiva",
+          "Item": "Corpo geniculado medial",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-940c50fab9c9.png",
+              "indicação": "Em vermelho: Corpo geniculado medial (vista lateral direita).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-0e922ef8a9e9.png",
+              "indicação": "Em vermelho: Corpo geniculado medial (vista posterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-diencefalo-8",
+          "Descricao": "Metatálamo: relé da via visual",
+          "Item": "Corpo geniculado lateral",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-81decf19b47e.png",
+              "indicação": "Em vermelho: Corpo geniculado lateral (vista lateral direita).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-2faa9b73fbe0.png",
+              "indicação": "Em vermelho: Corpo geniculado lateral (vista inferior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-diencefalo-9",
+          "Descricao": "Hipotálamo: eminências atrás do túber cinéreo",
+          "Item": "Corpo mamilar",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-7a44169aba53.png",
+              "indicação": "Em vermelho: Corpo mamilar (vista lateral esquerda).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-35e5866931e0.png",
+              "indicação": "Em vermelho: Corpo mamilar (vista inferior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-diencefalo-10",
+          "Descricao": "Hipotálamo: cruzamento das fibras nasais dos nervos ópticos",
+          "Item": "Quiasma óptico",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-4bc89255cec8.png",
+              "indicação": "Em vermelho: Quiasma óptico (vista lateral esquerda).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-06c6f124ec0b.png",
+              "indicação": "Em vermelho: Quiasma óptico (vista inferior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-diencefalo-11",
+          "Descricao": "Continua o quiasma até o corpo geniculado lateral",
+          "Item": "Trato óptico",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-91d891821e6c.png",
+              "indicação": "Em vermelho: Trato óptico (vista lateral esquerda).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-4a3c91bf4298.png",
+              "indicação": "Em vermelho: Trato óptico (vista inferior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-diencefalo-12",
+          "Descricao": "Segundo nervo craniano; termina no quiasma",
+          "Item": "Nervo óptico",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-ed57fec5eead.png",
+              "indicação": "Em vermelho: Nervo óptico (vista lateral esquerda).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-1349d68dcb21.png",
+              "indicação": "Em vermelho: Nervo óptico (vista inferior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-diencefalo-13",
+          "Descricao": "Cavidade mediana do diencéfalo",
+          "Item": "Terceiro ventrículo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-47428c7b067f.png",
+              "indicação": "Em vermelho: Terceiro ventrículo (vista lateral esquerda).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-diencefalo-14",
+          "Descricao": "Na parede do III ventrículo, separa o tálamo do hipotálamo",
+          "Item": "Sulco hipotalâmico",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-498da7e0a1cb.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: os sulcos não são modelados separadamente; o sulco fica entre os giros destacados; Tálamo e hipotálamo em vermelho (vista lateral esquerda). Localize: sulco hipotalâmico.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-diencefalo-15",
+          "Descricao": "Comunica o III ventrículo com cada ventrículo lateral",
+          "Item": "Forame interventricular",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-6758276dcff0.png",
+              "indicação": "Em vermelho: Forame interventricular (vista lateral esquerda).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-diencefalo-16",
+          "Descricao": "Produz o líquor; no III ventrículo fica no teto",
+          "Item": "Plexo corióideo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-b111c2fbbacb.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o plexo corióideo do III ventrículo não é modelado; ele continua o dos ventrículos laterais pelo forame interventricular; Plexo corióideo dos ventrículos laterais em vermelho (vista lateral esquerda). Localize: plexo corióideo.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    }
+  ]
+}

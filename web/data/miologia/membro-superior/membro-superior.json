@@ -1,0 +1,980 @@
+{
+  "schema": "bp3d_roteiro_v1",
+  "grupos": [
+    {
+      "ID": "musculos-do-ombro",
+      "Grupo": "Músculos do ombro",
+      "itens": [
+        {
+          "id": "rot-musculos-do-ombro-1",
+          "Descricao": "Músculo que recobre o ombro; abduz o braço",
+          "Item": "M. deltoide",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-c1ee889e8643.png",
+              "indicação": "Em vermelho: M. deltoide (partes clavicular, acromial e espinal) (vista lateral direita).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-66c259ab8b4a.png",
+              "indicação": "Em vermelho: M. deltoide (partes clavicular, acromial e espinal) (vista posterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-musculos-do-ombro-2",
+          "Descricao": "Ocupa a fossa supraespinal; participa do manguito rotador",
+          "Item": "M. supraespinal",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-4515cb5c6c03.png",
+              "indicação": "Em vermelho: M. supraespinal (vista posterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-musculos-do-ombro-3",
+          "Descricao": "Ocupa a fossa infraespinal; participa do manguito rotador",
+          "Item": "M. infraespinal",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-57d412415f9a.png",
+              "indicação": "Em vermelho: M. infraespinal (vista posterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-musculos-do-ombro-4",
+          "Descricao": "Da margem lateral da escápula ao úmero; não faz parte do manguito rotador",
+          "Item": "M. redondo maior",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-3aabdaae6b35.png",
+              "indicação": "Em vermelho: M. redondo maior (vista posterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-musculos-do-ombro-5",
+          "Descricao": "Da margem lateral da escápula ao tubérculo maior; participa do manguito rotador",
+          "Item": "M. redondo menor",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-53ab93db694b.png",
+              "indicação": "Em vermelho: M. redondo menor (vista posterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-musculos-do-ombro-6",
+          "Descricao": "Ocupa a fossa subescapular; participa do manguito rotador",
+          "Item": "M. subescapular",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-92acea9c914b.png",
+              "indicação": "Em vermelho: M. subescapular (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "compartimento-anterior-do-braco",
+      "Grupo": "Compartimento anterior do braço",
+      "itens": [
+        {
+          "id": "rot-compartimento-anterior-do-braco-1",
+          "Descricao": "Músculo de duas cabeças; flexor do cotovelo e supinador",
+          "Item": "M. bíceps braquial",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-1ef4d8680bf4.png",
+              "indicação": "Em vermelho: M. bíceps braquial (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-e3a59ceed56b.gif",
+              "indicação": "Em vermelho: M. bíceps braquial (animação giratória).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-compartimento-anterior-do-braco-2",
+          "Descricao": "Origina-se no tubérculo supraglenoidal",
+          "Item": "Cabeça longa do bíceps braquial",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-5c66505e56e3.png",
+              "indicação": "Em vermelho: Cabeça longa do bíceps braquial (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-compartimento-anterior-do-braco-3",
+          "Descricao": "Origina-se no processo coracoide",
+          "Item": "Cabeça curta do bíceps braquial",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-234c97341677.png",
+              "indicação": "Em vermelho: Cabeça curta do bíceps braquial (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-compartimento-anterior-do-braco-4",
+          "Descricao": "Profundo ao bíceps; principal flexor do cotovelo",
+          "Item": "M. braquial",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-237dca8a3066.png",
+              "indicação": "Em vermelho: M. braquial (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-compartimento-anterior-do-braco-5",
+          "Descricao": "Do processo coracoide ao corpo do úmero",
+          "Item": "M. coracobraquial",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-e852fd5c152e.png",
+              "indicação": "Em vermelho: M. coracobraquial (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "compartimento-posterior-do-braco",
+      "Grupo": "Compartimento posterior do braço",
+      "itens": [
+        {
+          "id": "rot-compartimento-posterior-do-braco-1",
+          "Descricao": "Músculo de três cabeças; extensor do cotovelo",
+          "Item": "M. tríceps braquial",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-29c30023b87b.png",
+              "indicação": "Em vermelho: M. tríceps braquial (vista posterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-compartimento-posterior-do-braco-2",
+          "Descricao": "Origina-se no tubérculo infraglenoidal",
+          "Item": "Cabeça longa do tríceps braquial",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-cb4efd95804e.png",
+              "indicação": "Em vermelho: Cabeça longa do tríceps braquial (vista posterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-compartimento-posterior-do-braco-3",
+          "Descricao": "Origina-se na face posterior do úmero, acima do sulco do nervo radial",
+          "Item": "Cabeça lateral do tríceps braquial",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-51dfd949e4c2.png",
+              "indicação": "Em vermelho: Cabeça lateral do tríceps braquial (vista posterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-compartimento-posterior-do-braco-4",
+          "Descricao": "Origina-se na face posterior do úmero, abaixo do sulco do nervo radial",
+          "Item": "Cabeça medial do tríceps braquial",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-987fa0731ff3.png",
+              "indicação": "Em vermelho: Cabeça medial do tríceps braquial (vista posterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-5d505bd2c004.png",
+              "indicação": "Em vermelho: Cabeça medial do tríceps braquial (vista lateral esquerda).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "antebraco-anterior-musculos-superficiais",
+      "Grupo": "Antebraço anterior — músculos superficiais",
+      "itens": [
+        {
+          "id": "rot-antebraco-anterior-musculos-superficiais-1",
+          "Descricao": "Prona o antebraço",
+          "Item": "M. pronador redondo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-a94eb8331176.png",
+              "indicação": "Em vermelho: M. pronador redondo (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-antebraco-anterior-musculos-superficiais-2",
+          "Descricao": "Flexiona e abduz a mão",
+          "Item": "M. flexor radial do carpo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-2b0e22d3c60d.png",
+              "indicação": "Em vermelho: M. flexor radial do carpo (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-antebraco-anterior-musculos-superficiais-3",
+          "Descricao": "Tensiona a aponeurose palmar",
+          "Item": "M. palmar longo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-bf51978b5a5a.png",
+              "indicação": "Em vermelho: M. palmar longo (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-antebraco-anterior-musculos-superficiais-4",
+          "Descricao": "Flexiona e aduz a mão",
+          "Item": "M. flexor ulnar do carpo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-fe0775442e4a.png",
+              "indicação": "Em vermelho: M. flexor ulnar do carpo (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-antebraco-anterior-musculos-superficiais-5",
+          "Descricao": "Flexiona as falanges médias; seus 4 tendões passam pelo túnel do carpo",
+          "Item": "M. flexor superficial dos dedos",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-a4ef289dabec.png",
+              "indicação": "Em vermelho: M. flexor superficial dos dedos (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "antebraco-anterior-musculos-profundos",
+      "Grupo": "Antebraço anterior — músculos profundos",
+      "itens": [
+        {
+          "id": "rot-antebraco-anterior-musculos-profundos-1",
+          "Descricao": "Flexiona as falanges distais; seus 4 tendões passam pelo túnel do carpo",
+          "Item": "M. flexor profundo dos dedos",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-e6419edbbac7.png",
+              "indicação": "Em vermelho: M. flexor profundo dos dedos (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-antebraco-anterior-musculos-profundos-2",
+          "Descricao": "Flexiona o polegar; seu tendão passa pelo túnel do carpo",
+          "Item": "M. flexor longo do polegar",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-30f2135fd0ea.png",
+              "indicação": "Em vermelho: M. flexor longo do polegar (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-antebraco-anterior-musculos-profundos-3",
+          "Descricao": "Músculo quadrangular distal; prona o antebraço",
+          "Item": "M. pronador quadrado",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-b01879984def.png",
+              "indicação": "Em vermelho: M. pronador quadrado (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "antebraco-posterior-musculos-superficiais",
+      "Grupo": "Antebraço posterior — músculos superficiais",
+      "itens": [
+        {
+          "id": "rot-antebraco-posterior-musculos-superficiais-1",
+          "Descricao": "Flexiona o cotovelo com o antebraço em posição neutra",
+          "Item": "M. braquiorradial",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-b26f82f9b5fc.png",
+              "indicação": "Em vermelho: M. braquiorradial (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-c166e535853f.png",
+              "indicação": "Em vermelho: M. braquiorradial (vista lateral direita).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-antebraco-posterior-musculos-superficiais-2",
+          "Descricao": "Estende e abduz a mão",
+          "Item": "M. extensor radial longo do carpo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-a5a7cf1c96d3.png",
+              "indicação": "Em vermelho: M. extensor radial longo do carpo (vista lateral direita).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-antebraco-posterior-musculos-superficiais-3",
+          "Descricao": "Estende e abduz a mão",
+          "Item": "M. extensor radial curto do carpo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-09cca44f8f04.png",
+              "indicação": "Em vermelho: M. extensor radial curto do carpo (vista lateral direita).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-antebraco-posterior-musculos-superficiais-4",
+          "Descricao": "Estende os dedos",
+          "Item": "M. extensor dos dedos",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-a0a385a3656f.png",
+              "indicação": "Em vermelho: M. extensor dos dedos (vista posterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-antebraco-posterior-musculos-superficiais-5",
+          "Descricao": "Estende o dedo mínimo",
+          "Item": "M. extensor do dedo mínimo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-d15330704000.png",
+              "indicação": "Em vermelho: M. extensor do dedo mínimo (vista posterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-antebraco-posterior-musculos-superficiais-6",
+          "Descricao": "Estende e aduz a mão",
+          "Item": "M. extensor ulnar do carpo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-a1f559ebe2b7.png",
+              "indicação": "Em vermelho: M. extensor ulnar do carpo (vista posterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "antebraco-posterior-musculos-profundos",
+      "Grupo": "Antebraço posterior — músculos profundos",
+      "itens": [
+        {
+          "id": "rot-antebraco-posterior-musculos-profundos-1",
+          "Descricao": "Supina o antebraço",
+          "Item": "M. supinador",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-a23fe3c70240.png",
+              "indicação": "Em vermelho: M. supinador (vista posterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-antebraco-posterior-musculos-profundos-2",
+          "Descricao": "Abduz o polegar",
+          "Item": "M. abdutor longo do polegar",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-0971a7db6354.png",
+              "indicação": "Em vermelho: M. abdutor longo do polegar (vista posterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-antebraco-posterior-musculos-profundos-3",
+          "Descricao": "Estende a falange proximal do polegar",
+          "Item": "M. extensor curto do polegar",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-dbd7db62ebec.png",
+              "indicação": "Em vermelho: M. extensor curto do polegar (vista posterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-antebraco-posterior-musculos-profundos-4",
+          "Descricao": "Estende a falange distal do polegar",
+          "Item": "M. extensor longo do polegar",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-b256d2ef7fdb.png",
+              "indicação": "Em vermelho: M. extensor longo do polegar (vista posterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-antebraco-posterior-musculos-profundos-5",
+          "Descricao": "Estende o dedo indicador",
+          "Item": "M. extensor do indicador",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-f827bcd2fb1d.png",
+              "indicação": "Em vermelho: M. extensor do indicador (vista posterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "musculos-da-mao",
+      "Grupo": "Músculos da mão",
+      "itens": [
+        {
+          "id": "rot-musculos-da-mao-1",
+          "Descricao": "Aduzem os dedos",
+          "Item": "Mm. interósseos palmares",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-c91cf81acd54.png",
+              "indicação": "Em vermelho: Mm. interósseos palmares (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-musculos-da-mao-2",
+          "Descricao": "Abduzem os dedos",
+          "Item": "Mm. interósseos dorsais",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-3a735c6a89a6.png",
+              "indicação": "Em vermelho: Mm. interósseos dorsais (vista posterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-musculos-da-mao-3",
+          "Descricao": "Flexionam as articulações metacarpofalângicas e estendem as interfalângicas",
+          "Item": "Mm. lumbricais",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-8887de4ae0b5.png",
+              "indicação": "Em vermelho: Mm. lumbricais (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "regiao-tenar",
+      "Grupo": "Região tenar",
+      "itens": [
+        {
+          "id": "rot-regiao-tenar-1",
+          "Descricao": "Abduz o polegar",
+          "Item": "M. abdutor curto do polegar",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-d8ccc501a215.png",
+              "indicação": "Em vermelho: M. abdutor curto do polegar (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-regiao-tenar-2",
+          "Descricao": "Flexiona o polegar",
+          "Item": "M. flexor curto do polegar",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-18fe55452c0a.png",
+              "indicação": "Em vermelho: M. flexor curto do polegar (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-regiao-tenar-3",
+          "Descricao": "Opõe o polegar",
+          "Item": "M. oponente do polegar",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-b4a87aaec301.png",
+              "indicação": "Em vermelho: M. oponente do polegar (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-regiao-tenar-4",
+          "Descricao": "Aduz o polegar",
+          "Item": "M. adutor do polegar",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-74185a0ca739.png",
+              "indicação": "Em vermelho: M. adutor do polegar (cabeças oblíqua e transversa) (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "regiao-hipotenar",
+      "Grupo": "Região hipotenar",
+      "itens": [
+        {
+          "id": "rot-regiao-hipotenar-1",
+          "Descricao": "Abduz o dedo mínimo",
+          "Item": "M. abdutor do dedo mínimo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-5f76a14356c0.png",
+              "indicação": "Em vermelho: M. abdutor do dedo mínimo (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-regiao-hipotenar-2",
+          "Descricao": "Flexiona o dedo mínimo",
+          "Item": "M. flexor curto do dedo mínimo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-630bb3194fc2.png",
+              "indicação": "Em vermelho: M. flexor curto do dedo mínimo (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-regiao-hipotenar-3",
+          "Descricao": "Opõe o dedo mínimo",
+          "Item": "M. oponente do dedo mínimo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-76bdcaafa2db.png",
+              "indicação": "Em vermelho: M. oponente do dedo mínimo (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "retinaculos-aponeurose-e-tunel-do-carpo",
+      "Grupo": "Retináculos, aponeurose e túnel do carpo",
+      "itens": [
+        {
+          "id": "rot-retinaculos-aponeurose-e-tunel-do-carpo-1",
+          "Descricao": "Faixa fibrosa que forma o teto do túnel do carpo",
+          "Item": "Retináculo dos músculos flexores",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-2f1244bec384.png",
+              "indicação": "Em vermelho: Retináculo dos músculos flexores (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-retinaculos-aponeurose-e-tunel-do-carpo-2",
+          "Descricao": "Faixa fibrosa dorsal do punho sobre os tendões extensores",
+          "Item": "Retináculo dos músculos extensores",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-7f2d798528e6.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: retináculo não modelado; Rádio e ulna direitos em vermelho (vista posterior). Localize: retináculo dos músculos extensores.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-retinaculos-aponeurose-e-tunel-do-carpo-3",
+          "Descricao": "Lâmina fibrosa triangular da palma da mão",
+          "Item": "Aponeurose palmar",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-925e21fcc72f.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: aponeurose não modelada; M. palmar longo (tensor da aponeurose) em vermelho (vista anterior). Localize: aponeurose palmar.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-retinaculos-aponeurose-e-tunel-do-carpo-4",
+          "Descricao": "Passagem entre os ossos do carpo e o retináculo dos flexores para os tendões flexores e o nervo mediano",
+          "Item": "Túnel do carpo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-8c0c269a0c3d.png",
+              "indicação": "Retináculo dos flexores e ossos do carpo em vermelho (vista anterior). Localize: túnel do carpo.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-03e1ea139c6f.png",
+              "indicação": "Retináculo dos flexores e ossos do carpo em vermelho (vista inferior). Localize: túnel do carpo.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    }
+  ]
+}

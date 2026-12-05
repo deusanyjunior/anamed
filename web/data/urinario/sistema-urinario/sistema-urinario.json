@@ -1,0 +1,824 @@
+{
+  "schema": "bp3d_roteiro_v1",
+  "grupos": [
+    {
+      "ID": "rim-configuracao-externa",
+      "Grupo": "Rim — configuração externa",
+      "itens": [
+        {
+          "id": "rot-rim-configuracao-externa-1",
+          "Descricao": "Órgãos retroperitoneais que produzem a urina",
+          "Item": "Rins",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-b6c8e853afc7.png",
+              "indicação": "Em vermelho: Rins (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-8e11b6c9fbc2.gif",
+              "indicação": "Em vermelho: Rins (animação giratória).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-rim-configuracao-externa-2",
+          "Descricao": "Margem convexa lateral",
+          "Item": "Margem lateral do rim",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-33918747ab96.png",
+              "indicação": "Rim direito em vermelho (vista anterior). Localize: margem lateral do rim.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-rim-configuracao-externa-3",
+          "Descricao": "Margem côncava medial, onde fica o hilo",
+          "Item": "Margem medial do rim",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-33918747ab96.png",
+              "indicação": "Rim direito em vermelho (vista anterior). Localize: margem medial do rim.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-rim-configuracao-externa-4",
+          "Descricao": "Fenda da margem medial por onde passam vasos e pelve renal",
+          "Item": "Hilo renal",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-33918747ab96.png",
+              "indicação": "Rim direito em vermelho (vista anterior). Localize: hilo renal.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-rim-configuracao-externa-5",
+          "Descricao": "Cavidade que se abre no hilo e contém pelve, cálices e vasos",
+          "Item": "Seio renal",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-33918747ab96.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o seio renal não é modelado separadamente; Rim direito em vermelho (vista anterior). Localize: seio renal.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-rim-configuracao-externa-6",
+          "Descricao": "Elemento externo do rim",
+          "Item": "Face anterior do rim",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-33918747ab96.png",
+              "indicação": "Rim direito em vermelho (vista anterior). Localize: face anterior do rim.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-rim-configuracao-externa-7",
+          "Descricao": "Elemento externo do rim",
+          "Item": "Face posterior do rim",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-d059c2ae1a09.png",
+              "indicação": "Rim direito em vermelho (vista posterior). Localize: face posterior do rim.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-rim-configuracao-externa-8",
+          "Descricao": "Extremidade superior do rim",
+          "Item": "Polo superior do rim",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-33918747ab96.png",
+              "indicação": "Rim direito em vermelho (vista anterior). Localize: polo superior do rim.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-rim-configuracao-externa-9",
+          "Descricao": "Extremidade inferior do rim",
+          "Item": "Polo inferior do rim",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-33918747ab96.png",
+              "indicação": "Rim direito em vermelho (vista anterior). Localize: polo inferior do rim.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-rim-configuracao-externa-10",
+          "Descricao": "Envoltório fibroso aderido ao rim",
+          "Item": "Cápsula fibrosa",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-33918747ab96.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: cápsula não modelada; Rim direito em vermelho (vista anterior). Localize: cápsula fibrosa.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-rim-configuracao-externa-11",
+          "Descricao": "Gordura perirrenal que envolve o rim",
+          "Item": "Cápsula adiposa",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-33918747ab96.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: cápsula não modelada; Rim direito em vermelho (vista anterior). Localize: cápsula adiposa.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "rim-configuracao-interna",
+      "Grupo": "Rim — configuração interna",
+      "itens": [
+        {
+          "id": "rot-rim-configuracao-interna-1",
+          "Descricao": "Tecido funcional do rim (córtex e medula)",
+          "Item": "Parênquima renal",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-084b864102b0.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o rim é um modelo maciço (sem córtex, medula e cálices separados); Rim direito em vermelho (vista anterior). Localize: parênquima renal.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-rim-configuracao-interna-2",
+          "Descricao": "Parte interna do parênquima, formada pelas pirâmides",
+          "Item": "Medula renal",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-084b864102b0.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o rim é um modelo maciço (sem córtex, medula e cálices separados); Rim direito em vermelho (vista anterior). Localize: medula renal.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-rim-configuracao-interna-3",
+          "Descricao": "Massas cônicas da medula renal",
+          "Item": "Pirâmides renais",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-084b864102b0.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o rim é um modelo maciço (sem córtex, medula e cálices separados); Rim direito em vermelho (vista anterior). Localize: pirâmides renais.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-rim-configuracao-interna-4",
+          "Descricao": "Ápice da pirâmide renal, que se abre no cálice menor",
+          "Item": "Papila renal",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-084b864102b0.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o rim é um modelo maciço (sem córtex, medula e cálices separados); Rim direito em vermelho (vista anterior). Localize: papila renal.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-rim-configuracao-interna-5",
+          "Descricao": "Parte externa do parênquima",
+          "Item": "Córtex renal",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-084b864102b0.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o rim é um modelo maciço (sem córtex, medula e cálices separados); Rim direito em vermelho (vista anterior). Localize: córtex renal.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-rim-configuracao-interna-6",
+          "Descricao": "Extensões do córtex entre as pirâmides",
+          "Item": "Colunas renais",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-084b864102b0.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o rim é um modelo maciço (sem córtex, medula e cálices separados); Rim direito em vermelho (vista anterior). Localize: colunas renais.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-rim-configuracao-interna-7",
+          "Descricao": "Expansão do ureter no seio renal",
+          "Item": "Pelve renal",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-7d00939fe69a.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o rim é um modelo maciço (sem córtex, medula e cálices separados); Ureter direito (continua-se com a pelve) em vermelho (vista anterior). Localize: pelve renal.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-rim-configuracao-interna-8",
+          "Descricao": "Recebem os cálices menores e formam a pelve",
+          "Item": "Cálices renais maiores",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-3792cf73cf1a.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o rim é um modelo maciço (sem córtex, medula e cálices separados); Rim direito em vermelho (vista anterior). Localize: cálices renais maiores.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-rim-configuracao-interna-9",
+          "Descricao": "Recebem a urina das papilas renais",
+          "Item": "Cálices renais menores",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-3792cf73cf1a.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o rim é um modelo maciço (sem córtex, medula e cálices separados); Rim direito em vermelho (vista anterior). Localize: cálices renais menores.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "vasos-do-rim",
+      "Grupo": "Vasos do rim",
+      "itens": [
+        {
+          "id": "rot-vasos-do-rim-1",
+          "Descricao": "Ramo da aorta abdominal para o rim",
+          "Item": "Artéria renal",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-310571e664d2.png",
+              "indicação": "Em vermelho: Artéria renal (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-vasos-do-rim-2",
+          "Descricao": "Ramos da artéria renal para os segmentos renais",
+          "Item": "Aa. dos segmentos",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-a1fe35a69f38.png",
+              "indicação": "Em vermelho: Aa. dos segmentos (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-vasos-do-rim-3",
+          "Descricao": "Correm nas colunas renais entre as pirâmides",
+          "Item": "Aa. interlobares",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-3d71f561bfb7.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: vaso não modelado; Aa. segmentares (de onde saem) em vermelho (vista anterior). Localize: Aa. interlobares.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-vasos-do-rim-4",
+          "Descricao": "Correm na junção córtico-medular",
+          "Item": "Aa. arqueadas",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-3d71f561bfb7.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: vaso não modelado; Aa. segmentares em vermelho (vista anterior). Localize: Aa. arqueadas.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-vasos-do-rim-5",
+          "Descricao": "Drena o rim para a veia cava inferior",
+          "Item": "Veia renal",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-164610aa9a0d.png",
+              "indicação": "Em vermelho: Veia renal (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "ureter",
+      "Grupo": "Ureter",
+      "itens": [
+        {
+          "id": "rot-ureter-1",
+          "Descricao": "Do hilo renal até a abertura superior da pelve",
+          "Item": "Parte abdominal do ureter",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-05c1bf54eaf8.png",
+              "indicação": "Ureteres em vermelho (vista anterior). Localize: parte abdominal do ureter.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-ureter-2",
+          "Descricao": "Da abertura superior da pelve até a bexiga",
+          "Item": "Parte pélvica do ureter",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-abb2a2a90f5e.png",
+              "indicação": "Ureteres em vermelho (vista anterolateral direita). Localize: parte pélvica do ureter.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "bexiga-urinaria",
+      "Grupo": "Bexiga urinária",
+      "itens": [
+        {
+          "id": "rot-bexiga-urinaria-1",
+          "Descricao": "Parte anterossuperior voltada para a sínfise púbica",
+          "Item": "Ápice da bexiga",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-ced7e7ad6826.png",
+              "indicação": "Bexiga urinária em vermelho (vista anterolateral direita). Localize: ápice da bexiga.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-bexiga-urinaria-2",
+          "Descricao": "Resquício do úraco, do ápice da bexiga ao umbigo",
+          "Item": "Ligamento umbilical mediano",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-ced7e7ad6826.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: ligamento não modelado; Bexiga urinária em vermelho (vista anterolateral direita). Localize: ligamento umbilical mediano.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-bexiga-urinaria-3",
+          "Descricao": "Parte entre o ápice e o fundo",
+          "Item": "Corpo da bexiga",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-ced7e7ad6826.png",
+              "indicação": "Bexiga urinária em vermelho (vista anterolateral direita). Localize: corpo da bexiga.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-bexiga-urinaria-4",
+          "Descricao": "Parte posteroinferior da bexiga",
+          "Item": "Fundo da bexiga",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-72e152b14746.png",
+              "indicação": "Bexiga urinária em vermelho (vista posterior). Localize: fundo da bexiga.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-bexiga-urinaria-5",
+          "Descricao": "Parte inferior que se continua com a uretra",
+          "Item": "Colo da bexiga",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-ced7e7ad6826.png",
+              "indicação": "Bexiga urinária em vermelho (vista anterolateral direita). Localize: colo da bexiga.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-bexiga-urinaria-6",
+          "Descricao": "Músculo liso da parede da bexiga",
+          "Item": "M. detrusor da bexiga",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-ced7e7ad6826.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: músculo não modelado separadamente; Bexiga urinária em vermelho (vista anterolateral direita). Localize: M. detrusor da bexiga.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-bexiga-urinaria-7",
+          "Descricao": "Área triangular entre os óstios dos ureteres e o óstio interno da uretra",
+          "Item": "Trígono da bexiga",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-3f678e2e1f8a.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: mucosa interna não modelada; Bexiga urinária em vermelho (vista anterolateral direita). Localize: trígono da bexiga.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-bexiga-urinaria-8",
+          "Descricao": "Prega entre os óstios dos ureteres",
+          "Item": "Prega interuretérica",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-ced7e7ad6826.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: mucosa interna não modelada; Bexiga urinária em vermelho (vista anterolateral direita). Localize: prega interuretérica.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-bexiga-urinaria-9",
+          "Descricao": "Abertura do ureter na bexiga",
+          "Item": "Óstio do ureter",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-ced7e7ad6826.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: óstio não modelado; Bexiga urinária em vermelho (vista anterolateral direita). Localize: óstio do ureter.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-bexiga-urinaria-10",
+          "Descricao": "Início da uretra no colo da bexiga",
+          "Item": "Óstio interno da uretra",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-ced7e7ad6826.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: óstio não modelado; Bexiga urinária em vermelho (vista anterolateral direita). Localize: óstio interno da uretra.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "uretra",
+      "Grupo": "Uretra",
+      "itens": [
+        {
+          "id": "rot-uretra-1",
+          "Descricao": "Atravessa a próstata",
+          "Item": "Parte prostática da uretra",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-c1984b0909c5.png",
+              "indicação": "Uretra (modelo masculino) em vermelho (vista lateral direita). Localize: parte prostática da uretra.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-uretra-2",
+          "Descricao": "Atravessa o espaço profundo do períneo",
+          "Item": "Parte membranácea da uretra",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-c1984b0909c5.png",
+              "indicação": "Uretra (modelo masculino) em vermelho (vista lateral direita). Localize: parte membranácea da uretra.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-uretra-3",
+          "Descricao": "Percorre o corpo esponjoso do pênis",
+          "Item": "Parte esponjosa da uretra (\"peniana\")",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-c1984b0909c5.png",
+              "indicação": "Uretra (modelo masculino) em vermelho (vista lateral direita). Localize: parte esponjosa da uretra (\"peniana\").",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-uretra-4",
+          "Descricao": "Dilatação da uretra na glande",
+          "Item": "Fossa navicular da uretra",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-c1984b0909c5.png",
+              "indicação": "Uretra (modelo masculino) em vermelho (vista lateral direita). Localize: fossa navicular da uretra.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-uretra-5",
+          "Descricao": "Abertura da uretra na glande",
+          "Item": "Óstio externo da uretra masculina",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-a13c31d7f5b2.png",
+              "indicação": "Uretra (modelo masculino) em vermelho (vista anterior). Localize: óstio externo da uretra masculina.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-uretra-6",
+          "Descricao": "Abertura no vestíbulo da vagina, entre o clitóris e o óstio da vagina",
+          "Item": "Óstio externo da uretra feminina",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-64d2f419a8f2.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o modelo do BodyParts3D é masculino; Em vermelho: Bexiga urinária (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    }
+  ]
+}

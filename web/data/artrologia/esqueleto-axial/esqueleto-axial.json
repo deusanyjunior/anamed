@@ -1,0 +1,449 @@
+{
+  "schema": "bp3d_roteiro_v1",
+  "grupos": [
+    {
+      "ID": "ligamentos-da-coluna-vertebral",
+      "Grupo": "Ligamentos da coluna vertebral",
+      "itens": [
+        {
+          "id": "rot-ligamentos-da-coluna-vertebral-1",
+          "Descricao": "Faixa ao longo da face anterior dos corpos vertebrais",
+          "Item": "Ligamento longitudinal anterior",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-2f61c41fb1f8.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: ligamento não modelado; Vértebras lombares L2–L4 em vermelho (vista anterolateral direita). Localize: ligamento longitudinal anterior.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-ligamentos-da-coluna-vertebral-2",
+          "Descricao": "Faixa ao longo da face posterior dos corpos vertebrais, dentro do canal vertebral",
+          "Item": "Ligamento longitudinal posterior",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-197c1f1456f0.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: ligamento não modelado; Vértebras lombares L2–L4 em vermelho (vista superior). Localize: ligamento longitudinal posterior.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-ligamentos-da-coluna-vertebral-3",
+          "Descricao": "Une os ápices dos processos espinhosos",
+          "Item": "Ligamento supra-espinal",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-c61d6bee921a.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: ligamento não modelado; Vértebras lombares L2–L4 em vermelho (vista posterolateral direita). Localize: ligamento supra-espinal.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-ligamentos-da-coluna-vertebral-4",
+          "Descricao": "Unem processos espinhosos adjacentes",
+          "Item": "Ligamentos interespinais",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-a3cc3fb2aa8a.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: ligamento não modelado; Vértebras lombares L2–L4 em vermelho (vista lateral direita). Localize: ligamentos interespinais.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-ligamentos-da-coluna-vertebral-5",
+          "Descricao": "Unem as lâminas de vértebras adjacentes",
+          "Item": "Ligamentos amarelos",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-40a3a411d9ec.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: ligamento não modelado; Vértebras lombares L2–L4 em vermelho (vista posterior). Localize: ligamentos amarelos.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "articulacao-cartilaginea-da-coluna-vertebral",
+      "Grupo": "Articulação cartilagínea da coluna vertebral",
+      "itens": [
+        {
+          "id": "rot-articulacao-cartilaginea-da-coluna-vertebral-1",
+          "Descricao": "Articulação cartilagínea entre dois corpos vertebrais",
+          "Item": "Sínfise intervertebral",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-10f7c05bf6ea.png",
+              "indicação": "Em vermelho: Discos intervertebrais (L2–L4) (vista lateral direita).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-articulacao-cartilaginea-da-coluna-vertebral-2",
+          "Descricao": "Discos fibrocartilagíneos entre os corpos vertebrais",
+          "Item": "Discos intervertebrais",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-de854d6ff238.png",
+              "indicação": "Em vermelho: Discos intervertebrais (vista lateral direita).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-39dd6b4620fa.png",
+              "indicação": "Em vermelho: Discos intervertebrais (vista anterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-articulacao-cartilaginea-da-coluna-vertebral-3",
+          "Descricao": "Parte periférica fibrosa do disco intervertebral",
+          "Item": "Anel fibroso",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-4ddbbc6ad8ce.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o disco é um bloco único no modelo (sem anel e núcleo separados); Disco intervertebral L3–L4 em vermelho (vista superior). Localize: anel fibroso.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-articulacao-cartilaginea-da-coluna-vertebral-4",
+          "Descricao": "Parte central gelatinosa do disco intervertebral",
+          "Item": "Núcleo pulposo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-4ddbbc6ad8ce.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o disco é um bloco único no modelo (sem anel e núcleo separados); Disco intervertebral L3–L4 em vermelho (vista superior). Localize: núcleo pulposo.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "articulacoes-fibrosas-do-cranio",
+      "Grupo": "Articulações fibrosas do crânio",
+      "itens": [
+        {
+          "id": "rot-articulacoes-fibrosas-do-cranio-1",
+          "Descricao": "Tipo serrátil, entre o frontal e os parietais",
+          "Item": "Sutura coronal",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-0697ffe1262a.png",
+              "indicação": "Em vermelho: Frontal (vista anterossuperior). A sutura é o limite entre o osso em vermelho e o osso vizinho em cinza.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-articulacoes-fibrosas-do-cranio-2",
+          "Descricao": "Tipo serrátil, entre os dois parietais",
+          "Item": "Sutura sagital",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-872009653030.png",
+              "indicação": "Em vermelho: Parietal direito (vista superior). A sutura é o limite entre o osso em vermelho e o osso vizinho em cinza.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-articulacoes-fibrosas-do-cranio-3",
+          "Descricao": "Tipo serrátil, entre o occipital e os parietais",
+          "Item": "Sutura lambdoidea",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-d1223f25fdcd.png",
+              "indicação": "Em vermelho: Occipital (vista posterior). A sutura é o limite entre o osso em vermelho e o osso vizinho em cinza.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-articulacoes-fibrosas-do-cranio-4",
+          "Descricao": "Tipo escamosa, entre o temporal e o parietal",
+          "Item": "Sutura escamosa",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-d9ab77e2fc19.png",
+              "indicação": "Em vermelho: Temporal direito (vista lateral direita). A sutura é o limite entre o osso em vermelho e o osso vizinho em cinza.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-articulacoes-fibrosas-do-cranio-5",
+          "Descricao": "Tipo plana, entre o frontal e os nasais",
+          "Item": "Sutura frontonasal",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-b468d923f58a.png",
+              "indicação": "Em vermelho: Ossos nasais (vista anterior). A sutura é o limite entre o osso em vermelho e o osso vizinho em cinza.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-articulacoes-fibrosas-do-cranio-6",
+          "Descricao": "Tipo plana, entre os dois ossos nasais",
+          "Item": "Sutura internasal",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-2efef5129503.png",
+              "indicação": "Em vermelho: Nasal direito (vista anterior). A sutura é o limite entre o osso em vermelho e o osso vizinho em cinza.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-articulacoes-fibrosas-do-cranio-7",
+          "Descricao": "Tipo plana, entre as duas maxilas",
+          "Item": "Sutura intermaxilar",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-ef0b69cb0703.png",
+              "indicação": "Em vermelho: Maxila direita (vista anterior). A sutura é o limite entre o osso em vermelho e o osso vizinho em cinza.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-articulacoes-fibrosas-do-cranio-8",
+          "Descricao": "Tipo plana, na linha mediana do palato ósseo",
+          "Item": "Sutura palatina mediana",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-b3d80f66be65.png",
+              "indicação": "Em vermelho: Maxila e palatino direitos (vista inferior). A sutura é o limite entre o osso em vermelho e o osso vizinho em cinza.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-articulacoes-fibrosas-do-cranio-9",
+          "Descricao": "Tipo plana, entre os processos palatinos das maxilas e as lâminas horizontais dos palatinos",
+          "Item": "Sutura palatina transversa",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-dba6e86d8b5a.png",
+              "indicação": "Em vermelho: Palatinos (vista inferior). A sutura é o limite entre o osso em vermelho e o osso vizinho em cinza.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "articulacoes-cartilagineas-do-cranio-rn",
+      "Grupo": "Articulações cartilagíneas do crânio (RN)",
+      "itens": [
+        {
+          "id": "rot-articulacoes-cartilagineas-do-cranio-rn-1",
+          "Descricao": "Entre o corpo do esfenoide e a parte basilar do occipital",
+          "Item": "Sincondrose esfenoccipital",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-b40aa9203117.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o modelo é adulto e essas sincondroses já estão ossificadas; Em vermelho: Esfenoide (vista inferior). A sincondrose fica no limite com o occipital (cinza).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-articulacoes-cartilagineas-do-cranio-rn-2",
+          "Descricao": "Entre as partes do occipital no recém-nascido",
+          "Item": "Sincondroses intraoccipitais",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-f59ce296239d.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o modelo é adulto e essas sincondroses já estão ossificadas; Em vermelho: Occipital (vista inferior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "articulacoes-sinoviais-do-cranio",
+      "Grupo": "Articulações sinoviais do crânio",
+      "itens": [
+        {
+          "id": "rot-articulacoes-sinoviais-do-cranio-1",
+          "Descricao": "Entre o côndilo da mandíbula e a fossa mandibular do temporal",
+          "Item": "Articulação temporomandibular (ATM)",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-d69d7e0edc98.png",
+              "indicação": "Em vermelho: Mandíbula e temporal direito (vista lateral direita).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-c1a8cac63aa6.gif",
+              "indicação": "Em vermelho: Mandíbula e temporal direito (animação giratória).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-articulacoes-sinoviais-do-cranio-2",
+          "Descricao": "Entre os côndilos occipitais e o atlas",
+          "Item": "Articulação atlantoccipital",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-604a8142751e.png",
+              "indicação": "Em vermelho: Atlas e occipital (vista posterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    }
+  ]
+}

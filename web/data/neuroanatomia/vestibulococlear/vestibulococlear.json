@@ -1,0 +1,614 @@
+{
+  "schema": "bp3d_roteiro_v1",
+  "grupos": [
+    {
+      "ID": "orelha-externa",
+      "Grupo": "Orelha externa",
+      "itens": [
+        {
+          "id": "rot-orelha-externa-1",
+          "Descricao": "Parte externa visível da orelha",
+          "Item": "Orelha (pavilhão auricular)",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-9b641b2253ac.png",
+              "indicação": "Em vermelho: Orelha externa (pavilhão auricular) (vista lateral direita).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-8f020369e84a.png",
+              "indicação": "Em vermelho: Orelha externa (pavilhão auricular) (vista posterior).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-orelha-externa-2",
+          "Descricao": "Margem enrolada do pavilhão",
+          "Item": "Hélice",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-9b641b2253ac.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: as partes do pavilhão não são modeladas separadamente; Orelha externa em vermelho (vista lateral direita). Localize: hélice.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-orelha-externa-3",
+          "Descricao": "Prega paralela e anterior à hélice",
+          "Item": "Antélice",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-9b641b2253ac.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: as partes do pavilhão não são modeladas separadamente; Orelha externa em vermelho (vista lateral direita). Localize: antélice.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-orelha-externa-4",
+          "Descricao": "Depressão entre os ramos da antélice",
+          "Item": "Fossa triangular",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-9b641b2253ac.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: as partes do pavilhão não são modeladas separadamente; Orelha externa em vermelho (vista lateral direita). Localize: fossa triangular.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-orelha-externa-5",
+          "Descricao": "Sulco entre a hélice e a antélice",
+          "Item": "Escafa",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-9b641b2253ac.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: as partes do pavilhão não são modeladas separadamente; Orelha externa em vermelho (vista lateral direita). Localize: escafa.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-orelha-externa-6",
+          "Descricao": "Depressão central que leva ao meato acústico externo",
+          "Item": "Concha",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-9b641b2253ac.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: as partes do pavilhão não são modeladas separadamente; Orelha externa em vermelho (vista lateral direita). Localize: concha.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-orelha-externa-7",
+          "Descricao": "Parte superior da concha",
+          "Item": "Cimba da concha",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-9b641b2253ac.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: as partes do pavilhão não são modeladas separadamente; Orelha externa em vermelho (vista lateral direita). Localize: cimba da concha.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-orelha-externa-8",
+          "Descricao": "Parte inferior da concha",
+          "Item": "Cavidade da concha",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-9b641b2253ac.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: as partes do pavilhão não são modeladas separadamente; Orelha externa em vermelho (vista lateral direita). Localize: cavidade da concha.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-orelha-externa-9",
+          "Descricao": "Saliência oposta ao trago",
+          "Item": "Antitrago",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-9b641b2253ac.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: as partes do pavilhão não são modeladas separadamente; Orelha externa em vermelho (vista lateral direita). Localize: antitrago.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-orelha-externa-10",
+          "Descricao": "Saliência à frente do meato acústico externo",
+          "Item": "Trago",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-9b641b2253ac.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: as partes do pavilhão não são modeladas separadamente; Orelha externa em vermelho (vista lateral direita). Localize: trago.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-orelha-externa-11",
+          "Descricao": "Parte inferior sem cartilagem",
+          "Item": "Lóbulo da orelha",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-9b641b2253ac.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: as partes do pavilhão não são modeladas separadamente; Orelha externa em vermelho (vista lateral direita). Localize: lóbulo da orelha.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "meato-acustico-externo",
+      "Grupo": "Meato acústico externo",
+      "itens": [
+        {
+          "id": "rot-meato-acustico-externo-1",
+          "Descricao": "Terço lateral do meato, contínuo com a cartilagem da orelha",
+          "Item": "Parte cartilagínea",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-32641010afcb.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o meato acústico externo não é modelado separadamente; Orelha externa e temporal direito em vermelho (vista lateral direita). Localize: parte cartilagínea.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-meato-acustico-externo-2",
+          "Descricao": "Dois terços mediais do meato, no temporal",
+          "Item": "Parte óssea",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-32641010afcb.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o meato acústico externo não é modelado separadamente; Orelha externa e temporal direito em vermelho (vista lateral direita). Localize: parte óssea.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-meato-acustico-externo-3",
+          "Descricao": "Separa o meato acústico externo da cavidade timpânica",
+          "Item": "Membrana timpânica",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-32641010afcb.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: as estruturas das orelhas média e interna não são modeladas; elas ficam dentro da parte petrosa do temporal; Orelha externa e temporal direito em vermelho (vista lateral direita). Localize: membrana timpânica.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "orelha-media",
+      "Grupo": "Orelha média",
+      "itens": [
+        {
+          "id": "rot-orelha-media-1",
+          "Descricao": "Abertura na parede medial da cavidade timpânica, fechada pela base do estribo",
+          "Item": "Janela do vestíbulo (oval)",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-4aa3736f779e.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: as estruturas das orelhas média e interna não são modeladas; elas ficam dentro da parte petrosa do temporal; Temporal direito em vermelho (vista lateral direita). Localize: janela do vestíbulo (oval).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-d2ed09ee0ebd.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: as estruturas das orelhas média e interna não são modeladas; elas ficam dentro da parte petrosa do temporal; Temporal direito em vermelho (vista superior). Localize: janela do vestíbulo (oval).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-orelha-media-2",
+          "Descricao": "Saliência da parede medial formada pela cóclea",
+          "Item": "Promontório",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-4aa3736f779e.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: as estruturas das orelhas média e interna não são modeladas; elas ficam dentro da parte petrosa do temporal; Temporal direito em vermelho (vista lateral direita). Localize: promontório.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-d2ed09ee0ebd.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: as estruturas das orelhas média e interna não são modeladas; elas ficam dentro da parte petrosa do temporal; Temporal direito em vermelho (vista superior). Localize: promontório.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-orelha-media-3",
+          "Descricao": "Abertura abaixo do promontório, fechada pela membrana timpânica secundária",
+          "Item": "Janela da cóclea (redonda)",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-4aa3736f779e.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: as estruturas das orelhas média e interna não são modeladas; elas ficam dentro da parte petrosa do temporal; Temporal direito em vermelho (vista lateral direita). Localize: janela da cóclea (redonda).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-d2ed09ee0ebd.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: as estruturas das orelhas média e interna não são modeladas; elas ficam dentro da parte petrosa do temporal; Temporal direito em vermelho (vista superior). Localize: janela da cóclea (redonda).",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-orelha-media-4",
+          "Descricao": "Cavidade da parte mastóidea que comunica com a cavidade timpânica",
+          "Item": "Antro mastóideo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-4aa3736f779e.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: as estruturas das orelhas média e interna não são modeladas; elas ficam dentro da parte petrosa do temporal; Temporal direito em vermelho (vista lateral direita). Localize: antro mastóideo.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-d2ed09ee0ebd.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: as estruturas das orelhas média e interna não são modeladas; elas ficam dentro da parte petrosa do temporal; Temporal direito em vermelho (vista superior). Localize: antro mastóideo.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-orelha-media-5",
+          "Descricao": "Comunica a cavidade timpânica com a parte nasal da faringe",
+          "Item": "Tuba auditiva",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-386b8042758a.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: as estruturas das orelhas média e interna não são modeladas; elas ficam dentro da parte petrosa do temporal; Temporal direito e esfenoide em vermelho (vista inferior). Localize: tuba auditiva.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-789cdef765f7.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: as estruturas das orelhas média e interna não são modeladas; elas ficam dentro da parte petrosa do temporal; Temporal direito e esfenoide em vermelho (vista lateral direita). Localize: tuba auditiva.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-orelha-media-6",
+          "Descricao": "Ossículo medial; sua base fecha a janela do vestíbulo",
+          "Item": "Estribo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-4aa3736f779e.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: as estruturas das orelhas média e interna não são modeladas; elas ficam dentro da parte petrosa do temporal; Temporal direito em vermelho (vista lateral direita). Localize: estribo.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-d2ed09ee0ebd.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: as estruturas das orelhas média e interna não são modeladas; elas ficam dentro da parte petrosa do temporal; Temporal direito em vermelho (vista superior). Localize: estribo.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-orelha-media-7",
+          "Descricao": "Ossículo intermédio, entre o martelo e o estribo",
+          "Item": "Bigorna",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-4aa3736f779e.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: as estruturas das orelhas média e interna não são modeladas; elas ficam dentro da parte petrosa do temporal; Temporal direito em vermelho (vista lateral direita). Localize: bigorna.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-d2ed09ee0ebd.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: as estruturas das orelhas média e interna não são modeladas; elas ficam dentro da parte petrosa do temporal; Temporal direito em vermelho (vista superior). Localize: bigorna.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-orelha-media-8",
+          "Descricao": "Ossículo lateral, preso à membrana timpânica",
+          "Item": "Martelo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-4aa3736f779e.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: as estruturas das orelhas média e interna não são modeladas; elas ficam dentro da parte petrosa do temporal; Temporal direito em vermelho (vista lateral direita). Localize: martelo.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-d2ed09ee0ebd.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: as estruturas das orelhas média e interna não são modeladas; elas ficam dentro da parte petrosa do temporal; Temporal direito em vermelho (vista superior). Localize: martelo.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    },
+    {
+      "ID": "orelha-interna",
+      "Grupo": "Orelha interna",
+      "itens": [
+        {
+          "id": "rot-orelha-interna-1",
+          "Descricao": "Cavidade central do labirinto ósseo",
+          "Item": "Vestíbulo",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-d2ed09ee0ebd.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: as estruturas das orelhas média e interna não são modeladas; elas ficam dentro da parte petrosa do temporal; Temporal direito (parte petrosa) em vermelho (vista superior). Localize: vestíbulo.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-0d857c38f32b.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: as estruturas das orelhas média e interna não são modeladas; elas ficam dentro da parte petrosa do temporal; Temporal direito (parte petrosa) em vermelho (vista lateral esquerda). Localize: vestíbulo.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-orelha-interna-2",
+          "Descricao": "Três canais do labirinto ósseo, posteriores ao vestíbulo",
+          "Item": "Canais semicirculares",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-d2ed09ee0ebd.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: as estruturas das orelhas média e interna não são modeladas; elas ficam dentro da parte petrosa do temporal; Temporal direito (parte petrosa) em vermelho (vista superior). Localize: canais semicirculares.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-0d857c38f32b.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: as estruturas das orelhas média e interna não são modeladas; elas ficam dentro da parte petrosa do temporal; Temporal direito (parte petrosa) em vermelho (vista lateral esquerda). Localize: canais semicirculares.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-orelha-interna-3",
+          "Descricao": "Parte anterior do labirinto ósseo, em espiral",
+          "Item": "Cóclea",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-d2ed09ee0ebd.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: as estruturas das orelhas média e interna não são modeladas; elas ficam dentro da parte petrosa do temporal; Temporal direito (parte petrosa) em vermelho (vista superior). Localize: cóclea.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-0d857c38f32b.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: as estruturas das orelhas média e interna não são modeladas; elas ficam dentro da parte petrosa do temporal; Temporal direito (parte petrosa) em vermelho (vista lateral esquerda). Localize: cóclea.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        },
+        {
+          "id": "rot-orelha-interna-4",
+          "Descricao": "Canal na face posterior da parte petrosa para os nervos VII e VIII",
+          "Item": "Meato acústico interno",
+          "Imagens": [
+            {
+              "url": "imagens/bp3d-53eec1d47727.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o meato acústico interno não é destacado separadamente; ele se abre na face medial da parte petrosa; Temporal direito (parte petrosa) em vermelho (vista lateral esquerda). Localize: meato acústico interno.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            },
+            {
+              "url": "imagens/bp3d-19d411dbdee3.png",
+              "indicação": "Estrutura não modelada no BodyParts3D: o meato acústico interno não é destacado separadamente; ele se abre na face medial da parte petrosa; Temporal direito (parte petrosa) em vermelho (vista posterior). Localize: meato acústico interno.",
+              "Copyright": {
+                "licenca": "CC BY-SA 2.1 JP",
+                "fonte": "BodyParts3D/Anatomography (DBCLS)",
+                "urlOriginal": "https://lifesciencedb.jp/bp3d/"
+              }
+            }
+          ],
+          "Audios": [],
+          "Videos": []
+        }
+      ]
+    }
+  ]
+}
