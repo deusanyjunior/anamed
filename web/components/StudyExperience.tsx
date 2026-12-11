@@ -2,6 +2,7 @@
 
 import Image from 'next/image';
 import { useEffect, useId, useMemo, useRef, useState } from 'react';
+import { createPortal } from 'react-dom';
 import type { StudyAudio, StudyDataset, StudyImage, StudyItem, StudyOverlay, StudyVideo } from '../lib/types';
 
 type DeepLink = { itemId?: string };
@@ -72,16 +73,22 @@ function copyrightText(image: StudyImage) {
   );
 }
 
-function OverlaySvg({ overlays = [] }: { overlays?: StudyOverlay[] }) {
+/**
+ * Marcações desenhadas sobre a imagem, em coordenadas de 0 a 1 da moldura.
+ * `scale` encolhe traços, pontas de seta e rótulos: na tela cheia vale 1/zoom,
+ * para que as marcações mantenham o tamanho na tela e só a posição acompanhe o zoom.
+ */
+function OverlaySvg({ overlays = [], scale = 1 }: { overlays?: StudyOverlay[]; scale?: number }) {
   const svgPrefix = useId().replaceAll(':', '');
   if (!overlays.length) return null;
   const orderedOverlays = [...overlays].sort((first, second) => Number(first.tipo === 'orientacao') - Number(second.tipo === 'orientacao'));
+  const marker = 0.08 * scale;
   return (
     <svg className="study-overlay" viewBox="0 0 1 1" preserveAspectRatio="none" aria-hidden="true">
       <defs>
         {overlays.filter(overlay => overlay.tipo === 'seta').map(overlay => (
-          <marker key={`arrow-${overlay.id}`} id={`${svgPrefix}-arrow-${overlay.id}`} markerWidth="0.08" markerHeight="0.08" refX="0.07" refY="0.04" orient="auto" markerUnits="userSpaceOnUse">
-            <path d="M 0 0 L 0.08 0.04 L 0 0.08 z" fill={overlay.cor ?? '#dc2626'} />
+          <marker key={`arrow-${overlay.id}`} id={`${svgPrefix}-arrow-${overlay.id}`} markerWidth={marker} markerHeight={marker} refX={0.07 * scale} refY={marker / 2} orient="auto" markerUnits="userSpaceOnUse">
+            <path d={`M 0 0 L ${marker} ${marker / 2} L 0 ${marker} z`} fill={overlay.cor ?? '#dc2626'} />
           </marker>
         ))}
         {overlays.filter(overlay => overlay.tipo === 'area-inversa').map(overlay => (
@@ -94,14 +101,14 @@ function OverlaySvg({ overlays = [] }: { overlays?: StudyOverlay[] }) {
       {orderedOverlays.map(overlay => {
         const points = overlay.pontos.map(point => `${point.x},${point.y}`).join(' ');
         const color = overlay.cor ?? '#dc2626';
-        const width = overlay.espessura ?? 0.006;
+        const width = (overlay.espessura ?? 0.006) * scale;
         const opacity = overlay.opacidade ?? 1;
         if (overlay.tipo === 'orientacao' && (overlay.posicao || overlay.pontos[0])) {
           const position = overlay.posicao ?? overlay.pontos[0];
           const [horizontal = 'direita-esquerda', vertical = 'superior-inferior'] = (overlay.orientacao ?? '').split('__');
           const [horizontalStart, horizontalEnd] = horizontal.split('-');
           const [verticalStart, verticalEnd] = vertical.split('-');
-          return <g key={overlay.id} transform={`translate(${position.x} ${position.y})`} opacity={opacity}>
+          return <g key={overlay.id} transform={`translate(${position.x} ${position.y}) scale(${scale})`} opacity={opacity}>
             <line x1="-0.045" y1="0" x2="0.045" y2="0" stroke={color} strokeWidth="0.003" />
             <line x1="0" y1="-0.045" x2="0" y2="0.045" stroke={color} strokeWidth="0.003" />
             <circle cx="0" cy="0" r="0.006" fill={color} />
@@ -134,9 +141,217 @@ function OverlaySvg({ overlays = [] }: { overlays?: StudyOverlay[] }) {
   );
 }
 
+const MAX_ZOOM = 6;
+type View = { zoom: number; x: number; y: number };
+const INITIAL_VIEW: View = { zoom: 1, x: 0, y: 0 };
+type Box = { cx: number; cy: number; width: number; height: number };
+
+/** Mantém pelo menos parte da imagem dentro da área visível. */
+function limitPan(view: View, box: Box): View {
+  const maxX = (box.width * (view.zoom - 1)) / 2;
+  const maxY = (box.height * (view.zoom - 1)) / 2;
+  return { ...view, x: Math.max(-maxX, Math.min(maxX, view.x)), y: Math.max(-maxY, Math.min(maxY, view.y)) };
+}
+
+/** Novo zoom mantendo fixo o ponto da imagem sob o cursor (ou o centro, sem cursor). */
+function zoomView(current: View, target: number, box: Box, clientX?: number, clientY?: number): View {
+  const zoom = Math.max(1, Math.min(MAX_ZOOM, target));
+  if (zoom === 1) return INITIAL_VIEW;
+  const px = clientX === undefined ? 0 : clientX - box.cx;
+  const py = clientY === undefined ? 0 : clientY - box.cy;
+  const ratio = zoom / current.zoom;
+  return limitPan({ zoom, x: px - (px - current.x) * ratio, y: py - (py - current.y) * ratio }, box);
+}
+
+type LightboxProps = {
+  images: StudyImage[];
+  index: number;
+  alt: string;
+  mediaBase: string;
+  onIndexChange: (index: number) => void;
+  onClose: () => void;
+};
+
+/**
+ * Imagem em tela cheia com zoom (roda do mouse, botões, duplo clique, pinça) e arraste.
+ * A imagem e as marcações SVG ficam na mesma moldura 4:3 e recebem a mesma transformação,
+ * então as marcações continuam alinhadas em qualquer zoom.
+ */
+function ImageLightbox({ images, index, alt, mediaBase, onIndexChange, onClose }: LightboxProps) {
+  const dialogRef = useRef<HTMLDivElement>(null);
+  const stageRef = useRef<HTMLDivElement>(null);
+  const frameRef = useRef<HTMLDivElement>(null);
+  const closeRef = useRef<HTMLButtonElement>(null);
+  const pointers = useRef(new Map<number, { x: number; y: number }>());
+  const pinch = useRef<{ distance: number; zoom: number } | null>(null);
+  const [view, setView] = useState<View>(INITIAL_VIEW);
+  const titleId = useId();
+  const image = images[index];
+  const lastIndex = images.length - 1;
+
+  function box(): Box {
+    const stage = stageRef.current?.getBoundingClientRect();
+    const frame = frameRef.current;
+    return {
+      cx: stage ? stage.left + stage.width / 2 : window.innerWidth / 2,
+      cy: stage ? stage.top + stage.height / 2 : window.innerHeight / 2,
+      width: frame?.offsetWidth ?? 0,
+      height: frame?.offsetHeight ?? 0,
+    };
+  }
+
+  function zoomBy(factor: number, clientX?: number, clientY?: number) {
+    const current = box();
+    setView(previous => zoomView(previous, previous.zoom * factor, current, clientX, clientY));
+  }
+
+  function goTo(next: number) {
+    if (next < 0 || next > lastIndex) return;
+    setView(INITIAL_VIEW);
+    onIndexChange(next);
+  }
+
+  // Bloqueia a rolagem da página e devolve o foco ao fechar.
+  useEffect(() => {
+    const previousFocus = document.activeElement as HTMLElement | null;
+    const previousOverflow = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    closeRef.current?.focus();
+    return () => {
+      document.body.style.overflow = previousOverflow;
+      previousFocus?.focus();
+    };
+  }, []);
+
+  // A roda do mouse precisa de listener não passivo para impedir a rolagem.
+  useEffect(() => {
+    const stage = stageRef.current;
+    if (!stage) return;
+    function onWheel(event: WheelEvent) {
+      event.preventDefault();
+      const rect = stage!.getBoundingClientRect();
+      const frame = frameRef.current;
+      const current: Box = { cx: rect.left + rect.width / 2, cy: rect.top + rect.height / 2, width: frame?.offsetWidth ?? 0, height: frame?.offsetHeight ?? 0 };
+      const factor = Math.exp(-event.deltaY * 0.0015);
+      setView(previous => zoomView(previous, previous.zoom * factor, current, event.clientX, event.clientY));
+    }
+    stage.addEventListener('wheel', onWheel, { passive: false });
+    return () => stage.removeEventListener('wheel', onWheel);
+  }, []);
+
+  function onKeyDown(event: React.KeyboardEvent<HTMLDivElement>) {
+    if (event.key === 'Escape') { event.preventDefault(); onClose(); return; }
+    if (event.key === 'ArrowLeft') { event.preventDefault(); goTo(index - 1); return; }
+    if (event.key === 'ArrowRight') { event.preventDefault(); goTo(index + 1); return; }
+    if (event.key === '+' || event.key === '=') { event.preventDefault(); zoomBy(1.4); return; }
+    if (event.key === '-') { event.preventDefault(); zoomBy(1 / 1.4); return; }
+    if (event.key === '0') { event.preventDefault(); setView(INITIAL_VIEW); return; }
+    if (event.key === 'Tab') {
+      const focusable = Array.from(dialogRef.current?.querySelectorAll<HTMLElement>('button:not(:disabled), a[href]') ?? []);
+      if (!focusable.length) return;
+      const first = focusable[0];
+      const last = focusable[focusable.length - 1];
+      if (event.shiftKey && document.activeElement === first) { event.preventDefault(); last.focus(); }
+      else if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first.focus(); }
+    }
+  }
+
+  function pinchDistance() {
+    const [a, b] = Array.from(pointers.current.values());
+    return Math.hypot(a.x - b.x, a.y - b.y);
+  }
+
+  function onPointerDown(event: React.PointerEvent<HTMLDivElement>) {
+    if (event.pointerType === 'mouse' && event.button !== 0) return;
+    // Mantém o foco no diálogo para que Esc e as setas continuem funcionando depois de arrastar.
+    if (!dialogRef.current?.contains(document.activeElement)) dialogRef.current?.focus({ preventScroll: true });
+    event.currentTarget.setPointerCapture(event.pointerId);
+    pointers.current.set(event.pointerId, { x: event.clientX, y: event.clientY });
+    if (pointers.current.size === 2) pinch.current = { distance: pinchDistance(), zoom: view.zoom };
+  }
+
+  function onPointerMove(event: React.PointerEvent<HTMLDivElement>) {
+    const previous = pointers.current.get(event.pointerId);
+    if (!previous) return;
+    pointers.current.set(event.pointerId, { x: event.clientX, y: event.clientY });
+    const current = box();
+    if (pointers.current.size === 2 && pinch.current) {
+      const [a, b] = Array.from(pointers.current.values());
+      const target = (pinch.current.zoom * pinchDistance()) / pinch.current.distance;
+      setView(last => zoomView(last, target, current, (a.x + b.x) / 2, (a.y + b.y) / 2));
+      return;
+    }
+    const dx = event.clientX - previous.x;
+    const dy = event.clientY - previous.y;
+    setView(last => (last.zoom === 1 ? last : limitPan({ ...last, x: last.x + dx, y: last.y + dy }, current)));
+  }
+
+  function onPointerUp(event: React.PointerEvent<HTMLDivElement>) {
+    pointers.current.delete(event.pointerId);
+    if (pointers.current.size < 2) pinch.current = null;
+  }
+
+  function onDoubleClick(event: React.MouseEvent<HTMLDivElement>) {
+    const current = box();
+    const { clientX, clientY } = event;
+    setView(previous => (previous.zoom > 1 ? INITIAL_VIEW : zoomView(previous, 2.5, current, clientX, clientY)));
+  }
+
+  const zoomed = view.zoom > 1;
+
+  return createPortal(
+    <div ref={dialogRef} className="lightbox" role="dialog" aria-modal="true" aria-labelledby={titleId} tabIndex={-1} onKeyDown={onKeyDown}>
+      <div className="lightbox-toolbar">
+        <span id={titleId} className="lightbox-title">
+          {alt || 'Imagem ampliada'}{images.length > 1 && ` · ${index + 1} de ${images.length}`}
+        </span>
+        <div className="lightbox-actions">
+          <button type="button" onClick={() => zoomBy(1 / 1.4)} disabled={!zoomed} aria-label="Diminuir zoom da imagem">−</button>
+          <span className="lightbox-zoom-value" aria-live="polite">{Math.round(view.zoom * 100)}%</span>
+          <button type="button" onClick={() => zoomBy(1.4)} disabled={view.zoom >= MAX_ZOOM} aria-label="Aumentar zoom da imagem">+</button>
+          <button type="button" onClick={() => setView(INITIAL_VIEW)} disabled={!zoomed}>Ajustar</button>
+          <button ref={closeRef} type="button" className="lightbox-close" onClick={onClose} aria-label="Fechar imagem ampliada">×</button>
+        </div>
+      </div>
+      <div className="lightbox-body">
+        <div
+          ref={stageRef}
+          className={`lightbox-stage ${zoomed ? 'is-zoomed' : ''}`}
+          onPointerDown={onPointerDown}
+          onPointerMove={onPointerMove}
+          onPointerUp={onPointerUp}
+          onPointerCancel={onPointerUp}
+          onDoubleClick={onDoubleClick}
+        >
+          <div ref={frameRef} className="lightbox-frame" style={{ transform: `translate(${view.x}px, ${view.y}px) scale(${view.zoom})` }}>
+            <Image src={imageUrl(image.url, mediaBase)} alt={alt} fill sizes="(max-width: 760px) 100vw, 1200px" draggable={false} />
+            <OverlaySvg overlays={image.overlays} scale={1 / view.zoom} />
+          </div>
+        </div>
+        {images.length > 1 && <>
+          <button type="button" className="lightbox-arrow lightbox-arrow-left" onClick={() => goTo(index - 1)} disabled={index === 0} aria-label="Imagem anterior">‹</button>
+          <button type="button" className="lightbox-arrow lightbox-arrow-right" onClick={() => goTo(index + 1)} disabled={index === lastIndex} aria-label="Próxima imagem">›</button>
+        </>}
+      </div>
+      <div className="lightbox-caption">
+        {image.indicação && <p>{image.indicação}</p>}
+        {copyrightText(image)}
+        <p className="lightbox-hint">Roda do mouse ou pinça para zoom · arraste para mover · duplo clique alterna o zoom · Esc fecha</p>
+      </div>
+    </div>,
+    document.body,
+  );
+}
+
 function Images({ images, alt = '', mediaBase }: { images: StudyImage[]; alt?: string; mediaBase: string }) {
   const carouselRef = useRef<HTMLDivElement>(null);
   const [currentIndex, setCurrentIndex] = useState(0);
+  const [lightboxIndex, setLightboxIndex] = useState<number | null>(null);
+
+  function closeLightbox() {
+    if (lightboxIndex !== null) scrollToImage(lightboxIndex);
+    setLightboxIndex(null);
+  }
 
   function updateCurrentIndex() {
     const carousel = carouselRef.current;
@@ -170,9 +385,17 @@ function Images({ images, alt = '', mediaBase }: { images: StudyImage[]; alt?: s
         {images.map((image, index) => (
           <div className="img-wrap" key={`${image.url}-${index}`}>
             {image.indicação && <div className="small" style={{ padding: '6px 8px' }}>{image.indicação}</div>}
-            <div className="study-image-frame">
+            <div className="study-image-frame" onClick={() => setLightboxIndex(index)}>
               <Image src={imageUrl(image.url, mediaBase)} alt={alt} fill sizes="(max-width: 760px) 100vw, (max-width: 1100px) 50vw, 33vw" />
               <OverlaySvg overlays={image.overlays} />
+              <button
+                type="button"
+                className="study-image-expand"
+                onClick={event => { event.stopPropagation(); setLightboxIndex(index); }}
+                aria-label={`Ampliar imagem ${index + 1}`}
+              >
+                <span aria-hidden="true">⤢</span> Ampliar
+              </button>
             </div>
             {copyrightText(image)}
           </div>
@@ -185,6 +408,16 @@ function Images({ images, alt = '', mediaBase }: { images: StudyImage[]; alt?: s
           {images.map((image, index) => <button key={`${image.url}-dot-${index}`} type="button" className={index === currentIndex ? 'active' : ''} onClick={() => scrollToImage(index)} aria-label={`Exibir imagem ${index + 1}`} aria-current={index === currentIndex ? 'true' : undefined} />)}
         </div>
       </>}
+      {lightboxIndex !== null && (
+        <ImageLightbox
+          images={images}
+          index={lightboxIndex}
+          alt={alt}
+          mediaBase={mediaBase}
+          onIndexChange={setLightboxIndex}
+          onClose={closeLightbox}
+        />
+      )}
     </div>
   );
 }

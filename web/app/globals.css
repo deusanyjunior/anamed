@@ -66,8 +66,45 @@ button, input { font: inherit; }
 .input { width: 100%; padding: 12px; border-radius: 12px; border: 1px solid var(--border); background: #fff; color: var(--text); outline: none; font-size: 15px; }
 .input:focus { border-color: rgba(37,99,235,.7); box-shadow: 0 0 0 4px rgba(37,99,235,.12); }
 .img-wrap { border-radius: 16px; border: 1px solid var(--border); overflow: hidden; background: #f8fafc; }
-.study-image-frame { position: relative; aspect-ratio: 4 / 3; width: 100%; }
+.study-image-frame { position: relative; aspect-ratio: 4 / 3; width: 100%; cursor: zoom-in; }
 .study-image-frame img { object-fit: contain; }
+.study-image-expand { position: absolute; top: 8px; right: 8px; z-index: 2; display: inline-flex; align-items: center; gap: 4px; padding: 4px 9px; border: 1px solid var(--border); border-radius: 8px; background: rgba(255,255,255,.92); color: var(--text); font-size: 12px; font-weight: 700; cursor: pointer; box-shadow: 0 2px 8px rgba(15,23,42,.12); }
+.study-image-expand:hover { background: #fff; }
+.study-image-expand:focus-visible { outline: 2px solid rgba(8, 127, 91, .72); outline-offset: 2px; }
+
+/* Imagem em tela cheia: a moldura 4:3 recebe o zoom, com a imagem e as marcações SVG juntas */
+.lightbox { position: fixed; inset: 0; z-index: 1000; display: flex; flex-direction: column; background: rgba(15,23,42,.97); color: #f8fafc; }
+.lightbox:focus { outline: none; }
+.lightbox-toolbar { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 16px; }
+.lightbox-title { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 700; }
+.lightbox-actions { display: flex; align-items: center; gap: 6px; flex-shrink: 0; }
+.lightbox-actions button, .lightbox-arrow { border: 1px solid rgba(248,250,252,.35); border-radius: 8px; background: rgba(248,250,252,.1); color: #f8fafc; cursor: pointer; font-weight: 700; }
+.lightbox-actions button { min-width: 34px; height: 34px; padding: 0 10px; font-size: 16px; }
+.lightbox-actions button:hover:not(:disabled), .lightbox-arrow:hover:not(:disabled) { background: rgba(248,250,252,.22); }
+.lightbox-actions button:disabled, .lightbox-arrow:disabled { opacity: .35; cursor: not-allowed; }
+.lightbox-actions button:focus-visible, .lightbox-arrow:focus-visible, .lightbox-caption a:focus-visible { outline: 2px solid #93c5fd; outline-offset: 2px; }
+.lightbox-close { font-size: 22px !important; }
+.lightbox-zoom-value { min-width: 48px; text-align: center; font-size: 13px; font-variant-numeric: tabular-nums; }
+.lightbox-body { position: relative; flex: 1; min-height: 0; }
+.lightbox-stage { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; overflow: hidden; touch-action: none; cursor: zoom-in; user-select: none; }
+.lightbox-stage.is-zoomed { cursor: grab; }
+.lightbox-stage.is-zoomed:active { cursor: grabbing; }
+.lightbox-frame { position: relative; width: min(calc(100% - 240px), calc((100vh - 190px) * 4 / 3)); aspect-ratio: 4 / 3; background: #fff; border-radius: 10px; transform-origin: center; will-change: transform; }
+.lightbox-frame img { object-fit: contain; pointer-events: none; }
+.lightbox-arrow { position: absolute; top: 50%; z-index: 2; width: 40px; height: 40px; transform: translateY(-50%); border-radius: 999px; font-size: 28px; line-height: 30px; }
+.lightbox-arrow-left { left: 14px; }
+.lightbox-arrow-right { right: 64px; } /* afastada do botão do VLibras, que fica na borda direita */
+.lightbox-caption { padding: 8px 16px 12px; text-align: center; font-size: 14px; }
+.lightbox-caption p { margin: 0 auto 4px; max-width: 90ch; }
+.lightbox-caption .small { color: #cbd5e1; padding: 0 !important; }
+.lightbox-caption a { color: #93c5fd; text-decoration: underline; }
+.lightbox-hint { font-size: 12px; color: #94a3b8; }
+@media (max-width: 760px) {
+  .lightbox-frame { width: min(100%, calc((100vh - 230px) * 4 / 3)); border-radius: 0; }
+  .lightbox-arrow { top: auto; bottom: 8px; transform: none; }
+  .lightbox-arrow-right { right: 14px; }
+  .lightbox-hint { display: none; }
+}
 .accordion-header { position: sticky; top: 0; z-index: 4; width: 100%; text-align: left; background: var(--surface); border: none; border-bottom: 1px solid var(--border); color: var(--text); font-size: 15px; font-weight: 700; padding: 12px 10px; cursor: pointer; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 4px 10px rgba(7, 94, 69, .08); }
 .item-accordion-header { width: 100%; display: flex; justify-content: space-between; align-items: center; gap: 12px; text-align: left; border: 0; background: transparent; color: var(--text); padding: 0; cursor: pointer; }
 .item-accordion-labels { display: grid; gap: 3px; }
