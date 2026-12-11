@@ -237,3 +237,11 @@ Imagens provenientes do projeto [BodyParts3D / Anatomography](https://dbcls.rois
 ## Créditos
 
 Anatomia Inclusiva - Unifesp
+
+### Uso de IA no desenvolvimento
+
+Esta aplicação foi desenvolvida com apoio de inteligência artificial, usando o [Kiro](https://kiro.dev) com os modelos Claude Opus 5.5 e GPT 5.6 Sol.
+
+### Dedicatória
+
+Este projeto foi inspirado na amizade com Ana Clara Anunciação e é dedicado a ela e à Turma 94 de Medicina da EPM/UNIFESP.

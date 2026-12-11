@@ -32,6 +32,10 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
             <BackToTop />
             <VLibrasWidget />
           </AuthSessionProvider>
+          <footer className="site-footer">
+            <p>Desenvolvido com apoio de IA, usando o Kiro com os modelos Claude Opus 5.5 e GPT 5.6 Sol.</p>
+            <p>Inspirado na amizade com Ana Clara Anunciação e dedicado a ela e à Turma 94 de Medicina da EPM/UNIFESP.</p>
+          </footer>
         </div>
       </body>
     </html>

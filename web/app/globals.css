@@ -18,6 +18,8 @@ button, input { font: inherit; }
 .subtitle { margin: 0 0 18px; color: var(--muted); max-width: 78ch; }
 .small { font-size: 12px; color: var(--muted); }
 .breadcrumb { margin-bottom: 18px; font-size: 13px; color: var(--muted); }
+.site-footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--border); font-size: 13px; line-height: 1.5; color: var(--muted); text-align: center; }
+.site-footer p { margin: 4px 0; }
 .breadcrumb a:hover { color: var(--text); }
 .grid-auto { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; }
 /* Página inicial: um tema por linha; auto-fill mantém o tamanho do cartão em temas com poucos estudos */
